@@ -1,0 +1,357 @@
+{
+  "keys": {
+    "chat": [
+      4194309.0,
+      false,
+      false,
+      false
+    ],
+    "chat_room": [
+      67.0,
+      true,
+      false,
+      false
+    ],
+    "dash": [
+      4194325.0,
+      false,
+      false,
+      false
+    ],
+    "jump": [
+      32.0,
+      false,
+      false,
+      false
+    ],
+    "move_back": [
+      83.0,
+      false,
+      false,
+      false
+    ],
+    "move_forward": [
+      87.0,
+      false,
+      false,
+      false
+    ],
+    "move_left": [
+      65.0,
+      false,
+      false,
+      false
+    ],
+    "move_right": [
+      68.0,
+      false,
+      false,
+      false
+    ],
+    "quick_e": [
+      69.0,
+      false,
+      false,
+      false
+    ],
+    "quick_q": [
+      81.0,
+      false,
+      false,
+      false
+    ],
+    "sit": [
+      4194311.0,
+      false,
+      false,
+      false
+    ],
+    "skill_1": [
+      49.0,
+      false,
+      false,
+      false
+    ],
+    "skill_2": [
+      50.0,
+      false,
+      false,
+      false
+    ],
+    "skill_3": [
+      51.0,
+      false,
+      false,
+      false
+    ],
+    "skill_4": [
+      52.0,
+      false,
+      false,
+      false
+    ],
+    "skill_5": [
+      53.0,
+      false,
+      false,
+      false
+    ],
+    "skill_6": [
+      54.0,
+      false,
+      false,
+      false
+    ],
+    "skill_7": [
+      55.0,
+      false,
+      false,
+      false
+    ],
+    "skill_8": [
+      56.0,
+      false,
+      false,
+      false
+    ],
+    "skill_9": [
+      57.0,
+      false,
+      false,
+      false
+    ],
+    "win_equipment": [
+      81.0,
+      true,
+      false,
+      false
+    ],
+    "win_friends": [
+      72.0,
+      true,
+      false,
+      false
+    ],
+    "win_gamedb": [
+      68.0,
+      true,
+      false,
+      false
+    ],
+    "win_guild": [
+      71.0,
+      true,
+      false,
+      false
+    ],
+    "win_info": [
+      86.0,
+      true,
+      false,
+      false
+    ],
+    "win_inventory": [
+      69.0,
+      true,
+      false,
+      false
+    ],
+    "win_mail": [
+      77.0,
+      true,
+      false,
+      false
+    ],
+    "win_mercs": [
+      82.0,
+      true,
+      false,
+      false
+    ],
+    "win_minimap": [
+      4194306.0,
+      false,
+      true,
+      false
+    ],
+    "win_navi": [
+      78.0,
+      true,
+      false,
+      false
+    ],
+    "win_party": [
+      90.0,
+      true,
+      false,
+      false
+    ],
+    "win_pet": [
+      74.0,
+      true,
+      false,
+      false
+    ],
+    "win_quest": [
+      85.0,
+      true,
+      false,
+      false
+    ],
+    "win_skills": [
+      83.0,
+      true,
+      false,
+      false
+    ],
+    "win_status": [
+      65.0,
+      true,
+      false,
+      false
+    ],
+    "win_worldmap": [
+      96.0,
+      false,
+      true,
+      false
+    ]
+  },
+  "values": {
+    "account_creation": "anyone",
+    "aspd_cap": 193.0,
+    "auto_resolution": true,
+    "bgm_on": true,
+    "camera_follow": true,
+    "char_delete_delay": "now",
+    "chat_font": 14.0,
+    "chat_opacity": 0.55,
+    "cinematic": true,
+    "clock_mode": "cycle",
+    "clock_utc": "",
+    "cursor_brightness": 1.0,
+    "cursor_by_action": true,
+    "cursor_contrast": 1.5,
+    "cursor_glow": 0.0,
+    "cursor_hue": 0.08,
+    "cursor_mirror": false,
+    "cursor_opacity": 0.95,
+    "cursor_outline": "black",
+    "cursor_saturation": 0.75,
+    "cursor_shadow": 1.0,
+    "cursor_shine": 0.6,
+    "cursor_size": 1.0,
+    "cursor_style": "royal",
+    "cursor_theme": "Gold",
+    "cursor_version": 3.0,
+    "day_night": false,
+    "depth_of_field": true,
+    "effects": true,
+    "enchanted_loot": true,
+    "exp_messages": true,
+    "fps_cap": 60.0,
+    "free_kafra": true,
+    "fullscreen": true,
+    "gfx_version": 6.0,
+    "grass": true,
+    "hud_layout": {},
+    "instant_teleport": true,
+    "invert_y": false,
+    "language": "fr",
+    "language_picked": true,
+    "look_grade": true,
+    "merc_fee_item": "",
+    "merc_fee_item_amount": 0.0,
+    "merc_fee_zeny": 100.0,
+    "merc_hire": "free",
+    "merc_limit": 4.0,
+    "minimap_opacity": 0.85,
+    "mouse_sensitivity": 1.0,
+    "msaa": 0.0,
+    "mute": false,
+    "nav_color": "9e52ff",
+    "noctrl": true,
+    "noshift": true,
+    "overhead_bars": true,
+    "patch_notes_seen": "",
+    "player_commands": false,
+    "pop_loot": true,
+    "pop_loot_common": 50.0,
+    "pop_loot_forget": 45.0,
+    "pop_loot_hp_abort": 50.0,
+    "pop_loot_radius": 10.0,
+    "pop_loot_rare": 95.0,
+    "pop_loot_rare_rate": 0.95,
+    "pop_loot_timeout": 10.0,
+    "population": true,
+    "population_bots": 15.0,
+    "population_buyers": 6.0,
+    "population_density": 50.0,
+    "population_dungeon_pct": 100.0,
+    "population_field_pct": 100.0,
+    "population_max": 5.0,
+    "population_town_pct": 100.0,
+    "population_vendors": 14.0,
+    "rate_base_exp": 50.0,
+    "rate_card": 18.5,
+    "rate_equip": 18.5,
+    "rate_item": 18.0,
+    "rate_job_exp": 50.0,
+    "rate_mob_count": 1.5,
+    "rate_quest_exp": 50.0,
+    "remember_windows": true,
+    "render_scale": 0.95,
+    "renderer": "metal",
+    "ro_lightmaps": true,
+    "ro_maps": true,
+    "season_mode": "south",
+    "sfx_on": true,
+    "shadows": 2.0,
+    "show_bubbles": true,
+    "show_damage": true,
+    "show_drop_names": true,
+    "show_fps": true,
+    "show_item_popups": true,
+    "show_monster_names": true,
+    "sound_folder": "",
+    "ssao": true,
+    "ssil": true,
+    "stat_cap": 99.0,
+    "tile_cursor": true,
+    "toon": true,
+    "ui_accent": 0.1,
+    "ui_opacity": 0.9,
+    "ui_scale": 0.85,
+    "ui_skin": "Midnight",
+    "ui_version": 2.0,
+    "unlimited_ammo": true,
+    "view_distance": 1.0,
+    "vol_bgm": 0.25,
+    "vol_master": 0.15,
+    "vol_sfx": 0.25,
+    "vsync": true,
+    "weather": true,
+    "window_pos": {
+      "equipment_window": [
+        374.117889404297,
+        583.529418945313
+      ],
+      "inventory_window": [
+        7.05882406234741,
+        214.705917358398
+      ],
+      "quest_window": [
+        10.5882425308228,
+        286.823486328125
+      ],
+      "settings_window": [
+        1514.88232421875,
+        144.411666870117
+      ]
+    },
+    "woe_schedule": "evening",
+    "world_messages": true,
+    "zeny_drops": true,
+    "zoom_speed": 1.0
+  }
+}

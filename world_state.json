@@ -1,0 +1,32 @@
+{
+  "castles": {
+    "aldeg_cas04": {
+      "guild": "Northwind Pact",
+      "since": "2026-12-02T16:48:44"
+    },
+    "aldeg_cas05": {
+      "guild": "Wandering Bards",
+      "since": "2026-12-02T16:49:24"
+    },
+    "gefg_cas03": {
+      "guild": "Golden Thistle",
+      "since": "2026-12-02T16:46:30"
+    },
+    "gefg_cas05": {
+      "guild": "Moonfall",
+      "since": "2026-12-02T16:48:18"
+    },
+    "prtg_cas01": {
+      "guild": "Northwind Pact",
+      "since": "2026-12-02T17:46:47"
+    },
+    "prtg_cas04": {
+      "guild": "Black Lantern",
+      "since": "2026-12-02T16:47:30"
+    },
+    "prtg_cas05": {
+      "guild": "Northwind Pact",
+      "since": "2026-12-02T17:47:52"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "bank": 0.0,
+  "cosmos_tokens": 70,
+  "created": "2026-12-02T16:42:52",
+  "discovered": [
+    "izlude",
+    "prontera"
+  ],
+  "hash": "6fda0b7014e12094f1c772a76665066c49b4d3152942720b9449bdcc952e454d",
+  "kills": 1.0,
+  "paths_claimed": true,
+  "play_minutes": 9,
+  "remember_tokens": [
+    "c8d3eed3211f545dad74c4356aa71a3b4a242825935bf664e7c3c8a429b17b30"
+  ],
+  "salt": "391692512963725142",
+  "seen_maps": [
+    "prontera",
+    "prt_fild08",
+    "moc_fild01",
+    "moc_fild02",
+    "pay_gld",
+    "payg_cas04",
+    "moc_fild13",
+    "izlude"
+  ],
+  "starter_given": true,
+  "storage": [],
+  "tutorial_done": true,
+  "user": "pepsi"
+}

@@ -1,0 +1,4 @@
+Patcher 2026-12-03T13:40:05
+folders: C:/Users/Epsilzod/AppData/Roaming/Godot/app_userdata/Ragnarok New Dimensions Patcher/install/patches, C:/Users/Epsilzod/AppData/Roaming/Godot/app_userdata/RO Remake (working title)/patches, C:/Users/Epsilzod/AppData/Roaming/Godot/app_userdata/RO Remake (working title)/mods
+  [folder] map_prontera  v2026-12-02 21:44:38 · 2 files replaced, 1 table merge
+1 patch applied

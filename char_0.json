@@ -1,0 +1,638 @@
+{
+  "ammo": 0,
+  "autoloot": -1,
+  "base_exp": 7599,
+  "base_level": 33,
+  "builds": [
+    {
+      "ammo": [
+        0.0,
+        ""
+      ],
+      "gear": {
+        "armor": [
+          3.0,
+          "Cotton_Shirt"
+        ],
+        "weapon": [
+          2.0,
+          "Knife"
+        ]
+      },
+      "item_bar": [
+        "Red_Potion",
+        "Wing_Of_Fly",
+        "Wing_Of_Butterfly",
+        "Knife",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "job": "Novice",
+      "name": "Build 1",
+      "quick_slots": {
+        "e": "",
+        "q": "Red_Potion"
+      },
+      "saved": "2026-12-02 17:00:13",
+      "skill_bar": [
+        "NV_FIRSTAID",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "skills": {
+        "NV_FIRSTAID": 1.0
+      },
+      "stats": {
+        "agi": 8.0,
+        "dex": 6.0,
+        "int": 2.0,
+        "luk": 2.0,
+        "str": 8.0,
+        "vit": 5.0
+      }
+    },
+    {},
+    {}
+  ],
+  "cart": false,
+  "cart_items": [],
+  "char_name": "Pepsi",
+  "cloth_accent": 0,
+  "cloth_color": 0,
+  "equipment": {
+    "accessory_l": 0,
+    "accessory_r": 0,
+    "armor": 44,
+    "costume_garment": 0,
+    "costume_head_low": 64,
+    "costume_head_mid": 64,
+    "costume_head_top": 64,
+    "garment": 0,
+    "head_low": 22,
+    "head_mid": 0,
+    "head_top": 0,
+    "shield": 0,
+    "shoes": 28,
+    "weapon": 27
+  },
+  "equipment_ids": {
+    "armor": "Cotton_Shirt",
+    "costume_head_low": "C_Neon_Mech_Helmet",
+    "costume_head_mid": "C_Neon_Mech_Helmet",
+    "costume_head_top": "C_Neon_Mech_Helmet",
+    "head_low": "Pierrot_Nose",
+    "shoes": "Shoes",
+    "weapon": "Blade"
+  },
+  "face": 6,
+  "falcon": false,
+  "friends": [],
+  "gender": "M",
+  "guild": {
+    "emblem": "",
+    "exp": 0,
+    "master_title": "Guild Master",
+    "members": [],
+    "name": "",
+    "notice": ""
+  },
+  "gym_pass": 0,
+  "hair_color": 6,
+  "hair_style": "16",
+  "hp": 670,
+  "inventory": [
+    {
+      "amount": 1,
+      "id": "Wing_Of_Butterfly",
+      "refine": 0,
+      "uid": 6
+    },
+    {
+      "amount": 5,
+      "id": "Orange_Potion",
+      "refine": 0,
+      "uid": 7
+    },
+    {
+      "amount": 27,
+      "id": "Clover",
+      "refine": 0,
+      "uid": 8
+    },
+    {
+      "amount": 55,
+      "id": "Apple",
+      "refine": 0,
+      "uid": 9
+    },
+    {
+      "amount": 26,
+      "id": "Empty_Bottle",
+      "refine": 0,
+      "uid": 12
+    },
+    {
+      "amount": 5,
+      "id": "Iron_Ore",
+      "refine": 0,
+      "uid": 14
+    },
+    {
+      "amount": 6,
+      "id": "Green_Herb",
+      "refine": 0,
+      "uid": 19
+    },
+    {
+      "amount": 14,
+      "id": "Carrot",
+      "refine": 0,
+      "uid": 20
+    },
+    {
+      "amount": 17,
+      "id": "Red_Herb",
+      "refine": 0,
+      "uid": 21
+    },
+    {
+      "amount": 1,
+      "id": "Pierrot_Nose",
+      "refine": 0,
+      "uid": 22
+    },
+    {
+      "amount": 1,
+      "id": "Blade",
+      "refine": 0,
+      "uid": 27
+    },
+    {
+      "amount": 1,
+      "id": "Shoes",
+      "refine": 0,
+      "uid": 28
+    },
+    {
+      "amount": 1,
+      "id": "Club",
+      "opts": [
+        [
+          "VAR_AVOIDSUCCESSVALUE",
+          3
+        ],
+        [
+          "VAR_PLUSAVOIDSUCCESSVALUE",
+          2
+        ]
+      ],
+      "refine": 0,
+      "uid": 29
+    },
+    {
+      "amount": 1,
+      "id": "Etel_Violet_Jewel",
+      "refine": 0,
+      "uid": 30
+    },
+    {
+      "amount": 4,
+      "id": "Fluff",
+      "refine": 0,
+      "uid": 31
+    },
+    {
+      "amount": 9,
+      "id": "Feather",
+      "refine": 0,
+      "uid": 32
+    },
+    {
+      "amount": 8,
+      "id": "Chrysalis",
+      "refine": 0,
+      "uid": 33
+    },
+    {
+      "amount": 8,
+      "id": "Shell",
+      "refine": 0,
+      "uid": 34
+    },
+    {
+      "amount": 19,
+      "id": "Sticky_Mucus",
+      "refine": 0,
+      "uid": 35
+    },
+    {
+      "amount": 1,
+      "id": "Knife_",
+      "refine": 0,
+      "uid": 36
+    },
+    {
+      "amount": 12,
+      "id": "Orange",
+      "refine": 0,
+      "uid": 37
+    },
+    {
+      "amount": 8,
+      "id": "Meat",
+      "refine": 0,
+      "uid": 38
+    },
+    {
+      "amount": 8,
+      "id": "Animal's_Skin",
+      "refine": 0,
+      "uid": 39
+    },
+    {
+      "amount": 1,
+      "id": "Kiss_Of_Angel",
+      "opts": [
+        [
+          "VAR_HPACCELERATION",
+          8
+        ]
+      ],
+      "refine": 0,
+      "uid": 40
+    },
+    {
+      "amount": 1,
+      "id": "Rod_",
+      "refine": 0,
+      "uid": 41
+    },
+    {
+      "amount": 5,
+      "id": "Jellopy",
+      "refine": 0,
+      "uid": 42
+    },
+    {
+      "amount": 1,
+      "id": "Cotton_Shirt",
+      "refine": 0,
+      "uid": 43
+    },
+    {
+      "amount": 1,
+      "id": "Cotton_Shirt",
+      "opts": [
+        [
+          "VAR_AGIAMOUNT",
+          1
+        ]
+      ],
+      "refine": 0,
+      "uid": 44
+    },
+    {
+      "amount": 1,
+      "id": "Wand",
+      "opts": [
+        [
+          "VAR_ATTPOWER",
+          8
+        ]
+      ],
+      "refine": 0,
+      "uid": 45
+    },
+    {
+      "amount": 2,
+      "id": "Bill_Of_Birds",
+      "refine": 0,
+      "uid": 46
+    },
+    {
+      "amount": 1,
+      "id": "Rod_",
+      "refine": 0,
+      "uid": 47
+    },
+    {
+      "amount": 1,
+      "id": "Drops_Card",
+      "refine": 0,
+      "uid": 48
+    },
+    {
+      "amount": 1,
+      "id": "Yellow_Herb",
+      "refine": 0,
+      "uid": 49
+    },
+    {
+      "amount": 1,
+      "id": "Feather_Of_Birds",
+      "refine": 0,
+      "uid": 50
+    },
+    {
+      "amount": 2,
+      "id": "Posionous_Canine",
+      "refine": 0,
+      "uid": 51
+    },
+    {
+      "amount": 2,
+      "id": "Scale_Of_Snakes",
+      "refine": 0,
+      "uid": 52
+    },
+    {
+      "amount": 1,
+      "id": "Scales_Shell",
+      "refine": 0,
+      "uid": 53
+    },
+    {
+      "amount": 1,
+      "id": "Strawberry",
+      "refine": 0,
+      "uid": 54
+    },
+    {
+      "amount": 1,
+      "id": "Club",
+      "refine": 0,
+      "uid": 55
+    },
+    {
+      "amount": 1,
+      "id": "Angel's_Safeguard",
+      "opts": [
+        [
+          "VAR_STRAMOUNT",
+          2
+        ],
+        [
+          "VAR_HPACCELERATION",
+          10
+        ]
+      ],
+      "refine": 0,
+      "uid": 56
+    },
+    {
+      "amount": 1,
+      "id": "Phracon",
+      "refine": 0,
+      "uid": 57
+    },
+    {
+      "amount": 1,
+      "id": "Rod_",
+      "opts": [
+        [
+          "VAR_HPACCELERATION",
+          6
+        ]
+      ],
+      "refine": 0,
+      "uid": 58
+    },
+    {
+      "amount": 1,
+      "id": "Cotton_Shirt",
+      "refine": 0,
+      "uid": 3
+    },
+    {
+      "amount": 1,
+      "id": "Zherlthsh_Egg",
+      "refine": 0,
+      "uid": 62
+    },
+    {
+      "amount": 30,
+      "id": "White_Potion",
+      "refine": 0,
+      "uid": 63
+    },
+    {
+      "amount": 1,
+      "id": "C_Neon_Mech_Helmet",
+      "refine": 0,
+      "uid": 64
+    },
+    {
+      "amount": 5,
+      "id": "Elunium",
+      "refine": 0,
+      "uid": 65
+    }
+  ],
+  "item_bar": [
+    "Red_Potion",
+    "Wing_Of_Fly",
+    "Wing_Of_Butterfly",
+    "Knife",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "job": "Swordman",
+  "job_exp": 781,
+  "job_level": 24,
+  "location": {
+    "map": "izlude",
+    "pos": [
+      90.153564453125,
+      0.128341674804688,
+      -99.1421508789063
+    ],
+    "wv": 2
+  },
+  "look": {
+    "cloth_accent": 0,
+    "cloth_color": 0,
+    "dyes": {},
+    "equipment": {
+      "armor": "Cotton_Shirt",
+      "costume_head_low": "C_Neon_Mech_Helmet",
+      "costume_head_mid": "C_Neon_Mech_Helmet",
+      "costume_head_top": "C_Neon_Mech_Helmet",
+      "head_low": "Pierrot_Nose",
+      "shoes": "Shoes",
+      "weapon": "Blade"
+    },
+    "face": 6,
+    "gender": "M",
+    "hair_color": 6,
+    "hair_style": "16",
+    "job": "Swordman"
+  },
+  "mail_day": {},
+  "mail_known": [],
+  "mail_outbox": [],
+  "mailbox": [],
+  "mercenaries": [],
+  "mount_dyes": {},
+  "mount_model": "",
+  "mounted": false,
+  "next_uid": 65,
+  "party": {
+    "exp": "even",
+    "items": "each",
+    "members": [],
+    "name": ""
+  },
+  "pet": {},
+  "pet_autofeed": false,
+  "pet_eggs": {},
+  "previous_second": "",
+  "quests": {
+    "job_Swordman": {
+      "data": {},
+      "done": true,
+      "kills": {},
+      "step": 3.0
+    },
+    "path": {
+      "data": {
+        "job": "Swordman"
+      },
+      "done": true,
+      "step": 0.0
+    },
+    "town_paths": {
+      "finished": [
+        "izlude"
+      ],
+      "open": {
+        "alberta": {
+          "kills": 0.0,
+          "maps": [
+            "pay_fild03"
+          ],
+          "need": 30.0,
+          "tier": 1.0
+        },
+        "geffen": {
+          "kills": 0.0,
+          "maps": [
+            "gef_fild04",
+            "gef_fild00",
+            "gef_fild07"
+          ],
+          "need": 30.0,
+          "tier": 1.0
+        },
+        "morocc": {
+          "kills": 0.0,
+          "maps": [
+            "moc_fild12",
+            "moc_fild07",
+            "moc_fild20"
+          ],
+          "need": 30.0,
+          "tier": 1.0
+        },
+        "payon": {
+          "kills": 0.0,
+          "maps": [
+            "pay_fild01",
+            "pay_fild08"
+          ],
+          "need": 30.0,
+          "tier": 1.0
+        },
+        "prontera": {
+          "kills": 0.0,
+          "maps": [
+            "prt_fild05",
+            "prt_fild06"
+          ],
+          "need": 30.0,
+          "tier": 1.0
+        }
+      },
+      "rule": 2.0
+    },
+    "training": {
+      "data": {
+        "path_popup": true
+      },
+      "done": true,
+      "kills": {},
+      "step": 7.0
+    },
+    "warper": {
+      "last": [
+        "Izlude",
+        "city",
+        "izlude",
+        0.0,
+        0.0,
+        ""
+      ]
+    }
+  },
+  "quick_slots": {
+    "e": "",
+    "q": "Red_Potion"
+  },
+  "save_point": {
+    "cell": [
+      128.0,
+      114.0
+    ],
+    "map": "izlude"
+  },
+  "scroll_mercs": {},
+  "skill_bar": [
+    "NV_FIRSTAID",
+    "SM_BASH",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "skill_points": 1,
+  "skills": {
+    "NV_BASIC": 5,
+    "NV_DOUBLEJUMP": 3,
+    "NV_FIRSTAID": 1,
+    "SM_BASH": 10,
+    "SM_MOVINGRECOVERY": 1,
+    "SM_RECOVERY": 10,
+    "SM_SWORD": 1,
+    "SM_TWOHAND": 1
+  },
+  "sp": 77,
+  "stats": {
+    "agi": 12,
+    "dex": 13,
+    "int": 2,
+    "luk": 2,
+    "str": 19,
+    "vit": 11
+  },
+  "status_points": 120,
+  "visited": [
+    "izlude",
+    "prontera"
+  ],
+  "world_version": 2,
+  "zeny": 5824
+}
