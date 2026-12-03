@@ -1,0 +1,469 @@
+{
+ "shops": {
+  "mod_LilRo_dealer": {
+   "title": "Lil Ro Dealer",
+   "items": [
+    "Lil_Ro_Tonic",
+    "Lil_Ro_Blade"
+   ]
+  }
+ },
+ "npcs": [
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 147,
+   "y": 240,
+   "dir": 5,
+   "name": "Armor",
+   "sprite": "99",
+   "kind": "shop",
+   "shop": "mod_Itemmall_armor"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 164,
+   "y": 254,
+   "dir": 3,
+   "name": "Shield",
+   "sprite": "99",
+   "kind": "shop",
+   "shop": "mod_Itemmall_shield"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 147,
+   "y": 250,
+   "dir": 5,
+   "name": "Footgear",
+   "sprite": "99",
+   "kind": "shop",
+   "shop": "mod_Itemmall_footgear"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 164,
+   "y": 248,
+   "dir": 3,
+   "name": "Mace",
+   "sprite": "99",
+   "kind": "shop",
+   "shop": "mod_Itemmall_mace"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 164,
+   "y": 244,
+   "dir": 3,
+   "name": "Knuckle",
+   "sprite": "494",
+   "kind": "shop",
+   "shop": "mod_Itemmall_knuckle"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 164,
+   "y": 264,
+   "dir": 3,
+   "name": "Whips",
+   "sprite": "494",
+   "kind": "shop",
+   "shop": "mod_Itemmall_whips"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 164,
+   "y": 240,
+   "dir": 3,
+   "name": "Instruments",
+   "sprite": "494",
+   "kind": "shop",
+   "shop": "mod_Itemmall_instruments"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 147,
+   "y": 244,
+   "dir": 5,
+   "name": "Books",
+   "sprite": "494",
+   "kind": "shop",
+   "shop": "mod_Itemmall_books"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 147,
+   "y": 256,
+   "dir": 5,
+   "name": "Guns",
+   "sprite": "497",
+   "kind": "shop",
+   "shop": "mod_Itemmall_guns"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 147,
+   "y": 252,
+   "dir": 5,
+   "name": "Fuuma Shuriken",
+   "sprite": "497",
+   "kind": "shop",
+   "shop": "mod_Itemmall_fuuma_shuriken"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 164,
+   "y": 252,
+   "dir": 3,
+   "name": "One-Handed Swords",
+   "sprite": "497",
+   "kind": "shop",
+   "shop": "mod_Itemmall_one_handed_swords"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 164,
+   "y": 260,
+   "dir": 3,
+   "name": "Two-Handed Swords",
+   "sprite": "497",
+   "kind": "shop",
+   "shop": "mod_Itemmall_two_handed_swords"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 164,
+   "y": 256,
+   "dir": 3,
+   "name": "Spears",
+   "sprite": "731",
+   "kind": "shop",
+   "shop": "mod_Itemmall_spears"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 147,
+   "y": 248,
+   "dir": 5,
+   "name": "Dagger",
+   "sprite": "731",
+   "kind": "shop",
+   "shop": "mod_Itemmall_dagger"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 147,
+   "y": 242,
+   "dir": 5,
+   "name": "Axes",
+   "sprite": "731",
+   "kind": "shop",
+   "shop": "mod_Itemmall_axes"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 147,
+   "y": 238,
+   "dir": 5,
+   "name": "Accessories",
+   "sprite": "731",
+   "kind": "shop",
+   "shop": "mod_Itemmall_accessories"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 147,
+   "y": 246,
+   "dir": 5,
+   "name": "Bows",
+   "sprite": "731",
+   "kind": "shop",
+   "shop": "mod_Itemmall_bows"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 164,
+   "y": 258,
+   "dir": 3,
+   "name": "Staffs / Rods",
+   "sprite": "731",
+   "kind": "shop",
+   "shop": "mod_Itemmall_staffs_rods"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 147,
+   "y": 254,
+   "dir": 5,
+   "name": "Garments",
+   "sprite": "405",
+   "kind": "shop",
+   "shop": "mod_Itemmall_garments"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 164,
+   "y": 242,
+   "dir": 3,
+   "name": "Katars",
+   "sprite": "405",
+   "kind": "shop",
+   "shop": "mod_Itemmall_katars"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 164,
+   "y": 246,
+   "dir": 3,
+   "name": "Lower Headgear",
+   "sprite": "405",
+   "kind": "shop",
+   "shop": "mod_Itemmall_lower_headgear"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 164,
+   "y": 250,
+   "dir": 3,
+   "name": "Middle Headgear",
+   "sprite": "405",
+   "kind": "shop",
+   "shop": "mod_Itemmall_middle_headgear"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 164,
+   "y": 262,
+   "dir": 3,
+   "name": "Upper Headgear",
+   "sprite": "405",
+   "kind": "shop",
+   "shop": "mod_Itemmall_upper_headgear"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 147,
+   "y": 258,
+   "dir": 5,
+   "name": "Headgear 01",
+   "sprite": "832",
+   "kind": "shop",
+   "shop": "mod_Itemmall_headgear_01"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 147,
+   "y": 260,
+   "dir": 5,
+   "name": "Headgear 02",
+   "sprite": "832",
+   "kind": "shop",
+   "shop": "mod_Itemmall_headgear_02"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 147,
+   "y": 262,
+   "dir": 5,
+   "name": "Headgear 03",
+   "sprite": "832",
+   "kind": "shop",
+   "shop": "mod_Itemmall_headgear_03"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 147,
+   "y": 264,
+   "dir": 5,
+   "name": "Headgear 04",
+   "sprite": "832",
+   "kind": "shop",
+   "shop": "mod_Itemmall_headgear_04"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 164,
+   "y": 238,
+   "dir": 3,
+   "name": "Headgear 05",
+   "sprite": "832",
+   "kind": "shop",
+   "shop": "mod_Itemmall_headgear_05"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 154,
+   "y": 284,
+   "dir": 4,
+   "name": "Ammunition",
+   "sprite": "880",
+   "kind": "shop",
+   "shop": "mod_Itemmall_ammunition"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 152,
+   "y": 284,
+   "dir": 4,
+   "name": "Alchemist Dealer",
+   "sprite": "880",
+   "kind": "shop",
+   "shop": "mod_Itemmall_alchemist_dealer",
+   "look_as": "Street Dealer"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 160,
+   "y": 284,
+   "dir": 4,
+   "name": "Street Dealer",
+   "sprite": "880",
+   "kind": "shop",
+   "shop": "mod_Itemmall_street_dealer"
+  },
+  {
+   "mod": "Itemmall",
+   "map": "prontera",
+   "x": 158,
+   "y": 284,
+   "dir": 4,
+   "name": "Sheepy Gonzales",
+   "sprite": "895",
+   "kind": "shop",
+   "shop": "mod_Itemmall_sheepy_gonzales"
+  },
+  {
+   "mod": "standart-npc",
+   "map": "prontera",
+   "x": 154,
+   "y": 195,
+   "dir": 5,
+   "name": "Reset Girl",
+   "kind": "reset",
+   "model": "npc_townsfolk_a"
+  },
+  {
+   "mod": "standart-npc",
+   "map": "prontera",
+   "x": 147,
+   "y": 166,
+   "dir": 5,
+   "name": "Elemental Endower",
+   "kind": "endower",
+   "model": "npc_priest"
+  },
+  {
+   "mod": "standart-npc",
+   "map": "prontera",
+   "x": 147,
+   "y": 172,
+   "dir": 5,
+   "name": "Weight Maxxer",
+   "kind": "weight_max",
+   "model": "npc_townsfolk_b"
+  },
+  {
+   "mod": "standart-npc",
+   "map": "prontera",
+   "x": 164,
+   "y": 172,
+   "dir": 3,
+   "name": "Safe Refiner",
+   "kind": "safe_refiner",
+   "model": "npc_merchant"
+  },
+  {
+   "mod": "remake",
+   "map": "prontera",
+   "x": 171,
+   "y": 179,
+   "dir": 3,
+   "name": "Grade Enhancer",
+   "kind": "grade_enhancer",
+   "model": "npc_merchant"
+  },
+  {
+   "mod": "remake",
+   "map": "prontera",
+   "x": 128,
+   "y": 211,
+   "dir": 5,
+   "name": "Rental Master",
+   "kind": "rental",
+   "model": "npc_townsfolk_b"
+  },
+  {
+   "mod": "remake",
+   "map": "prontera",
+   "x": 164,
+   "y": 166,
+   "dir": 3,
+   "name": "Refinery Master",
+   "kind": "refiner",
+   "model": "npc_merchant",
+   "ro3": "Model_NPC_2Girl3High.glb"
+  },
+  {
+   "mod": "standart-npc",
+   "map": "prontera",
+   "x": 147,
+   "y": 160,
+   "dir": 5,
+   "name": "Card Exchanger",
+   "kind": "card_exchanger",
+   "model": "npc_merchant"
+  },
+  {
+   "mod": "standart-npc",
+   "map": "prontera",
+   "x": 164,
+   "y": 160,
+   "dir": 3,
+   "name": "Universal Enchanter",
+   "kind": "enchanter",
+   "model": "npc_priest",
+   "ro3": "Model_NPC_2MagicmasterHigh.glb"
+  },
+  {
+   "mod": "Lil_Ro_Starter",
+   "map": "prontera",
+   "x": 155,
+   "y": 230,
+   "dir": 4,
+   "name": "Lil Ro Dealer",
+   "sprite": "99",
+   "kind": "shop",
+   "shop": "mod_LilRo_dealer"
+  }
+ ]
+}

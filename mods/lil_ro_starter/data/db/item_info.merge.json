@@ -1,0 +1,27 @@
+{
+ "Lil_Ro_Blade": {
+  "name": "Lil Ro Blade",
+  "desc": [
+   "A light sword forged specially for the Lil Ro remake.",
+   "_______________________",
+   "[color=#0000CC]Type:[/color] Weapon (One-Handed Sword)",
+   "[color=#0000CC]Attack:[/color] 60",
+   "[color=#0000CC]Weight:[/color] 60",
+   "[color=#0000CC]Weapon Level:[/color] 1",
+   "[color=#0000CC]Required Level:[/color] 10",
+   "[color=#0000CC]Jobs:[/color] All"
+  ],
+  "slots": 0
+ },
+ "Lil_Ro_Tonic": {
+  "name": "Lil Ro Tonic",
+  "desc": [
+   "The house specialty of the Lil Ro Dealer: restores a good chunk of HP.",
+   "_______________________",
+   "[color=#0000CC]Type:[/color] Restorative",
+   "[color=#0000CC]Heal:[/color] 200 ~ 300 HP",
+   "[color=#0000CC]Weight:[/color] 8"
+  ],
+  "slots": 0
+ }
+}

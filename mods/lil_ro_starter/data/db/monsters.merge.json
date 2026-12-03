@@ -1,0 +1,46 @@
+{
+ "PORING": {
+  "drops": [
+   {
+    "item": "Jellopy",
+    "rate": 7000
+   },
+   {
+    "item": "Knife_",
+    "rate": 100
+   },
+   {
+    "item": "Sticky_Mucus",
+    "rate": 400
+   },
+   {
+    "item": "Apple",
+    "rate": 1000
+   },
+   {
+    "item": "Empty_Bottle",
+    "rate": 1500
+   },
+   {
+    "item": "Apple",
+    "rate": 150
+   },
+   {
+    "item": "Unripe_Apple",
+    "rate": 20
+   },
+   {
+    "item": "Poring_Card",
+    "rate": 1
+   },
+   {
+    "item": "Lil_Ro_Tonic",
+    "rate": 800
+   },
+   {
+    "item": "Lil_Ro_Blade",
+    "rate": 100
+   }
+  ]
+ }
+}

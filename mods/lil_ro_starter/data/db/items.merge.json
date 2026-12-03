@@ -1,0 +1,44 @@
+{
+ "Lil_Ro_Blade": {
+  "num": 910001,
+  "name": "Lil Ro Blade",
+  "type": "weapon",
+  "price": 2500,
+  "weight": 600,
+  "subtype": "1hSword",
+  "locations": [
+   "Right_Hand"
+  ],
+  "atk": 60,
+  "def": 0,
+  "range": 1,
+  "slots": 0,
+  "weapon_level": 1,
+  "equip_level": 10,
+  "refineable": true,
+  "jobs": [
+   "All"
+  ],
+  "icon": "Sword"
+ },
+ "Lil_Ro_Tonic": {
+  "num": 910002,
+  "name": "Lil Ro Tonic",
+  "type": "usable",
+  "price": 500,
+  "weight": 80,
+  "icon": "Red_Potion",
+  "use": {
+   "type": "heal",
+   "hp": [
+    200,
+    300
+   ],
+   "sp": [
+    0,
+    0
+   ]
+  },
+  "script": "itemheal rand(200,300),0;"
+ }
+}
