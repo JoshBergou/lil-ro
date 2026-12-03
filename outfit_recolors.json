@@ -1,0 +1,85 @@
+{
+ "_doc": "A model's one colour brought to another by the toon shader (recolor_a / recolor_b): hue from (0-1), width, hue to, saturation and value multipliers. The owner's textures stay as they are. Keys: the model's file name, or an outfit's job (lower case) when several outfits share one model (the Kafras).",
+ "models": {
+  "outfit_assassin_m": {
+   "from": 0.982,
+   "width": 0.06,
+   "to": 0.1,
+   "sat": 1.3,
+   "val": 0.87,
+   "why": "owner 2026-10-24: the pink leg wraps to the khaki of the torso's"
+  },
+  "npc_kafra2": {
+   "from": 0.778,
+   "width": 0.09,
+   "to": 0.065,
+   "sat": 1.7,
+   "val": 0.42,
+   "why": "owner 2026-11-30: \"recreate the kafras completely, with their art based on our original kafra ... the same dimensions and art style as the kafra I created\": her model and texture, her lavender hair (hue 0.745-0.826) turned to the dark brown of the 4_F_KAFRA2 sprite"
+  },
+  "npc_kafra3": {
+   "from": 0.778,
+   "width": 0.09,
+   "to": 0.05,
+   "sat": 2.1,
+   "val": 0.6,
+   "why": "owner 2026-11-30: \"recreate the kafras completely, with their art based on our original kafra ... the same dimensions and art style as the kafra I created\": her model and texture, her lavender hair (hue 0.745-0.826) turned to the chestnut brown of the 4_F_KAFRA3 sprite"
+  },
+  "npc_kafra4": {
+   "from": 0.778,
+   "width": 0.09,
+   "to": 0.075,
+   "sat": 3.8,
+   "val": 1.45,
+   "why": "owner 2026-11-30: \"recreate the kafras completely, with their art based on our original kafra ... the same dimensions and art style as the kafra I created\": her model and texture, her lavender hair (hue 0.745-0.826) turned to the ginger orange of the 4_F_KAFRA4 sprite"
+  },
+  "npc_kafra5": {
+   "from": 0.778,
+   "width": 0.09,
+   "to": 0.965,
+   "sat": 1.6,
+   "val": 1.3,
+   "why": "owner 2026-11-30: \"recreate the kafras completely, with their art based on our original kafra ... the same dimensions and art style as the kafra I created\": her model and texture, her lavender hair (hue 0.745-0.826) turned to the soft pink of the 4_F_KAFRA5 sprite"
+  },
+  "npc_kafra6": {
+   "from": 0.778,
+   "width": 0.09,
+   "to": 0.125,
+   "sat": 1.9,
+   "val": 1.5,
+   "why": "owner 2026-11-30: \"recreate the kafras completely, with their art based on our original kafra ... the same dimensions and art style as the kafra I created\": her model and texture, her lavender hair (hue 0.745-0.826) turned to the blonde of the 4_F_KAFRA6 sprite"
+  },
+  "npc_kafra7": {
+   "from": 0.778,
+   "width": 0.09,
+   "to": 0.31,
+   "sat": 1.7,
+   "val": 1.0,
+   "why": "owner 2026-11-30: \"recreate the kafras completely, with their art based on our original kafra ... the same dimensions and art style as the kafra I created\": her model and texture, her lavender hair (hue 0.745-0.826) turned to the green of the 4_F_KAFRA7 sprite"
+  },
+  "npc_kafra8": {
+   "from": 0.778,
+   "width": 0.09,
+   "to": 0.58,
+   "sat": 2.2,
+   "val": 1.2,
+   "why": "owner 2026-11-30: \"recreate the kafras completely, with their art based on our original kafra ... the same dimensions and art style as the kafra I created\": her model and texture, her lavender hair (hue 0.745-0.826) turned to the blue of the 4_F_KAFRA8 sprite"
+  },
+  "npc_kafra9": {
+   "from": 0.778,
+   "width": 0.09,
+   "to": 0.995,
+   "sat": 2.5,
+   "val": 1.1,
+   "why": "owner 2026-11-30: \"recreate the kafras completely, with their art based on our original kafra ... the same dimensions and art style as the kafra I created\": her model and texture, her lavender hair (hue 0.745-0.826) turned to the red of the 4_F_KAFRA9 sprite"
+  },
+  "npc_agentkafra": {
+   "from": 0.778,
+   "width": 0.09,
+   "to": 0.72,
+   "sat": 0.6,
+   "val": 0.75,
+   "why": "owner 2026-11-30: \"recreate the kafras completely, with their art based on our original kafra ... the same dimensions and art style as the kafra I created\": her model and texture, her lavender hair (hue 0.745-0.826) turned to the slate grey-violet of the 4_F_AGENTKAFRA sprite"
+  }
+ }
+}

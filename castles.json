@@ -1,0 +1,10 @@
+{
+ "_doc": "Castles and their owners. guild_emblem: res:// path of the owning guild's emblem (null = unconquered: the flags fly white to purple). The guild system will write this at runtime.",
+ "castles": {
+  "prtg_cas01": {"name": "Kriemhild", "guild": null, "guild_emblem": null},
+  "prtg_cas02": {"name": "Swanhild", "guild": null, "guild_emblem": null},
+  "prtg_cas03": {"name": "Fadhgridh", "guild": null, "guild_emblem": null},
+  "prtg_cas04": {"name": "Skoegul", "guild": null, "guild_emblem": null},
+  "prtg_cas05": {"name": "Gondul", "guild": null, "guild_emblem": null}
+ }
+}

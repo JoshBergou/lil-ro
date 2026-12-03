@@ -1,0 +1,904 @@
+{
+ "_doc": "Icons for the items the RO client has none for (owner 2026-11-13: \"fill the 134 gaps\").",
+ "items": {
+  "2020maypay_04": {
+   "icon": "meow_paycheck"
+  },
+  "2023Seppay_05": {
+   "icon": "meow_paycheck"
+  },
+  "2anny": {
+   "icon": "mystic_orb"
+  },
+  "ABUNDANCE": {
+   "icon": "abundance"
+  },
+  "Acol_Book_Misc": {
+   "icon": "class_book"
+  },
+  "Acol_Book_Practice": {
+   "icon": "class_book"
+  },
+  "Archer_Book_Misc": {
+   "icon": "class_book"
+  },
+  "Archer_Book_Practice": {
+   "icon": "class_book"
+  },
+  "Assassin_Mask": {
+   "ro": 5096,
+   "like": "Assassin_Mask_"
+  },
+  "Bubble_Gum_Green": {
+   "ro": 12210,
+   "like": "Bubble_Gum"
+  },
+  "Bubble_Gum_Orange": {
+   "ro": 12210,
+   "like": "Bubble_Gum"
+  },
+  "Bubble_Gum_Red": {
+   "ro": 12210,
+   "like": "Bubble_Gum"
+  },
+  "Bubble_Gum_Token": {
+   "ro": 12210,
+   "like": "Bubble_Gum"
+  },
+  "Bubble_Gum_Yellow": {
+   "ro": 12210,
+   "like": "Bubble_Gum"
+  },
+  "Cat_Can_BR": {
+   "icon": "cat_food"
+  },
+  "Changed_Hydra_Ball": {
+   "icon": "hydra_ball"
+  },
+  "China_Marble01": {
+   "icon": "mystic_orb"
+  },
+  "China_Marble02": {
+   "icon": "mystic_orb"
+  },
+  "China_Marble03": {
+   "icon": "mystic_orb"
+  },
+  "China_Marble04": {
+   "icon": "mystic_orb"
+  },
+  "China_Marble05": {
+   "icon": "mystic_orb"
+  },
+  "China_Marble06": {
+   "icon": "mystic_orb"
+  },
+  "China_Marble07": {
+   "icon": "mystic_orb"
+  },
+  "Clinging_Doram_1": {
+   "icon": "siamese_cat_hat"
+  },
+  "Coca_Cola": {
+   "icon": "cola_bottle"
+  },
+  "Coffee": {
+   "icon": "coffee_cup"
+  },
+  "Coke_No_Cal": {
+   "icon": "cola_bottle"
+  },
+  "Coke_Zero": {
+   "icon": "cola_bottle"
+  },
+  "Comp_MeawFoxtail": {
+   "ro": 26155,
+   "like": "MeawFoxtail"
+  },
+  "Comp_Scarlet_Worm_TH": {
+   "ro": 28424,
+   "like": "PlumpyWormCharm"
+  },
+  "Comp_Unkn_Hero_SU": {
+   "icon": "hero_ring"
+  },
+  "Copper_Coin_": {
+   "ro": 673,
+   "like": "Copper_Coin"
+  },
+  "Cosmic_Alice_Egg": {
+   "ro": 9027,
+   "like": "Alice_Egg"
+  },
+  "Cosmic_Armlet_Of_Obedience": {
+   "ro": 639,
+   "like": "Armlet_Of_Obedience"
+  },
+  "Cosmic_Baby_Desert_Wolf_Egg": {
+   "ro": 9010,
+   "like": "Baby_Desert_Wolf_Egg"
+  },
+  "Cosmic_Bacsojin_Egg": {
+   "ro": 9039,
+   "like": "Bacsojin_Egg"
+  },
+  "Cosmic_Baked_Yam": {
+   "ro": 633,
+   "like": "Baked_Yam"
+  },
+  "Cosmic_Bapho_Jr._Egg": {
+   "ro": 9024,
+   "like": "Bapho_Jr._Egg"
+  },
+  "Cosmic_Bitter_Herb": {
+   "ro": 621,
+   "like": "Bitter_Herb"
+  },
+  "Cosmic_Bongun_Egg": {
+   "ro": 9025,
+   "like": "Bongun_Egg"
+  },
+  "Cosmic_Book_Of_Devil": {
+   "ro": 642,
+   "like": "Book_Of_Devil"
+  },
+  "Cosmic_Boy's_Naivety": {
+   "ro": 12373,
+   "like": "Boy's_Naivety"
+  },
+  "Cosmic_Charming_Lotus": {
+   "ro": 12365,
+   "like": "Charming_Lotus"
+  },
+  "Cosmic_Chonchon_Egg": {
+   "ro": 9006,
+   "like": "Chonchon_Egg"
+  },
+  "Cosmic_Chung_E_Egg": {
+   "ro": 9030,
+   "like": "Chung_E_Egg"
+  },
+  "Cosmic_Civil_Servant_Egg": {
+   "ro": 9040,
+   "like": "Civil_Servant_Egg"
+  },
+  "Cosmic_Contracts_In_Shadow": {
+   "ro": 641,
+   "like": "Contracts_In_Shadow"
+  },
+  "Cosmic_Deadly_Noxious_Herb": {
+   "ro": 631,
+   "like": "Deadly_Noxious_Herb"
+  },
+  "Cosmic_Delicious_Shaved_Ice": {
+   "ro": 12361,
+   "like": "Delicious_Shaved_Ice"
+  },
+  "Cosmic_Deviruchi_Egg": {
+   "ro": 9023,
+   "like": "Deviruchi_Egg"
+  },
+  "Cosmic_Dew_Laden_Moss": {
+   "ro": 630,
+   "like": "Dew_Laden_Moss"
+  },
+  "Cosmic_Diabolic_Egg": {
+   "ro": 9036,
+   "like": "Diabolic_Egg"
+  },
+  "Cosmic_Dokkaebi_Egg": {
+   "ro": 9019,
+   "like": "Dokkaebi_Egg"
+  },
+  "Cosmic_Drops_Egg": {
+   "ro": 9002,
+   "like": "Drops_Egg"
+  },
+  "Cosmic_Dullahan_Egg": {
+   "ro": 9049,
+   "like": "Dullahan_Egg"
+  },
+  "Cosmic_Earthworm_The_Dude": {
+   "ro": 623,
+   "like": "Earthworm_The_Dude"
+  },
+  "Cosmic_Fan_Of_Wind": {
+   "ro": 12358,
+   "like": "Fan_Of_Wind"
+  },
+  "Cosmic_Fatty_Chubby_Earthworm": {
+   "ro": 632,
+   "like": "Fatty_Chubby_Earthworm"
+  },
+  "Cosmic_Fit_Pipe": {
+   "ro": 12363,
+   "like": "Fit_Pipe"
+  },
+  "Cosmic_Flail_Goblin_Egg": {
+   "ro": 9033,
+   "like": "Flail_Goblin_Egg"
+  },
+  "Cosmic_Flail_Goblin_Ring": {
+   "ro": 14570,
+   "like": "Flail_Goblin_Ring"
+  },
+  "Cosmic_Flaming_Ice": {
+   "ro": 12374,
+   "like": "Flaming_Ice"
+  },
+  "Cosmic_Goblin_Leader_Egg": {
+   "ro": 9046,
+   "like": "Goblin_Leader_Egg"
+  },
+  "Cosmic_Golem_Egg": {
+   "ro": 9053,
+   "like": "Golem_Egg"
+  },
+  "Cosmic_Green_Petite_Egg": {
+   "ro": 9022,
+   "like": "Green_Petite_Egg"
+  },
+  "Cosmic_Gril's_Naivety": {
+   "ro": 12370,
+   "like": "Gril's_Naivety"
+  },
+  "Cosmic_Gril_Doll": {
+   "ro": 12366,
+   "like": "Gril_Doll"
+  },
+  "Cosmic_Guard_Potion": {
+   "ro": 14542,
+   "like": "B_Def_Potion"
+  },
+  "Cosmic_Hammer_Goblin_Egg": {
+   "ro": 9034,
+   "like": "Hammer_Goblin_Egg"
+  },
+  "Cosmic_Hammer_Goblin_Ring": {
+   "ro": 14571,
+   "like": "Hammer_Goblin_Ring"
+  },
+  "Cosmic_Heart_Of_Her": {
+   "ro": 659,
+   "like": "Heart_Of_Her"
+  },
+  "Cosmic_Hell_Contract": {
+   "ro": 12372,
+   "like": "Hell_Contract"
+  },
+  "Cosmic_Holy_Marble": {
+   "ro": 14572,
+   "like": "Holy_Marble"
+  },
+  "Cosmic_Horror_Of_Tribe": {
+   "ro": 635,
+   "like": "Horror_Of_Tribe"
+  },
+  "Cosmic_Hunter_Fly_Egg": {
+   "ro": 9008,
+   "like": "Hunter_Fly_Egg"
+  },
+  "Cosmic_Imp_Egg": {
+   "ro": 9056,
+   "like": "Imp_Egg"
+  },
+  "Cosmic_Incubus_Egg": {
+   "ro": 9052,
+   "like": "Incubus_Egg"
+  },
+  "Cosmic_Isis_Egg": {
+   "ro": 9021,
+   "like": "Isis_Egg"
+  },
+  "Cosmic_Knife_Goblin_Egg": {
+   "ro": 9032,
+   "like": "Knife_Goblin_Egg"
+  },
+  "Cosmic_Knife_Goblin_Ring": {
+   "ro": 14569,
+   "like": "Knife_Goblin_Ring"
+  },
+  "Cosmic_Kuloren": {
+   "ro": 12362,
+   "like": "Kuloren"
+  },
+  "Cosmic_Leaf_Cat_Egg": {
+   "ro": 9041,
+   "like": "Leaf_Cat_Egg"
+  },
+  "Cosmic_Loli_Ruri_Egg": {
+   "ro": 9042,
+   "like": "Loli_Ruri_Egg"
+  },
+  "Cosmic_Lunatic_Egg": {
+   "ro": 9004,
+   "like": "Lunatic_Egg"
+  },
+  "Cosmic_Lusty_Iron": {
+   "ro": 625,
+   "like": "Lusty_Iron"
+  },
+  "Cosmic_Luxury_Whisky_Bottle": {
+   "ro": 12367,
+   "like": "Luxury_Whisky_Bottle"
+  },
+  "Cosmic_Magical_Lithography": {
+   "ro": 12371,
+   "like": "Magical_Lithography"
+  },
+  "Cosmic_Marionette_Egg": {
+   "ro": 9043,
+   "like": "Marionette_Egg"
+  },
+  "Cosmic_Medusa_Egg": {
+   "ro": 9050,
+   "like": "Medusa_Egg"
+  },
+  "Cosmic_Miyabi_Ningyo_Egg": {
+   "ro": 9048,
+   "like": "Miyabi_Ningyo_Egg"
+  },
+  "Cosmic_Monster_Juice": {
+   "ro": 626,
+   "like": "Monster_Juice"
+  },
+  "Cosmic_Munak_Egg": {
+   "ro": 9018,
+   "like": "Munak_Egg"
+  },
+  "Cosmic_Nightmare_Terror_Egg": {
+   "ro": 9054,
+   "like": "Nightmare_Terror_Egg"
+  },
+  "Cosmic_No_Recipient": {
+   "ro": 636,
+   "like": "No_Recipient"
+  },
+  "Cosmic_Oilpalm_Coconut": {
+   "ro": 12369,
+   "like": "Oilpalm_Coconut"
+  },
+  "Cosmic_Old_Broom": {
+   "ro": 637,
+   "like": "Old_Broom"
+  },
+  "Cosmic_Orange_Juice": {
+   "ro": 620,
+   "like": "Orange_Juice"
+  },
+  "Cosmic_Orc_Warrior_Egg": {
+   "ro": 9017,
+   "like": "Orc_Warrior_Egg"
+  },
+  "Cosmic_PecoPeco_Egg": {
+   "ro": 9014,
+   "like": "PecoPeco_Egg"
+  },
+  "Cosmic_Picky_Egg": {
+   "ro": 9005,
+   "like": "Picky_Egg"
+  },
+  "Cosmic_Poison_Spore_Egg": {
+   "ro": 9013,
+   "like": "Poison_Spore_Egg"
+  },
+  "Cosmic_Poporing_Egg": {
+   "ro": 9003,
+   "like": "Poporing_Egg"
+  },
+  "Cosmic_Poring_Egg": {
+   "ro": 9001,
+   "like": "Poring_Egg"
+  },
+  "Cosmic_Power_Potion": {
+   "ro": 682,
+   "like": "Realgar_Wine"
+  },
+  "Cosmic_Prohibition_Red_Candle": {
+   "ro": 660,
+   "like": "Prohibition_Red_Candle"
+  },
+  "Cosmic_Rainbow_Carrot": {
+   "ro": 622,
+   "like": "Rainbow_Carrot"
+  },
+  "Cosmic_Red_Burning_Stone": {
+   "ro": 14573,
+   "like": "Red_Burning_Stone"
+  },
+  "Cosmic_Red_Deleter_Egg": {
+   "ro": 9035,
+   "like": "Red_Deleter_Egg"
+  },
+  "Cosmic_Rocker_Egg": {
+   "ro": 9011,
+   "like": "Rocker_Egg"
+  },
+  "Cosmic_Rotten_Fish": {
+   "ro": 624,
+   "like": "Rotten_Fish"
+  },
+  "Cosmic_Savage_Bebe_Egg": {
+   "ro": 9009,
+   "like": "Savage_Bebe_Egg"
+  },
+  "Cosmic_Shining_Stone": {
+   "ro": 640,
+   "like": "Shining_Stone"
+  },
+  "Cosmic_Shinobi_Egg": {
+   "ro": 9044,
+   "like": "Shinobi_Egg"
+  },
+  "Cosmic_Shiny_Wing_Gown": {
+   "ro": 12357,
+   "like": "Shiny_Wing_Gown"
+  },
+  "Cosmic_Silver_Knife_Of_Chaste": {
+   "ro": 638,
+   "like": "Silver_Knife_Of_Chaste"
+  },
+  "Cosmic_Singing_Flower": {
+   "ro": 629,
+   "like": "Singing_Flower"
+  },
+  "Cosmic_Skull_Of_Vagabond": {
+   "ro": 14574,
+   "like": "Skull_Of_Vagabond"
+  },
+  "Cosmic_Smokie_Egg": {
+   "ro": 9015,
+   "like": "Smokie_Egg"
+  },
+  "Cosmic_Sohee_Egg": {
+   "ro": 9020,
+   "like": "Sohee_Egg"
+  },
+  "Cosmic_Splendid_Mirror": {
+   "ro": 12368,
+   "like": "Splendid_Mirror"
+  },
+  "Cosmic_Spore_Egg": {
+   "ro": 9012,
+   "like": "Spore_Egg"
+  },
+  "Cosmic_Staff_Of_Leader": {
+   "ro": 12364,
+   "like": "Staff_Of_Leader"
+  },
+  "Cosmic_Steel_Chonchon_Egg": {
+   "ro": 9007,
+   "like": "Steel_Chonchon_Egg"
+  },
+  "Cosmic_Stone_Shooter_Egg": {
+   "ro": 9051,
+   "like": "Stone_Shooter_Egg"
+  },
+  "Cosmic_Succubus_Egg": {
+   "ro": 9055,
+   "like": "Succubus_Egg"
+  },
+  "Cosmic_Sway_Apron": {
+   "ro": 661,
+   "like": "Sway_Apron"
+  },
+  "Cosmic_Sweet_Milk": {
+   "ro": 627,
+   "like": "Sweet_Milk"
+  },
+  "Cosmic_Tantanmen": {
+   "ro": 12395,
+   "like": "Tantanmen"
+  },
+  "Cosmic_Tropical_Banana": {
+   "ro": 634,
+   "like": "Tropical_Banana"
+  },
+  "Cosmic_Unripe_Apple": {
+   "ro": 619,
+   "like": "Unripe_Apple"
+  },
+  "Cosmic_Very_Red_Juice": {
+   "ro": 12360,
+   "like": "Very_Red_Juice"
+  },
+  "Cosmic_Very_Soft_Plant": {
+   "ro": 12359,
+   "like": "Very_Soft_Plant"
+  },
+  "Cosmic_Wanderer_Egg": {
+   "ro": 9037,
+   "like": "Wanderer_Egg"
+  },
+  "Cosmic_Well_Dried_Bone": {
+   "ro": 628,
+   "like": "Well_Dried_Bone"
+  },
+  "Cosmic_Whisper_Egg": {
+   "ro": 9045,
+   "like": "Whisper_Egg"
+  },
+  "Cosmic_Wicked_Nymph_Egg": {
+   "ro": 9047,
+   "like": "Wicked_Nymph_Egg"
+  },
+  "Cosmic_Yoyo_Egg": {
+   "ro": 9016,
+   "like": "Yoyo_Egg"
+  },
+  "Cosmic_Zherlthsh_Egg": {
+   "ro": 9026,
+   "like": "Zherlthsh_Egg"
+  },
+  "Diana_Suits": {
+   "icon": "diana_coat"
+  },
+  "Dr_Life_Potion_02": {
+   "ro": 511,
+   "like": "Green_Herb"
+  },
+  "E_Adrenaline_Scroll": {
+   "ro": 12220,
+   "like": "Adrenaline_Scroll"
+  },
+  "E_B_Def_Potion": {
+   "ro": 14542,
+   "like": "B_Def_Potion"
+  },
+  "E_B_Mdef_Potion": {
+   "ro": 14544,
+   "like": "B_Mdef_Potion"
+  },
+  "E_Bow_Of_Rudra_C": {
+   "ro": 1720,
+   "like": "Bow_Of_Rudra"
+  },
+  "E_Cloth_Dye_Coupon": {
+   "ro": 7622,
+   "like": "New_Style_Coupon"
+  },
+  "E_Cloth_Dye_Coupon2": {
+   "ro": 7622,
+   "like": "New_Style_Coupon"
+  },
+  "E_Convex_Mirror": {
+   "ro": 12214,
+   "like": "Convex_Mirror"
+  },
+  "E_Dun_Tele_Scroll1": {
+   "ro": 14527,
+   "like": "Dun_Tele_Scroll1"
+  },
+  "E_Enriched_Elunium": {
+   "ro": 7619,
+   "like": "Enriched_Elunium"
+  },
+  "E_Enriched_Oridecon": {
+   "ro": 7620,
+   "like": "Enriched_Oridecon"
+  },
+  "E_Happy_Box": {
+   "ro": 6126,
+   "like": "Happy_Box"
+  },
+  "E_Insurance": {
+   "ro": 12209,
+   "like": "Insurance"
+  },
+  "E_Kafra_Card": {
+   "ro": 12211,
+   "like": "Kafra_Card"
+  },
+  "E_Marriage_Covenant": {
+   "ro": 6026,
+   "like": "Marriage_Covenant"
+  },
+  "E_Max_Weight_Up_Scroll": {
+   "ro": 7776,
+   "like": "Max_Weight_Up_Scroll"
+  },
+  "E_Mysterious_Dyestuff": {
+   "ro": 6220,
+   "like": "Mysterious_Dyestuff"
+  },
+  "E_Neuralizer": {
+   "ro": 12213,
+   "like": "Neuralizer"
+  },
+  "E_New_Style_Coupon": {
+   "ro": 7622,
+   "like": "New_Style_Coupon"
+  },
+  "E_Siege_Teleport_Scroll": {
+   "ro": 14591,
+   "like": "Siege_Teleport_Scroll"
+  },
+  "E_Wind_Walk_10_Scroll": {
+   "ro": 12219,
+   "like": "Wind_Walk_10_Scroll"
+  },
+  "Examination1": {
+   "icon": "exam_paper"
+  },
+  "Examination2": {
+   "icon": "exam_paper"
+  },
+  "Examination3": {
+   "icon": "exam_paper"
+  },
+  "Examination4": {
+   "icon": "exam_paper"
+  },
+  "Examination5": {
+   "icon": "exam_paper"
+  },
+  "Examination6": {
+   "icon": "exam_paper"
+  },
+  "Fanta_Zero_Lemon": {
+   "icon": "lemon_soda"
+  },
+  "First_Leaf_Tea": {
+   "ro": 712,
+   "like": "Flower"
+  },
+  "GB_B_Fox": {
+   "ro": 1684,
+   "like": "Long_Foxtail"
+  },
+  "Grade_Ticket_A": {
+   "ro": 6238,
+   "like": "Guarantee_Weapon_11Up"
+  },
+  "Grade_Ticket_B": {
+   "ro": 6238,
+   "like": "Guarantee_Weapon_11Up"
+  },
+  "Grade_Ticket_C": {
+   "ro": 6238,
+   "like": "Guarantee_Weapon_11Up"
+  },
+  "Grade_Ticket_D": {
+   "ro": 6238,
+   "like": "Guarantee_Weapon_11Up"
+  },
+  "Gun_Book_Misc": {
+   "icon": "class_book"
+  },
+  "Gun_Book_Practice": {
+   "icon": "class_book"
+  },
+  "Internet_Cafe4": {
+   "ro": 12282,
+   "like": "Internet_Cafe1"
+  },
+  "Jujube": {
+   "icon": "jujube"
+  },
+  "Kamaitachi_I": {
+   "ro": 13009,
+   "like": "Kamaitachi"
+  },
+  "Loyal_Ring1_Box": {
+   "ro": 12955,
+   "like": "Ring_Box"
+  },
+  "Loyal_Ring2_Box": {
+   "ro": 12955,
+   "like": "Ring_Box"
+  },
+  "Loyal_Ring3": {
+   "icon": "hero_ring"
+  },
+  "Loyal_Ring3_Box": {
+   "ro": 12955,
+   "like": "Ring_Box"
+  },
+  "MAAMOUL_": {
+   "icon": "maamoul"
+  },
+  "MVP_Tele_Scroll": {
+   "ro": 14527,
+   "like": "Dun_Tele_Scroll1"
+  },
+  "Mage_Book_Misc": {
+   "icon": "class_book"
+  },
+  "Mage_Book_Practice": {
+   "icon": "class_book"
+  },
+  "Melon_Foxtail": {
+   "ro": 1684,
+   "like": "Long_Foxtail"
+  },
+  "Mer_Book_Misc": {
+   "icon": "class_book"
+  },
+  "Mer_Book_Practice": {
+   "icon": "class_book"
+  },
+  "Mirage_Foxtail": {
+   "ro": 26143,
+   "like": "Diva_Foxtail"
+  },
+  "Muscle_Story": {
+   "ro": 1550,
+   "like": "Book"
+  },
+  "Neptune_ArmorDoram_TH": {
+   "icon": "neptune_armor"
+  },
+  "New_Gift_Envelope": {
+   "ro": 12134,
+   "like": "Red_Envelope"
+  },
+  "Ninja_Book_Misc": {
+   "icon": "class_book"
+  },
+  "Ninja_Book_Practice": {
+   "icon": "class_book"
+  },
+  "Phoenix_Foxtail": {
+   "ro": 1684,
+   "like": "Long_Foxtail"
+  },
+  "Quest_Tele_Scroll": {
+   "ro": 14527,
+   "like": "Dun_Tele_Scroll1"
+  },
+  "Racing_C_Doram": {
+   "icon": "racing_cap"
+  },
+  "Rainbow_Foxtail": {
+   "ro": 1684,
+   "like": "Long_Foxtail"
+  },
+  "Reward_List_Book": {
+   "ro": 1550,
+   "like": "Book"
+  },
+  "Reward_List_Book2": {
+   "ro": 1550,
+   "like": "Book"
+  },
+  "Rune_Kn_Test_Int": {
+   "icon": "exam_paper"
+  },
+  "SN_Book_Misc": {
+   "icon": "class_book"
+  },
+  "SN_Book_Practice": {
+   "icon": "class_book"
+  },
+  "SP_B_Fox": {
+   "ro": 1684,
+   "like": "Long_Foxtail"
+  },
+  "Sakura_Milk_Tea": {
+   "icon": "sakura_drink"
+  },
+  "Sakura_Mist": {
+   "icon": "sakura_drink"
+  },
+  "Scarlet_Worm_TH": {
+   "ro": 28424,
+   "like": "PlumpyWormCharm"
+  },
+  "Seagate_Mark": {
+   "icon": "seagate_mark"
+  },
+  "Silver_Coin_": {
+   "ro": 675,
+   "like": "Silver_Coin"
+  },
+  "Sound_of_Catbell": {
+   "ro": 5051,
+   "like": "Kitty_Bell"
+  },
+  "Spring_Stanza1": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza10": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza11": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza12": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza13": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza14": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza15": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza16": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza17": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza18": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza19": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza2": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza20": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza21": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza22": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza23": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza3": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza4": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza5": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza6": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza7": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza8": {
+   "icon": "spring_stanza"
+  },
+  "Spring_Stanza9": {
+   "icon": "spring_stanza"
+  },
+  "Swordman_Book_Practice": {
+   "icon": "class_book"
+  },
+  "Swrodman_Book_Misc": {
+   "icon": "class_book"
+  },
+  "TK_Book_Misc": {
+   "icon": "class_book"
+  },
+  "TK_Book_Practice": {
+   "icon": "class_book"
+  },
+  "Thief_Book_Misc": {
+   "icon": "class_book"
+  },
+  "Thief_Book_Practice": {
+   "icon": "class_book"
+  },
+  "Traditional_Firecrack": {
+   "ro": 12018,
+   "like": "Fire_Cracker"
+  },
+  "Unknown_Hero_Ring_SU": {
+   "icon": "hero_ring"
+  },
+  "Variant_Foxtail": {
+   "ro": 26143,
+   "like": "Diva_Foxtail"
+  },
+  "WhiteknightFox": {
+   "ro": 1684,
+   "like": "Long_Foxtail"
+  },
+  "Woven_Wool": {
+   "icon": "woven_wool"
+  }
+ }
+}

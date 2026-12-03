@@ -1,0 +1,72 @@
+{
+ "_doc": "Portals the client's map data lacks, added when a map loads (WorldMap.load_info) and in the travel table (tools/pipeline/travel_graph.py). Owner 2026-11-30: 'the swordsman guild is missing a warp portal that would lead to the job change quest, fix that there and in all job changing maps that it could occur as well'. tools/pipeline/quest_reach.py lists quest NPCs nobody can walk to. job_sword1: the ends of the course's three stages (rAthena's 'Test Hall Staff#swd_7-9' touch portals, dropped by the import: there was no way from stage 1 to stage 2, owner 2026-11-30).",
+ "izlude_in": [
+  {
+   "x": 62,
+   "y": 169,
+   "sx": 1,
+   "sy": 2,
+   "to": "izlude_in",
+   "tx": 40,
+   "ty": 169,
+   "name": "fix_sword_testhall"
+  }
+ ],
+ "yuno_in05": [
+  {
+   "x": 152,
+   "y": 142,
+   "sx": 1,
+   "sy": 1,
+   "to": "yuno_in05",
+   "tx": 50,
+   "ty": 85,
+   "name": "fix_ymir_heart"
+  }
+ ],
+ "job_sword1": [
+  {
+   "x": 192,
+   "y": 244,
+   "sx": 1,
+   "sy": 3,
+   "to": "job_sword1",
+   "tx": 215,
+   "ty": 244,
+   "name": "fix_swd_end1"
+  },
+  {
+   "x": 193,
+   "y": 207,
+   "sx": 1,
+   "sy": 3,
+   "to": "job_sword1",
+   "tx": 215,
+   "ty": 205,
+   "name": "fix_swd_end2"
+  },
+  {
+   "x": 193,
+   "y": 168,
+   "sx": 1,
+   "sy": 3,
+   "to": "job_sword1",
+   "tx": 215,
+   "ty": 167,
+   "name": "fix_swd_end3"
+  }
+ ],
+ "y_airport": [
+  {
+   "x": 142,
+   "y": 60,
+   "sx": 1,
+   "sy": 1,
+   "to": "yuno",
+   "tx": 50,
+   "ty": 240,
+   "name": "jairp4",
+   "why": "owner 2026-12-02 'the airship portals have no exit portals': Juno's upper airport hall had no way back down (Lighthalzen's lairp4 / Einbroch's ein_ap02a stand at the same spot)"
+  }
+ ]
+}

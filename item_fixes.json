@@ -1,0 +1,781 @@
+{
+ "items": {
+  "29Fruit": {
+   "name": "29 Fruit"
+  },
+  "Acidbomb_10_Box": {
+   "name": "Acid Bomb Box(10)"
+  },
+  "Acolyte_Card_Box": {
+   "name": "Acolyte Set Card Box"
+  },
+  "Acti_Potion": {
+   "name": "Energizing Potion"
+  },
+  "Alice_Scroll": {
+   "name": "Alice Summon Book"
+  },
+  "All_In_One_Ring_Box": {
+   "name": "All in One Ring Box"
+  },
+  "Angeling_Potion": {
+   "name": "Angelring Potion"
+  },
+  "Archer_Card_Box": {
+   "name": "Archer Set Card Box"
+  },
+  "Arrow_Of_Elf_Cntr": {
+   "name": "Elf's Arrow Quiver"
+  },
+  "Aspersio_5_Scroll_Box": {
+   "name": "Aspersio Scroll Box(10)"
+  },
+  "Asprika_Piece_Box": {
+   "script": "getitem 2541,1;",
+   "note": "Holds one Asprika."
+  },
+  "Assumptio_5_Scroll_Box": {
+   "name": "Assumptio Scroll Box(10)"
+  },
+  "Attend_10Day_Box": {
+   "name": "Attendance 10day Box"
+  },
+  "Attend_15Day_Box": {
+   "name": "Attendance 15day Box"
+  },
+  "Attend_20Day_Box": {
+   "name": "Attendance 20day Box"
+  },
+  "Attend_25Day_Box": {
+   "name": "Attendance 25day Box"
+  },
+  "Attend_3Day_Box": {
+   "name": "Attendance 3day Box"
+  },
+  "Attend_7Day_Box": {
+   "name": "Attendance 7day Box"
+  },
+  "BRO_Package_1": {
+   "script": "getitem 12215,20; getitem 12216,20; getitem 12219,20; getitem 12220,20;"
+  },
+  "Bard_Dancer_Card_Box": {
+   "name": "Rogue Card Box"
+  },
+  "Battle_Manual_Box": {
+   "name": "Battle Manual Box(10)"
+  },
+  "Beef_Toast": {
+   "name": "Bifrost"
+  },
+  "Black_Treasure_Box": {
+   "script": "getgroupitem(IG_BLUEBOX);",
+   "note": "Opens like an Old Blue Box.",
+   "name": "Black Treasure Chest"
+  },
+  "Blessing_10_Scroll_Box": {
+   "name": "Blessing Scroll Box(10)"
+  },
+  "Blue_Herb_Box2": {
+   "name": "Blue Herb Box"
+  },
+  "Blue_Potion_Box": {
+   "name": "Light Blue Potion Box"
+  },
+  "Brynhild_Piece_Box": {
+   "script": "getitem 2383,1;",
+   "note": "Holds one Brynhild."
+  },
+  "Brysinggamen_Piece_Box": {
+   "script": "getitem 2630,1;",
+   "note": "Holds one Brisingamen.",
+   "name": "Brisingamen Keep Box"
+  },
+  "Bubble_Gum_Box": {
+   "name": "Bubble Gum Box(10)"
+  },
+  "Bubble_Gum_Green": {
+   "name": "Green Bubble Gum"
+  },
+  "Bubble_Gum_Orange": {
+   "name": "Orange Bubble Gum"
+  },
+  "Bubble_Gum_Plus": {
+   "name": "Bubble Gum+"
+  },
+  "Bubble_Gum_Red": {
+   "name": "Red Bubble Gum"
+  },
+  "Bubble_Gum_Yellow": {
+   "name": "Yellow Bubble Gum"
+  },
+  "Buddah_Scroll": {
+   "name": "Disbelief Scroll"
+  },
+  "Castle_Treasure_Box": {
+   "name": "Castle Treasure Chest"
+  },
+  "Chalcenodny_Box": {
+   "script": "getgroupitem(IG_GIFTBOX);",
+   "name": "Treasure Box"
+  },
+  "Chance_Box": {
+   "name": "Box of Opportunity"
+  },
+  "Charm_Of_Happiness": {
+   "name": "Charm of Happiness"
+  },
+  "Charm_Of_Luck": {
+   "name": "Lucky Charm"
+  },
+  "Cheer_Scarf10_Box": {
+   "name": "Cheering Scarf Box"
+  },
+  "Cheer_Scarf10_Box2": {
+   "name": "Cheering Scarf Box"
+  },
+  "Cheer_Scarf2_Box": {
+   "name": "Cheering Scarf II Box"
+  },
+  "Cheer_Scarf3_Box": {
+   "name": "Cheering Scarf Box"
+  },
+  "Cheer_Scarf4_Box": {
+   "name": "Cheering Scarf Box"
+  },
+  "Cheer_Scarf6_Box": {
+   "name": "Cheering Scarf Box"
+  },
+  "Cheer_Scarf8_Box": {
+   "name": "Cheering Scarf Box"
+  },
+  "Cheer_Scarf_Box": {
+   "name": "Cheering Scarf Box"
+  },
+  "Clothing_Dye_Coupon": {
+   "name": "New Clothing Dye Coupon"
+  },
+  "Clothing_Dye_Coupon_II": {
+   "name": "Original Clothing Dye Coupon"
+  },
+  "Convex_Mirror_Box": {
+   "name": "Convex Mirror Box(10)"
+  },
+  "Cool_FB_Hat_Box": {
+   "name": "World Cup Hat of Fight Box"
+  },
+  "Cool_Hat_Box2": {
+   "name": "World Cup Hat of Fight Box 2"
+  },
+  "Couple_Event_Basket": {
+   "name": "Firecracker Basket"
+  },
+  "Crumpled_Paper": {
+   "name": "Wrinkled Sheaf of Paper"
+  },
+  "Diary_Magic_Powder_Box4": {
+   "script": "getitem 12304,1;"
+  },
+  "Disguise_Scroll": {
+   "name": "Disguise Summon Book"
+  },
+  "E_Abrasive": {
+   "name": "[NotForSale] Abrasive"
+  },
+  "E_Agi_Dish10_": {
+   "name": "[NotForSale] Steamed Desert Scorpions"
+  },
+  "E_Aspersio_5_Scroll": {
+   "name": "[Event] LV5 Aspersio Scroll"
+  },
+  "E_Assumptio_5_Scroll": {
+   "name": "[Event] LV5 Assumptio Scroll"
+  },
+  "E_Battle_Manual": {
+   "name": "[Event] Battle Manual"
+  },
+  "E_Blessing_10_Scroll": {
+   "name": "[NotForSale] Level 10 Blessing Scroll"
+  },
+  "E_Bubble_Gum": {
+   "name": "[NotForSale] Bubble Gum"
+  },
+  "E_Dex_Dish10_": {
+   "name": "[NotForSale] Hwergelmir's Tonic"
+  },
+  "E_Giant_Fly_Wing": {
+   "name": "[Event] Giant Fly Wing"
+  },
+  "E_Glass_Of_Illusion": {
+   "name": "[Event] Glass of Illusion"
+  },
+  "E_Greed_Scroll": {
+   "name": "[Event] Greed Scroll"
+  },
+  "E_Inc_Agi_10_Scroll": {
+   "name": "[NotForSale] Level 10 Increase Agility Scroll"
+  },
+  "E_Int_Dish10_": {
+   "name": "[NotForSale] Dragon Breath Cocktail"
+  },
+  "E_Luk_Dish10_": {
+   "name": "[NotForSale] Cooked Nine Tail"
+  },
+  "E_Med_Life_Potion": {
+   "name": "[NotForSale] Medium Life Potion"
+  },
+  "E_Regeneration_Potion": {
+   "name": "[Event] Regeneration Potion"
+  },
+  "E_S_Def_Potion": {
+   "name": "[Event] Small Defense Potion"
+  },
+  "E_S_Mdef_Potion": {
+   "name": "[Event] Small M. Defense Potion"
+  },
+  "E_Small_Life_Potion": {
+   "name": "[NotForSale] Small Life Potion"
+  },
+  "E_Str_Dish10_": {
+   "name": "[NotForSale] Steamed Tongue"
+  },
+  "E_Vit_Dish10_": {
+   "name": "[NotForSale] Stew of Immortality"
+  },
+  "Enriched_Elunium_Box": {
+   "name": "Enriched Elunium Box(10)"
+  },
+  "Enriched_Oridecon_Box": {
+   "name": "Enriched Oridecon Box(10)"
+  },
+  "Enriched_Slim_Pot": {
+   "name": "Enriched Slim Potion"
+  },
+  "F_Abrasive": {
+   "name": "Abrasive"
+  },
+  "F_Adrenaline_Scroll": {
+   "name": "Level 5 Adrenaline Rush Scroll"
+  },
+  "F_Agi_Dish10_": {
+   "name": "Steamed Desert Scorpions"
+  },
+  "F_Aspersio_5_Scroll": {
+   "name": "Level 5 Aspersio Scroll"
+  },
+  "F_B_Def_Potion": {
+   "name": "Big Defense Potion"
+  },
+  "F_B_Mdef_Potion": {
+   "name": "Big Magic Defense Potion"
+  },
+  "F_Battle_Manual": {
+   "name": "Old Battle Manual"
+  },
+  "F_Blessing_10_Scroll": {
+   "name": "Level 10 Blessing Scroll"
+  },
+  "F_Bubble_Gum": {
+   "name": "Old Bubble Gum"
+  },
+  "F_Convex_Mirror": {
+   "name": "Convex Mirror"
+  },
+  "F_Dex_Dish10_": {
+   "name": "Hwergelmir's Tonic"
+  },
+  "F_Dun_Tele_Scroll1": {
+   "name": "WoE Teleport Scroll"
+  },
+  "F_Giant_Fly_Wing": {
+   "name": "Giant Fly Wing"
+  },
+  "F_Glass_Of_Illusion": {
+   "name": "Glass of Illusion"
+  },
+  "F_Greed_Scroll": {
+   "name": "Greed Scroll"
+  },
+  "F_Inc_Agi_10_Scroll": {
+   "name": "Level 10 Increase Agility Scroll"
+  },
+  "F_Insurance": {
+   "name": "Insurance"
+  },
+  "F_Int_Dish10_": {
+   "name": "Dragon Breath Cocktail"
+  },
+  "F_Kafra_Card": {
+   "name": "Kafra Card"
+  },
+  "F_Luk_Dish10_": {
+   "name": "Nine Tail"
+  },
+  "F_Med_Life_Potion": {
+   "name": "Medium Life Potion"
+  },
+  "F_Neuralizer": {
+   "name": "Neuralizer"
+  },
+  "F_Regeneration_Potion": {
+   "name": "Regeneration Potion"
+  },
+  "F_S_Def_Potion": {
+   "name": "Small Defense Potion"
+  },
+  "F_S_Mdef_Potion": {
+   "name": "Small Magic Defense Potion"
+  },
+  "F_Small_Life_Potion": {
+   "name": "Small Life Potion"
+  },
+  "F_Str_Dish10_": {
+   "name": "Steamed Tongue"
+  },
+  "F_Vit_Dish10_": {
+   "name": "Stew of Immortality"
+  },
+  "F_WOB_Local": {
+   "name": "Blue Butterfly Wing"
+  },
+  "F_WOB_Rachel": {
+   "name": "Red Butterfly Wing"
+  },
+  "F_WOB_Rune": {
+   "name": "Yellow Butterfly Wing"
+  },
+  "F_Wind_Walk_10_Scroll": {
+   "name": "Level 10 Wind Walk Scroll"
+  },
+  "Fan_Of_Wind": {
+   "name": "Fan of Wind"
+  },
+  "Fit_Pipe": {
+   "name": "Ghost Coffin"
+  },
+  "Flying_Angel_Box": {
+   "name": "Flapping Angel Wing Box"
+  },
+  "Fools_Day_Box_Tw": {
+   "script": "getgroupitem(IG_BLUEBOX);",
+   "note": "Opens like an Old Blue Box.",
+   "name": "Augustus Commercial Box"
+  },
+  "Fortune_Cookie1": {
+   "name": "Fortune Cookie"
+  },
+  "Fortune_Cookie2": {
+   "name": "Fortune Cookie"
+  },
+  "Fortune_Cookie3": {
+   "name": "Fortune Cookie"
+  },
+  "Freshman_Magic_Powder_Box4": {
+   "script": "getitem 12304,1;"
+  },
+  "GM_Warp_Box": {
+   "name": "Operator Warp Box"
+  },
+  "Giant_Fly_Wing_Box": {
+   "name": "Giant Fly Wing Box(10)"
+  },
+  "Gift_Buff_Set": {
+   "script": "getgroupitem(IG_BLUEBOX);",
+   "note": "Opens like an Old Blue Box."
+  },
+  "Gift_Bundle": {
+   "name": "Gift Package"
+  },
+  "Glory_FB_Hat_Box": {
+   "name": "World Cup Hat of Honor Box"
+  },
+  "GoldPC_First_Box": {
+   "name": "Gold PC Cafe 1etc Box"
+  },
+  "Guyak_Candy": {
+   "name": "Old Candy"
+  },
+  "Guyak_Pudding": {
+   "name": "Old Pudding"
+  },
+  "HD_Elunium_50Box": {
+   "name": "HD Elunium Box(50)"
+  },
+  "HD_Oridecon_50Box": {
+   "name": "HD Oridecon Box(50)"
+  },
+  "Healing_Staff_Box": {
+   "name": "Staff of Healing Box"
+  },
+  "Heart_Scroll": {
+   "name": "Warm Heart Scroll"
+  },
+  "Hunting_Arrow_Cntr": {
+   "name": "Hunting Arrow Quiver"
+  },
+  "Iggdrasilberry_Box": {
+   "name": "Yggdrasil Berry Box"
+  },
+  "Insurance_Package": {
+   "name": "Insurance Package Box(10)"
+  },
+  "Internet_Cafe1": {
+   "name": "Pearl Bag"
+  },
+  "Internet_Cafe2": {
+   "name": "Pearl Bag50"
+  },
+  "Internet_Cafe3": {
+   "name": "aRO Special Pills"
+  },
+  "JJangu_Magic_Powder_Box4": {
+   "script": "getitem 12309,1;"
+  },
+  "July7_Scroll": {
+   "name": "Love Scroll"
+  },
+  "Kafra_Card_Box": {
+   "name": "Kafra Card Box(10)"
+  },
+  "Kid_Magic_Powder_Box4": {
+   "script": "getitem 12307,1;"
+  },
+  "King_Tiger_Doll_Hat_Box": {
+   "name": "Tiger King Doll Hat Box"
+  },
+  "Leaf_Cat_Ball": {
+   "name": "Hydra Ball"
+  },
+  "Loyal_Ring1_Box": {
+   "script": "getgroupitem(IG_BLUEBOX);",
+   "note": "Opens like an Old Blue Box."
+  },
+  "Loyal_Ring2_Box": {
+   "script": "getgroupitem(IG_BLUEBOX);",
+   "note": "Opens like an Old Blue Box."
+  },
+  "Loyal_Ring3_Box": {
+   "script": "getitem 5844,1;"
+  },
+  "Lucky_Egg_C3": {
+   "name": "Lucky Egg III"
+  },
+  "Lucky_Egg_C4": {
+   "name": "Lucky Egg IV"
+  },
+  "Lucky_Egg_C5": {
+   "name": "Fortune Egg"
+  },
+  "Lucky_Egg_C6": {
+   "name": "Fortune Egg"
+  },
+  "Magic_Magic_Powder_Box4": {
+   "script": "getitem 12308,1;"
+  },
+  "Magingiorde_Piece_Box": {
+   "script": "getitem 2629,1;",
+   "note": "Holds one Megingjard.",
+   "name": "Megingjord Keep Box"
+  },
+  "Mana_Plus": {
+   "name": "Mana +"
+  },
+  "Mask_Of_Ifrit_Box": {
+   "name": "Mask of Ifrit Box"
+  },
+  "Megaphone_Box": {
+   "name": "Megaphone Box(10)"
+  },
+  "Mental_Potion20_Box": {
+   "name": "Mental Potion Box(20)"
+  },
+  "Mental_Potion50_Box": {
+   "name": "Mental Potion Box(50)"
+  },
+  "Merchant_Card_Box": {
+   "name": "Merchant Set Card Box"
+  },
+  "Mimic_Scroll": {
+   "name": "Mimic Summon Book"
+  },
+  "Mini_Heart_Magic_Powder_Box4": {
+   "script": "getitem 12304,1;"
+  },
+  "Mjolnir_Piece_Box": {
+   "script": "getitem 1530,1;",
+   "note": "Holds one Mjolnir.",
+   "name": "Mjolnir Keep Box"
+  },
+  "Mora_Hip_Tea": {
+   "name": "Mora Hip Tea"
+  },
+  "Mysterious_Can2": {
+   "name": "Mysterious Can Mackerel Flavor"
+  },
+  "Mysterious_PET_Bottle2": {
+   "name": "Mysterious PET Bottle Ocean Flavor"
+  },
+  "Mystic_Tree_Branch": {
+   "name": "Strange Branch"
+  },
+  "NY_Rice_Cake_Soup": {
+   "name": "Octopus Rice Cake Soup"
+  },
+  "New_Year_Scroll": {
+   "name": "Solar Scroll"
+  },
+  "Noive_Box": {
+   "name": "Adventurer Returns Support Box"
+  },
+  "Oilpalm_Coconut": {
+   "name": "Coconut Oil"
+  },
+  "PCBang_Coupon_Box": {
+   "name": "PC Cafe Coupon Box"
+  },
+  "PCBang_Coupon_Box2": {
+   "name": "PC Cafe Coupon Box"
+  },
+  "PCBang_Coupon_Box3": {
+   "name": "PC Cafe Coupon Box"
+  },
+  "PCBang_Gift_Box": {
+   "name": "PC Cafe Gift Box"
+  },
+  "PC_4Leaf_Clover_Box": {
+   "script": "getitem 5596,1;",
+   "name": "PC Cafe Leaf Clover Box"
+  },
+  "PRO_Gift_Box": {
+   "script": "getgroupitem(IG_BLUEBOX);",
+   "note": "Opens like an Old Blue Box."
+  },
+  "Passion_FB_Hat_Box": {
+   "name": "World Cup Hat of Passion Box"
+  },
+  "Passion_Hat_Box2": {
+   "name": "World Cup Hat of Passion Box 2"
+  },
+  "Pecopeco_Hairband_Box": {
+   "name": "Pecopeco Hairband Box"
+  },
+  "Pet_Egg_Scroll10": {
+   "name": "Colorful Pet Egg Scroll"
+  },
+  "Pet_Egg_Scroll11": {
+   "name": "Beautiful Pet Egg Scroll"
+  },
+  "Pet_Egg_Scroll12": {
+   "name": "Pet Egg Scroll"
+  },
+  "Pet_Egg_Scroll13": {
+   "name": "Pet Egg Scroll"
+  },
+  "Pet_Egg_Scroll14": {
+   "name": "Pet Egg Scroll"
+  },
+  "Pet_Egg_Scroll6": {
+   "name": "Dangerous Pet Egg Scroll"
+  },
+  "Pet_Egg_Scroll7": {
+   "name": "Sacred Pet Egg Scroll"
+  },
+  "Pet_Egg_Scroll_Box10": {
+   "name": "Pet Egg Scroll Box"
+  },
+  "Pet_Egg_Scroll_Box11": {
+   "name": "Pet Egg Scroll Box"
+  },
+  "Pet_Egg_Scroll_Box6": {
+   "name": "Pet Egg Scroll Box"
+  },
+  "Pet_Egg_Scroll_Box7": {
+   "name": "Pet Egg Scroll Box"
+  },
+  "Pet_Egg_Scroll_Box8": {
+   "name": "Pet Egg Scroll Box"
+  },
+  "Pingui_Berry_Juice": {
+   "name": "Pinguicula Berry Juice"
+  },
+  "Pirate's_Pride_Box": {
+   "name": "Scallywag's Hat Box"
+  },
+  "Poison_Bottle_10_Box": {
+   "name": "Poison Bottle Box(10)"
+  },
+  "Poison_Bottle_5_Box": {
+   "name": "Poison Bottle Box(5)"
+  },
+  "Poison_Bottle_Box2": {
+   "name": "Poison Bottle Box"
+  },
+  "Pr_Reset_Stone_Box": {
+   "name": "Premium Reset Stone Box"
+  },
+  "Protect_Neck_Candy": {
+   "name": "Neck Protection Candy"
+  },
+  "Psychic_ArmorS": {
+   "name": "Psychic Armor Scroll"
+  },
+  "Puri_Potion": {
+   "name": "Purification Potion"
+  },
+  "Quagmire_Scroll": {
+   "name": "Quagmire scroll"
+  },
+  "RWC_Final_Comp_Box": {
+   "name": "RWC Final Participant Memorial Box"
+  },
+  "RWC_Parti_Box": {
+   "name": "RWC Reception Participant Memorial Box"
+  },
+  "Rapid_Life_Water": {
+   "name": "Rapid Life Potion"
+  },
+  "Red_Box_C": {
+   "script": "getgroupitem(IG_REDBOX);"
+  },
+  "Reward_Job_BM25": {
+   "name": "[NotForSale] JOB Battle Manual"
+  },
+  "Ring_Of_Valkyrie_Box": {
+   "name": "Valkyrie Ring Box"
+  },
+  "Rogue_Card_Box": {
+   "name": "Bard Dancer Card Box"
+  },
+  "Royal_Jelly_Box2": {
+   "name": "Royal Jelly Box"
+  },
+  "Shiny_Wing_Gown": {
+   "name": "Gingerbread Cookie"
+  },
+  "Silver_Key1_Box": {
+   "name": "Silver Key Box(1)"
+  },
+  "Silver_Key5_Box": {
+   "name": "Silver Key Box(5)"
+  },
+  "Skull_Scroll": {
+   "name": "Vivid Notation"
+  },
+  "Sleipnir_Piece_Box": {
+   "script": "getitem 2410,1;",
+   "note": "Holds one Sleipnir.",
+   "name": "Sleipnir Keep Box"
+  },
+  "Solo_Gift_Basket": {
+   "name": "Gift Basket"
+  },
+  "Splendid_Box": {
+   "name": "Fancy Box"
+  },
+  "Spray_Of_Flowers": {
+   "name": "Spray of Flowers"
+  },
+  "Staff_Of_Leader": {
+   "name": "Staff of Leader"
+  },
+  "Stamina_Up_M": {
+   "name": "Muramura(M)"
+  },
+  "Summer_Knight_Box": {
+   "script": "rentitem 5851,2592000;",
+   "name": "Summer Night Box"
+  },
+  "Super_Pet_Egg5": {
+   "name": "Super Pet Egg"
+  },
+  "Super_Pet_Egg6": {
+   "name": "Super Pet Egg"
+  },
+  "Super_Pet_Egg7": {
+   "name": "Super Pet Egg"
+  },
+  "Super_Pet_Egg8": {
+   "name": "Super Pet Egg"
+  },
+  "Suspicious_Dish": {
+   "name": "Suspicious Dishes"
+  },
+  "Swordman_Card_Box": {
+   "name": "Swordman Set Card Box"
+  },
+  "Teleport_Scroll1": {
+   "name": "Teleport Scroll"
+  },
+  "Teleport_Scroll2": {
+   "name": "Teleport Scroll"
+  },
+  "Teleport_Scroll3": {
+   "name": "Teleport Scroll"
+  },
+  "Teleport_Scroll4": {
+   "name": "Teleport Scroll"
+  },
+  "Teleport_Scroll5": {
+   "name": "Teleport Scroll"
+  },
+  "Teleport_Scroll6": {
+   "name": "Teleport Scroll"
+  },
+  "Tenkaippin_Clean": {
+   "name": "Tenkaippin Crisp"
+  },
+  "Tenkaippin_Strong": {
+   "name": "Tenkaippin Chunky"
+  },
+  "Thief_Card_Box": {
+   "name": "Thief Set Card Box"
+  },
+  "Ticket_Gift_Box": {
+   "name": "Valkyrie Mercenary Scroll"
+  },
+  "Ticket_Gift_Box2": {
+   "name": "Ticket Gift Box II"
+  },
+  "Token_Of_Siegfried_Box": {
+   "name": "Token of Siegfried Box(10)"
+  },
+  "Tw_Aug_Scroll": {
+   "name": "Unknown Scroll"
+  },
+  "Tyr's_Blessing20_Box": {
+   "name": "Tyr's Blessing Box(20)"
+  },
+  "Tyr's_Blessing50_Box": {
+   "name": "Tyr's Blessing Box(50)"
+  },
+  "Underripe_Yggseed": {
+   "name": "Unripe Yggdrasil Seed"
+  },
+  "Unripe_Fruit": {
+   "name": "Unripe Yggdrasilberry"
+  },
+  "Victory_FB_Hat_Box": {
+   "name": "World Cup Hat of Victory Box"
+  },
+  "Victory_Hat_Box2": {
+   "name": "World Cup Hat of Victory Box 2"
+  },
+  "Vitata500": {
+   "name": "Vitata500"
+  },
+  "Vivid_Notation": {
+   "name": "Christmas Music Box"
+  },
+  "Water_Of_Blessing_": {
+   "name": "Water of Blessing"
+  },
+  "Well_Baked_Cookie": {
+   "name": "Well Baked Cookie"
+  },
+  "White_Slim_Pot_Box2": {
+   "name": "White Slim Potion Box(100)"
+  },
+  "Wind_Walk_10_Scroll_Box": {
+   "name": "Wind Walk Scroll Box(10)"
+  }
+ }
+}

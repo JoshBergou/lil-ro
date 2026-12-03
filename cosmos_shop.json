@@ -1,0 +1,1084 @@
+{
+ "tabs": [
+  {
+   "name": "Gacha",
+   "items": [
+    {
+     "item": "Cosmos_Treasure_3",
+     "price": 150
+    },
+    {
+     "item": "Cosmos_Treasure_2",
+     "price": 150
+    },
+    {
+     "item": "Cosmos_Treasure_1",
+     "price": 150
+    }
+   ],
+   "intro": {
+    "title": "NEW!  Cosmos Treasure #3",
+    "art": "cosmos_treasure_3",
+    "text": "A costume in every chest: any of the [color=#f0b6c8]72 costumes[/color] of the Cosmos Shop, for 150 tokens, the price of one costume. With it comes a mystery gift: potions and berries, boxes of random gear, a card album or refining ores. [color=#b79cff]2% of the chests hold a cosmic weapon[/color] instead, and one in 10,000 a Cosmic MVP card. Cosmos Treasures #1 and #2 are still here. Select a chest for its odds."
+   }
+  },
+  {
+   "name": "Costumes",
+   "sub": [
+    {
+     "name": "Upper",
+     "items": [
+      {
+       "item": "C_Black_Valkyrie_Helm",
+       "price": 150
+      },
+      {
+       "item": "C_Silver_Valkyrie_Helm",
+       "price": 150
+      },
+      {
+       "item": "C_Crimson_Valkyrie_Helm",
+       "price": 150
+      },
+      {
+       "item": "C_Azure_Valkyrie_Helm",
+       "price": 150
+      },
+      {
+       "item": "C_Emerald_Valkyrie_Helm",
+       "price": 150
+      },
+      {
+       "item": "C_Violet_Valkyrie_Helm",
+       "price": 150
+      },
+      {
+       "item": "C_Gold_Valkyrie_Helm",
+       "price": 150
+      },
+      {
+       "item": "C_Rose_Valkyrie_Helm",
+       "price": 150
+      },
+      {
+       "item": "C_Orange_Valkyrie_Helm",
+       "price": 150
+      },
+      {
+       "item": "C_Crimson_Horned_Helm",
+       "price": 150
+      },
+      {
+       "item": "C_Frostfire_Helm",
+       "price": 150
+      },
+      {
+       "item": "C_Jade_Visor_Helmet",
+       "price": 150
+      },
+      {
+       "item": "C_Red_Ranger_Helmet",
+       "price": 150
+      },
+      {
+       "item": "C_Blue_Ranger_Helmet",
+       "price": 150
+      },
+      {
+       "item": "C_Black_Ranger_Helmet",
+       "price": 150
+      },
+      {
+       "item": "C_Yellow_Ranger_Helmet",
+       "price": 150
+      },
+      {
+       "item": "C_Pink_Ranger_Helmet",
+       "price": 150
+      },
+      {
+       "item": "C_White_Ranger_Helmet",
+       "price": 150
+      },
+      {
+       "item": "C_Crimson_Racer_Helmet",
+       "price": 150
+      },
+      {
+       "item": "C_Neon_Mech_Helmet",
+       "price": 150
+      },
+      {
+       "item": "C_Pink_Winged_Helmet",
+       "price": 150
+      },
+      {
+       "item": "C_Horned_Trickster_Helm",
+       "price": 150
+      },
+      {
+       "item": "C_Night_Bat_Helm",
+       "price": 150
+      },
+      {
+       "item": "C_Konoha_Bandana",
+       "price": 150
+      },
+      {
+       "item": "C_Kakashi_Bandana",
+       "price": 150
+      },
+      {
+       "item": "C_Black_Monk_Hat",
+       "price": 150
+      },
+      {
+       "item": "C_Dragon_Samurai_Helm",
+       "price": 150
+      }
+     ]
+    },
+    {
+     "name": "Middle",
+     "items": [
+      {
+       "item": "C_Sharingan_Eyes",
+       "price": 150
+      },
+      {
+       "item": "C_Byakugan_Eyes",
+       "price": 150
+      },
+      {
+       "item": "C_Rinnegan_Eyes",
+       "price": 150
+      },
+      {
+       "item": "C_Sasuke_Eyes",
+       "price": 150
+      },
+      {
+       "item": "C_Sage_Eyes",
+       "price": 150
+      },
+      {
+       "item": "C_Gaara_Eyes",
+       "price": 150
+      },
+      {
+       "item": "C_Azure_Glasses",
+       "price": 150
+      },
+      {
+       "item": "C_Sunset_Shades",
+       "price": 150
+      },
+      {
+       "item": "C_Pixel_Shades",
+       "price": 150
+      },
+      {
+       "item": "C_Rave_Glasses",
+       "price": 150
+      },
+      {
+       "item": "C_Crimson_Masquerade",
+       "price": 150
+      },
+      {
+       "item": "C_Cyber_Glasses",
+       "price": 150
+      },
+      {
+       "item": "C_Cyclops_Glasses",
+       "price": 150
+      },
+      {
+       "item": "C_Frozen_Glasses",
+       "price": 150
+      },
+      {
+       "item": "C_Kenshis_Bandana",
+       "price": 150
+      }
+     ]
+    },
+    {
+     "name": "Lower",
+     "items": [
+      {
+       "item": "C_Beastjaw_Mask",
+       "price": 150
+      },
+      {
+       "item": "C_Midnight_Mask",
+       "price": 150
+      },
+      {
+       "item": "C_Kakashi_Mask",
+       "price": 150
+      },
+      {
+       "item": "C_Cyborg_Mask",
+       "price": 150
+      },
+      {
+       "item": "C_Prophet_Mask",
+       "price": 150
+      },
+      {
+       "item": "C_West_Coast_Mask",
+       "price": 150
+      },
+      {
+       "item": "C_Crimson_Mask",
+       "price": 150
+      },
+      {
+       "item": "C_Runic_Mask",
+       "price": 150
+      },
+      {
+       "item": "C_Long_Pipe",
+       "price": 150
+      }
+     ]
+    },
+    {
+     "name": "Garment",
+     "items": [
+      {
+       "item": "C_Black_Hyorinmaru_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Silver_Hyorinmaru_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Crimson_Hyorinmaru_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Azure_Hyorinmaru_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Emerald_Hyorinmaru_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Violet_Hyorinmaru_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Gold_Hyorinmaru_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Rose_Hyorinmaru_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Orange_Hyorinmaru_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Golden_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Angel_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Seraph_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Demonic_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Phoenix_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Ethereal_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Spectral_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Galactic_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Midnight_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Dark_Moon_Wings",
+       "price": 150
+      },
+      {
+       "item": "C_Cavalier_Shield",
+       "price": 150
+      },
+      {
+       "item": "C_Royal_Shield",
+       "price": 150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mounts",
+   "items": [
+    {
+     "item": "Mount_Whistle_Ram",
+     "price": 300
+    },
+    {
+     "item": "Mount_Whistle_Cyber_Cat",
+     "price": 300
+    },
+    {
+     "item": "Mount_Key_Motorbike",
+     "price": 300
+    },
+    {
+     "item": "Mount_Whistle_Celestial_Horse",
+     "price": 300
+    },
+    {
+     "item": "Mount_Whistle_Cosmic_Hippogryph",
+     "price": 300
+    },
+    {
+     "item": "Mount_Whistle_Ether_Goat",
+     "price": 300
+    },
+    {
+     "item": "Mount_Whistle_Gladiator_Chicken",
+     "price": 300
+    },
+    {
+     "item": "Mount_Whistle_Dragon",
+     "price": 300
+    },
+    {
+     "item": "Mount_Skateboard",
+     "price": 300
+    }
+   ]
+  },
+  {
+   "name": "Consumables",
+   "items": [
+    {
+     "item": "Guarana_Candy",
+     "price": 1
+    },
+    {
+     "item": "HP_Increase_PotionL",
+     "price": 3
+    },
+    {
+     "item": "SP_Increase_PotionL",
+     "price": 3
+    },
+    {
+     "item": "Cosmic_Yggdrasilberry",
+     "price": 25
+    },
+    {
+     "item": "Cosmic_Yggdrasil_Leaf",
+     "price": 25
+    },
+    {
+     "item": "Cosmic_Power_Potion",
+     "price": 5
+    },
+    {
+     "item": "Cosmic_Guard_Potion",
+     "price": 5
+    },
+    {
+     "item": "Battle_Manual_X3",
+     "price": 25
+    },
+    {
+     "item": "HE_Bubble_Gum",
+     "price": 15
+    },
+    {
+     "item": "Aspersio_5_Scroll",
+     "price": 5
+    },
+    {
+     "item": "Assumptio_5_Scroll",
+     "price": 10
+    },
+    {
+     "item": "Wind_Walk_10_Scroll",
+     "price": 10
+    },
+    {
+     "item": "Adrenaline_Scroll",
+     "price": 10
+    },
+    {
+     "item": "Blessing_10_Scroll",
+     "price": 5
+    },
+    {
+     "item": "Inc_Agi_10_Scroll",
+     "price": 5
+    },
+    {
+     "item": "Vermilion_10_Scroll",
+     "price": 10
+    },
+    {
+     "item": "Storm_10_Scroll",
+     "price": 10
+    },
+    {
+     "item": "Meteor_10_Scroll",
+     "price": 10
+    },
+    {
+     "item": "Elemental_Fire",
+     "price": 5
+    },
+    {
+     "item": "Elemental_Earth",
+     "price": 5
+    },
+    {
+     "item": "Elemental_Water",
+     "price": 5
+    },
+    {
+     "item": "Elemental_Wind",
+     "price": 5
+    },
+    {
+     "item": "Yggdrasil_Seed_Box",
+     "price": 25
+    },
+    {
+     "item": "Iggdrasilberry_Box",
+     "price": 50
+    },
+    {
+     "item": "Magic_Card_Album",
+     "price": 150
+    },
+    {
+     "item": "Old_Card_Album",
+     "price": 50
+    },
+    {
+     "item": "Abrasive",
+     "price": 5
+    }
+   ]
+  },
+  {
+   "name": "Boxes",
+   "sub": [
+    {
+     "name": "Travel",
+     "items": [
+      {
+       "item": "WOB_Box_Rune10",
+       "price": 100
+      },
+      {
+       "item": "WOB_Box_Schawaltz10",
+       "price": 100
+      },
+      {
+       "item": "WOB_Box_Rachel10",
+       "price": 100
+      },
+      {
+       "item": "WOB_Box_Local10",
+       "price": 100
+      },
+      {
+       "item": "Giant_Fly_Wing_Box",
+       "price": 10
+      },
+      {
+       "item": "Kafra_Card_Box",
+       "price": 10
+      }
+     ]
+    },
+    {
+     "name": "Hunting",
+     "items": [
+      {
+       "item": "MVP_Hunt_Box",
+       "price": 50
+      },
+      {
+       "item": "Token_Of_Siegfried_Box",
+       "price": 40
+      },
+      {
+       "item": "Convex_Mirror_Box",
+       "price": 30
+      },
+      {
+       "item": "Insurance_Package",
+       "price": 20
+      },
+      {
+       "item": "Bubble_Gum_Box",
+       "price": 30
+      },
+      {
+       "item": "Battle_Manual100_Box",
+       "price": 150
+      },
+      {
+       "item": "Job_Manual50_Box",
+       "price": 150
+      },
+      {
+       "item": "Bloody_Dead_Branch",
+       "price": 50
+      }
+     ]
+    },
+    {
+     "name": "Supplies",
+     "items": [
+      {
+       "item": "Cosmos_Crate_Healing",
+       "price": 25
+      },
+      {
+       "item": "Cosmos_Crate_Mana",
+       "price": 25
+      },
+      {
+       "item": "Cosmos_Crate_Remedy",
+       "price": 50
+      },
+      {
+       "item": "Cosmos_Crate_Second_Wind",
+       "price": 50
+      },
+      {
+       "item": "Cosmos_Crate_Tempo",
+       "price": 25
+      },
+      {
+       "item": "Cosmos_Crate_Feast",
+       "price": 50
+      },
+      {
+       "item": "Cosmos_Crate_Warding",
+       "price": 25
+      }
+     ]
+    },
+    {
+     "name": "Utility",
+     "items": [
+      {
+       "item": "Cosmos_Crate_Traveller",
+       "price": 15
+      },
+      {
+       "item": "Cosmos_Crate_Gemstone",
+       "price": 35
+      },
+      {
+       "item": "Cosmos_Crate_Archer",
+       "price": 15
+      },
+      {
+       "item": "Cosmos_Crate_Marksman",
+       "price": 15
+      },
+      {
+       "item": "Cosmos_Crate_Bombardier",
+       "price": 50
+      },
+      {
+       "item": "Cosmos_Crate_Venom",
+       "price": 50
+      },
+      {
+       "item": "Cosmos_Crate_Branches",
+       "price": 15
+      },
+      {
+       "item": "Cosmos_Crate_Curio",
+       "price": 25
+      }
+     ]
+    },
+    {
+     "name": "Crafting",
+     "items": [
+      {
+       "item": "Cosmos_Crate_Smith",
+       "price": 35
+      },
+      {
+       "item": "Cosmos_Crate_Apothecary",
+       "price": 35
+      },
+      {
+       "item": "Cosmos_Crate_Reagents",
+       "price": 35
+      },
+      {
+       "item": "Cosmos_Crate_Elements",
+       "price": 35
+      }
+     ]
+    },
+    {
+     "name": "Refining",
+     "items": [
+      {
+       "item": "Cosmos_Crate_Rough_Ore",
+       "price": 15
+      },
+      {
+       "item": "Cosmos_Crate_Refiner",
+       "price": 25
+      },
+      {
+       "item": "Cosmos_Crate_Enriched",
+       "price": 35
+      },
+      {
+       "item": "Cosmos_Crate_High_Ore",
+       "price": 55
+      },
+      {
+       "item": "HD_Elunium_50Box",
+       "price": 50
+      },
+      {
+       "item": "HD_Oridecon_50Box",
+       "price": 50
+      },
+      {
+       "item": "F_Enriched_Elunium_Box",
+       "price": 50
+      },
+      {
+       "item": "F_Enriched_Oridecon_Box",
+       "price": 50
+      }
+     ]
+    },
+    {
+     "name": "Enchanting",
+     "items": [
+      {
+       "item": "Cosmos_Crate_Etel_Dust",
+       "price": 25
+      },
+      {
+       "item": "Cosmos_Crate_Stat_Stones_1",
+       "price": 45
+      },
+      {
+       "item": "Cosmos_Crate_Stat_Stones_2",
+       "price": 90
+      },
+      {
+       "item": "Cosmos_Crate_Battle_Stones",
+       "price": 75
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tickets",
+   "items": [
+    {
+     "item": "Guarantee_Armor_7Up",
+     "price": 100
+    },
+    {
+     "item": "Guarantee_Armor_8Up",
+     "price": 150
+    },
+    {
+     "item": "Guarantee_Armor_9Up",
+     "price": 200
+    },
+    {
+     "item": "Guarantee_Armor_10Up",
+     "price": 300
+    },
+    {
+     "item": "Guarantee_Armor_11Up",
+     "price": 450
+    },
+    {
+     "item": "Guarantee_Weapon_7Up",
+     "price": 100
+    },
+    {
+     "item": "Guarantee_Weapon_8Up",
+     "price": 150
+    },
+    {
+     "item": "Guarantee_Weapon_9Up",
+     "price": 200
+    },
+    {
+     "item": "Guarantee_Weapon_10Up",
+     "price": 300
+    },
+    {
+     "item": "Guarantee_Weapon_11Up",
+     "price": 450
+    },
+    {
+     "item": "Grade_Ticket_D",
+     "price": 600
+    },
+    {
+     "item": "Grade_Ticket_C",
+     "price": 900
+    },
+    {
+     "item": "Grade_Ticket_B",
+     "price": 1300
+    },
+    {
+     "item": "Grade_Ticket_A",
+     "price": 2000
+    }
+   ]
+  },
+  {
+   "name": "Enchants",
+   "sub": [
+    {
+     "name": "Grading",
+     "items": [
+      {
+       "item": "Etel_Skyblue_Jewel",
+       "price": 10
+      },
+      {
+       "item": "Etel_Topaz",
+       "price": 20
+      },
+      {
+       "item": "Etel_Violet_Jewel",
+       "price": 30
+      },
+      {
+       "item": "Etel_Amber",
+       "price": 40
+      },
+      {
+       "item": "Blessed_Etel_Dust",
+       "price": 3
+      }
+     ]
+    },
+    {
+     "name": "Trait Stones",
+     "items": [
+      {
+       "item": "Enchant_Pow_1",
+       "price": 40
+      },
+      {
+       "item": "Enchant_Sta_1",
+       "price": 40
+      },
+      {
+       "item": "Enchant_Wis_1",
+       "price": 40
+      },
+      {
+       "item": "Enchant_Spl_1",
+       "price": 40
+      },
+      {
+       "item": "Enchant_Con_1",
+       "price": 40
+      },
+      {
+       "item": "Enchant_Crt_1",
+       "price": 40
+      },
+      {
+       "item": "Enchant_PAtk_1",
+       "price": 40
+      },
+      {
+       "item": "Enchant_SMatk_1",
+       "price": 40
+      },
+      {
+       "item": "Enchant_CRate_1",
+       "price": 40
+      },
+      {
+       "item": "Enchant_HPlus_1",
+       "price": 40
+      },
+      {
+       "item": "Enchant_Pow_2",
+       "price": 80
+      },
+      {
+       "item": "Enchant_Sta_2",
+       "price": 80
+      },
+      {
+       "item": "Enchant_Wis_2",
+       "price": 80
+      },
+      {
+       "item": "Enchant_Spl_2",
+       "price": 80
+      },
+      {
+       "item": "Enchant_Con_2",
+       "price": 80
+      },
+      {
+       "item": "Enchant_Crt_2",
+       "price": 80
+      },
+      {
+       "item": "Enchant_PAtk_2",
+       "price": 80
+      },
+      {
+       "item": "Enchant_SMatk_2",
+       "price": 80
+      },
+      {
+       "item": "Enchant_CRate_2",
+       "price": 80
+      },
+      {
+       "item": "Enchant_HPlus_2",
+       "price": 80
+      },
+      {
+       "item": "Enchant_Clockwork_Pow",
+       "price": 150
+      },
+      {
+       "item": "Enchant_Clockwork_Sta",
+       "price": 150
+      },
+      {
+       "item": "Enchant_Clockwork_Wis",
+       "price": 150
+      },
+      {
+       "item": "Enchant_Clockwork_Spl",
+       "price": 150
+      },
+      {
+       "item": "Enchant_Clockwork_Con",
+       "price": 150
+      },
+      {
+       "item": "Enchant_Clockwork_Crt",
+       "price": 150
+      },
+      {
+       "item": "Enchant_Clockwork_PAtk",
+       "price": 150
+      },
+      {
+       "item": "Enchant_Clockwork_SMatk",
+       "price": 150
+      }
+     ]
+    },
+    {
+     "name": "Stat Stones",
+     "items": [
+      {
+       "item": "Enchant_STR_1",
+       "price": 10
+      },
+      {
+       "item": "Enchant_STR_2",
+       "price": 20
+      },
+      {
+       "item": "Enchant_STR_3",
+       "price": 35
+      },
+      {
+       "item": "Enchant_AGI_1",
+       "price": 10
+      },
+      {
+       "item": "Enchant_AGI_2",
+       "price": 20
+      },
+      {
+       "item": "Enchant_AGI_3",
+       "price": 35
+      },
+      {
+       "item": "Enchant_VIT_1",
+       "price": 10
+      },
+      {
+       "item": "Enchant_VIT_2",
+       "price": 20
+      },
+      {
+       "item": "Enchant_VIT_3",
+       "price": 35
+      },
+      {
+       "item": "Enchant_INT_1",
+       "price": 10
+      },
+      {
+       "item": "Enchant_INT_2",
+       "price": 20
+      },
+      {
+       "item": "Enchant_INT_3",
+       "price": 35
+      },
+      {
+       "item": "Enchant_DEX_1",
+       "price": 10
+      },
+      {
+       "item": "Enchant_DEX_2",
+       "price": 20
+      },
+      {
+       "item": "Enchant_DEX_3",
+       "price": 35
+      },
+      {
+       "item": "Enchant_LUK_1",
+       "price": 10
+      },
+      {
+       "item": "Enchant_LUK_2",
+       "price": 20
+      },
+      {
+       "item": "Enchant_LUK_3",
+       "price": 35
+      },
+      {
+       "item": "Enchant_ATK",
+       "price": 25
+      },
+      {
+       "item": "Enchant_DEF",
+       "price": 25
+      },
+      {
+       "item": "Enchant_HP",
+       "price": 25
+      },
+      {
+       "item": "Enchant_SP",
+       "price": 25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pet Eggs",
+   "items": [
+    {
+     "item": "Incubus_Egg",
+     "price": 50
+    },
+    {
+     "item": "Shinobi_Egg",
+     "price": 50
+    },
+    {
+     "item": "Succubus_Egg",
+     "price": 50
+    },
+    {
+     "item": "Whisper_Egg",
+     "price": 50
+    },
+    {
+     "item": "Loli_Ruri_Egg",
+     "price": 50
+    },
+    {
+     "item": "Zherlthsh_Egg",
+     "price": 50
+    },
+    {
+     "item": "Dullahan_Egg",
+     "price": 50
+    },
+    {
+     "item": "Bapho_Jr._Egg",
+     "price": 50
+    },
+    {
+     "item": "Alice_Egg",
+     "price": 50
+    }
+   ]
+  },
+  {
+   "name": "Misc",
+   "items": [
+    {
+     "item": "Tool_Bell",
+     "price": 300
+    },
+    {
+     "item": "Gold",
+     "price": 15
+    },
+    {
+     "item": "Gold_Bullion",
+     "price": 30
+    },
+    {
+     "item": "Emperium",
+     "price": 50
+    },
+    {
+     "item": "Emperium_Anvil",
+     "price": 60
+    },
+    {
+     "item": "Max_Weight_Up_Scroll",
+     "price": 15
+    }
+   ]
+  }
+ ]
+}

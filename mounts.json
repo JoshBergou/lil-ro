@@ -1,0 +1,579 @@
+{
+ "_doc": "Where the rider sits on each mount: seat_height = share of the mount's height (the saddle's top), seat_back = share of its length behind the centre; scale on top of the character scale. Measured from the model's back profile.; grip_half (m, rider scale): how far apart the hands rest on its back in front of the rider (RideArms: as far forward as the arms reach), default 0.12; sound: MountSound (files game/sfx_local/mounts, tools/pipeline/mount_sounds.py): \"mount\" as it is summoned, \"calls\" now and then while ridden (\"every\" [min, max] s), \"still\" only while it stands, entries [file, pitch, dB], at \"db\"; \"loop\" a running sound (\"loop_pitch\" / \"loop_db\" [standing, full speed], from \"loop_after\" s) \"stance\": \"skate\" = the rider stands side-on on the deck (SkateStance), seat_height is then the deck top's share of the model's height. \"silent\": true = a mount with no sound (no real recording to use).",
+ "mount_dino": {
+  "seat_height": 0.47,
+  "seat_back": 0.23,
+  "scale": 1.45,
+  "name": "Mushroomcap Dino",
+  "sound": {
+   "mount": [
+    [
+     "dino_growl",
+     0.95,
+     -5.5
+    ]
+   ],
+   "calls": [
+    [
+     "dino_growl",
+     0.88,
+     -5.0
+    ],
+    [
+     "dino_growl",
+     1.04,
+     -6.0
+    ],
+    [
+     "dino_wail",
+     1.0,
+     -4.0
+    ]
+   ],
+   "every": [
+    18,
+    34
+   ],
+   "db": 0
+  }
+ },
+ "mount_ram": {
+  "seat_height": 0.6,
+  "seat_back": 0.0,
+  "scale": 1.0,
+  "name": "Ram",
+  "sound": {
+   "mount": [
+    [
+     "ram_bleat_a",
+     0.82,
+     -12.0
+    ]
+   ],
+   "calls": [
+    [
+     "ram_bleat_a",
+     0.8,
+     -12.0
+    ],
+    [
+     "ram_bleat_b",
+     0.78,
+     -11.5
+    ],
+    [
+     "ram_bleat_c",
+     0.85,
+     -10.5
+    ]
+   ],
+   "every": [
+    18,
+    34
+   ],
+   "db": 0
+  }
+ },
+ "mount_cyber_cat": {
+  "name": "Cyber Cat",
+  "seat_height": 0.53,
+  "seat_back": -0.1,
+  "scale": 1.45,
+  "grip_half": 0.06,
+  "sound": {
+   "mount": [
+    [
+     "cat_meow_c",
+     1.0,
+     -12.5
+    ]
+   ],
+   "calls": [
+    [
+     "cat_meow_a",
+     1.0,
+     -11.0
+    ],
+    [
+     "cat_meow_b",
+     1.0,
+     -11.5
+    ],
+    [
+     "cat_meow_c",
+     1.0,
+     -12.5
+    ]
+   ],
+   "still": [
+    [
+     "cat_purr",
+     1.0,
+     0.5
+    ],
+    [
+     "cat_purr",
+     0.94,
+     1.5
+    ]
+   ],
+   "every": [
+    16,
+    30
+   ],
+   "db": 0
+  }
+ },
+ "ro3_peco1": {
+  "name": "Meadow Peco Peco",
+  "seat_height": 0.62,
+  "seat_back": 0.04,
+  "scale": 0.7,
+  "grip_half": 0.1,
+  "rental": true,
+  "sound": {
+   "mount": [
+    [
+     "peco_chatter",
+     0.9,
+     -11.0
+    ]
+   ],
+   "calls": [
+    [
+     "peco_chatter",
+     0.85,
+     -11.0
+    ],
+    [
+     "peco_chatter",
+     0.97,
+     -11.5
+    ],
+    [
+     "peco_cluck",
+     0.62,
+     -1.0
+    ]
+   ],
+   "every": [
+    16,
+    32
+   ],
+   "db": 0
+  }
+ },
+ "ro3_peco2": {
+  "name": "Steel-helmed Peco Peco",
+  "seat_height": 0.62,
+  "seat_back": 0.04,
+  "scale": 0.7,
+  "grip_half": 0.1,
+  "rental": true,
+  "sound": {
+   "mount": [
+    [
+     "peco_chatter",
+     0.9,
+     -11.0
+    ]
+   ],
+   "calls": [
+    [
+     "peco_chatter",
+     0.85,
+     -11.0
+    ],
+    [
+     "peco_chatter",
+     0.97,
+     -11.5
+    ],
+    [
+     "peco_cluck",
+     0.62,
+     -1.0
+    ]
+   ],
+   "every": [
+    16,
+    32
+   ],
+   "db": 0
+  }
+ },
+ "ro3_peco3": {
+  "name": "Leather-barded Peco Peco",
+  "seat_height": 0.62,
+  "seat_back": 0.04,
+  "scale": 0.7,
+  "grip_half": 0.1,
+  "rental": true,
+  "sound": {
+   "mount": [
+    [
+     "peco_chatter",
+     0.9,
+     -11.0
+    ]
+   ],
+   "calls": [
+    [
+     "peco_chatter",
+     0.85,
+     -11.0
+    ],
+    [
+     "peco_chatter",
+     0.97,
+     -11.5
+    ],
+    [
+     "peco_cluck",
+     0.62,
+     -1.0
+    ]
+   ],
+   "every": [
+    16,
+    32
+   ],
+   "db": 0
+  }
+ },
+ "ro3_peco4": {
+  "name": "Royal Guard Peco Peco",
+  "seat_height": 0.62,
+  "seat_back": 0.04,
+  "scale": 0.7,
+  "grip_half": 0.1,
+  "rental": true,
+  "sound": {
+   "mount": [
+    [
+     "peco_chatter",
+     0.9,
+     -11.0
+    ]
+   ],
+   "calls": [
+    [
+     "peco_chatter",
+     0.85,
+     -11.0
+    ],
+    [
+     "peco_chatter",
+     0.97,
+     -11.5
+    ],
+    [
+     "peco_cluck",
+     0.62,
+     -1.0
+    ]
+   ],
+   "every": [
+    16,
+    32
+   ],
+   "db": 0
+  }
+ },
+ "mount_bike": {
+  "name": "Motorbike",
+  "seat_height": 0.6,
+  "seat_back": 0.1,
+  "scale": 1.0,
+  "grip_half": 0.3,
+  "exhaust": [
+   [
+    0.2,
+    0.27,
+    -0.86
+   ],
+   [
+    -0.2,
+    0.27,
+    -0.86
+   ]
+  ],
+  "wheels": true,
+  "still": true,
+  "grips": [
+   [
+    0.4,
+    0.97,
+    0.17
+   ],
+   [
+    -0.4,
+    0.97,
+    0.17
+   ]
+  ],
+  "stand": {
+   "down": [
+    0.22,
+    -0.1,
+    0.0
+   ],
+   "up": [
+    0.1,
+    0.4,
+    -1.0
+   ]
+  },
+  "steer": {
+   "axis": [
+    [
+     0.0,
+     0.32,
+     0.674
+    ],
+    [
+     0.0,
+     0.92,
+     0.37
+    ]
+   ],
+   "max": 0.55
+  },
+  "sound": {
+   "mount": [
+    [
+     "bike_start",
+     0.85,
+     -0.5
+    ]
+   ],
+   "loop": "bike_idle",
+   "loop_after": 2.2,
+   "loop_pitch": [
+    0.62,
+    0.84
+   ],
+   "loop_db": [
+    0.5,
+    0.0
+   ],
+   "db": 0
+  }
+ },
+ "mount_celestial_horse": {
+  "name": "Celestial Horse",
+  "seat_height": 0.62,
+  "seat_back": 0.05,
+  "scale": 1.45,
+  "sound": {
+   "mount": [
+    [
+     "horse_neigh",
+     1.0,
+     -11.0
+    ]
+   ],
+   "calls": [
+    [
+     "horse_snort_a",
+     1.0,
+     -10.0
+    ],
+    [
+     "horse_snort_b",
+     1.0,
+     -10.0
+    ],
+    [
+     "horse_neigh",
+     0.95,
+     -12.0
+    ]
+   ],
+   "every": [
+    18,
+    34
+   ],
+   "db": 0
+  }
+ },
+ "mount_cosmic_hippogryph": {
+  "name": "Cosmic Hippogryph",
+  "seat_height": 0.6,
+  "seat_back": 0.05,
+  "scale": 1.5,
+  "sound": {
+   "mount": [
+    [
+     "hawk_screech",
+     0.9,
+     -12.0
+    ]
+   ],
+   "calls": [
+    [
+     "hawk_screech",
+     0.85,
+     -12.0
+    ],
+    [
+     "horse_snort_a",
+     0.95,
+     -10.0
+    ],
+    [
+     "horse_snort_b",
+     0.95,
+     -10.0
+    ]
+   ],
+   "every": [
+    18,
+    34
+   ],
+   "db": 0
+  }
+ },
+ "mount_ether_goat": {
+  "name": "Ether Goat",
+  "seat_height": 0.62,
+  "seat_back": 0.0,
+  "scale": 1.35,
+  "sound": {
+   "mount": [
+    [
+     "ram_bleat_c",
+     0.9,
+     -10.5
+    ]
+   ],
+   "calls": [
+    [
+     "ram_bleat_a",
+     0.9,
+     -12.0
+    ],
+    [
+     "ram_bleat_c",
+     0.92,
+     -10.5
+    ]
+   ],
+   "every": [
+    18,
+    34
+   ],
+   "db": 0
+  }
+ },
+ "mount_gladiator_chicken": {
+  "name": "Gladiator Chicken",
+  "seat_height": 0.6,
+  "seat_back": 0.05,
+  "scale": 1.3,
+  "sound": {
+   "mount": [
+    [
+     "rooster_call",
+     0.85,
+     -12.0
+    ]
+   ],
+   "calls": [
+    [
+     "peco_cluck",
+     0.7,
+     -1.0
+    ],
+    [
+     "peco_cluck",
+     0.78,
+     -1.5
+    ],
+    [
+     "rooster_call",
+     0.85,
+     -13.0
+    ]
+   ],
+   "every": [
+    16,
+    32
+   ],
+   "db": 0
+  }
+ },
+ "mount_dragon": {
+  "name": "Dragon",
+  "seat_height": 0.9,
+  "seat_back": 0.08,
+  "scale": 1.0,
+  "sound": {
+   "mount": [
+    [
+     "dragon_roar",
+     0.7,
+     -11.0
+    ]
+   ],
+   "calls": [
+    [
+     "dragon_roar",
+     0.66,
+     -12.0
+    ],
+    [
+     "dino_growl",
+     0.8,
+     -6.0
+    ]
+   ],
+   "every": [
+    20,
+    38
+   ],
+   "db": 0
+  }
+ },
+ "mount_skateboard": {
+  "name": "Skateboard",
+  "seat_height": 0.6,
+  "seat_back": 0.0,
+  "scale": 1.0,
+  "wheels": true,
+  "still": true,
+  "stance": "skate",
+  "sound": {
+   "loop": "skate_roll",
+   "loop_after": 0.0,
+   "loop_pitch": [
+    0.82,
+    1.0
+   ],
+   "loop_db": [
+    -11.0,
+    -10.5
+   ],
+   "loop_under": [
+    9.0,
+    7.0
+   ],
+   "rolling": true,
+   "jump": [
+    [
+     "skate_pop",
+     1.0,
+     -6.0
+    ]
+   ],
+   "land": [
+    [
+     "skate_land",
+     0.88,
+     -10.0
+    ]
+   ],
+   "db": 0
+  }
+ }
+}

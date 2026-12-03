@@ -1,0 +1,5803 @@
+{
+ "C_Feather_Wings": {
+  "num": 900001,
+  "name": "Feather Wings",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Garment"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_feather_wings",
+  "desc": "Soft white feathered wings that flutter as you move.",
+  "icon": "c_feather_wings"
+ },
+ "C_Bat_Wings": {
+  "num": 900002,
+  "name": "Night Bat Wings",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Garment"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_bat_wings",
+  "desc": "Leathery wings for creatures of the night.",
+  "icon": "c_bat_wings"
+ },
+ "C_Petal_Wings": {
+  "num": 900003,
+  "name": "Blossom Petal Wings",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Garment"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_petal_wings",
+  "desc": "Wings made of spring petals.",
+  "icon": "c_petal_wings"
+ },
+ "C_Crystal_Wings": {
+  "num": 900004,
+  "name": "Frost Crystal Wings",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Garment"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_crystal_wings",
+  "desc": "Shards of ice that never melt.",
+  "icon": "c_crystal_wings"
+ },
+ "C_Fairy_Wings": {
+  "num": 900005,
+  "name": "Meadow Fairy Wings",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Garment"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_fairy_wings",
+  "desc": "Translucent wings that shimmer in the sun.",
+  "icon": "c_fairy_wings"
+ },
+ "C_Backpack": {
+  "num": 900006,
+  "name": "Adventurer's Backpack",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Garment"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_backpack",
+  "desc": "A trusty pack for long journeys.",
+  "icon": "c_backpack"
+ },
+ "C_Royal_Cape": {
+  "num": 900007,
+  "name": "Royal Ermine Cape",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Garment"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_royal_cape",
+  "desc": "A crimson cape trimmed with white fur.",
+  "icon": "c_royal_cape"
+ },
+ "C_Fox_Tail": {
+  "num": 900008,
+  "name": "Fluffy Fox Tail",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Garment"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_fox_tail",
+  "desc": "A bushy tail. Very soft.",
+  "icon": "c_fox_tail"
+ },
+ "C_Starlight_Crown": {
+  "num": 900009,
+  "name": "Starlight Crown",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_starlight_crown",
+  "desc": "A golden crown set with star gems.",
+  "icon": "c_starlight_crown"
+ },
+ "C_Plumed_Helm": {
+  "num": 900010,
+  "name": "Plumed Knight Helm",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_plumed_helm",
+  "desc": "A polished helm with a proud red plume.",
+  "icon": "c_plumed_helm"
+ },
+ "C_Witch_Hat": {
+  "num": 900011,
+  "name": "Wide-Brim Witch Hat",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_witch_hat",
+  "desc": "A tall pointed hat with a purple band.",
+  "icon": "c_witch_hat"
+ },
+ "C_Cat_Beret": {
+  "num": 900012,
+  "name": "Cat Ear Beret",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_cat_beret",
+  "desc": "A navy beret with two perky cat ears.",
+  "icon": "c_cat_beret"
+ },
+ "C_Bunny_Band": {
+  "num": 900013,
+  "name": "Bunny Ear Band",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_bunny_band",
+  "desc": "Long fluffy ears on a black band.",
+  "icon": "c_bunny_band"
+ },
+ "C_Halo": {
+  "num": 900014,
+  "name": "Halo of Light",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_halo",
+  "desc": "A gentle golden ring of light.",
+  "icon": "c_halo"
+ },
+ "C_Devil_Horns": {
+  "num": 900015,
+  "name": "Little Devil Horns",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_devil_horns",
+  "desc": "Small red horns for a mischievous look.",
+  "icon": "c_devil_horns"
+ },
+ "C_Flower_Crown": {
+  "num": 900016,
+  "name": "Meadow Flower Crown",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_flower_crown",
+  "desc": "A ring of wildflowers from the south field.",
+  "icon": "c_flower_crown"
+ },
+ "C_Pumpkin_Head": {
+  "num": 900017,
+  "name": "Grinning Pumpkin Head",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_pumpkin_head",
+  "desc": "A carved pumpkin with a cheeky grin.",
+  "icon": "c_pumpkin_head"
+ },
+ "C_Tricorn": {
+  "num": 900018,
+  "name": "Captain's Tricorn",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_tricorn",
+  "desc": "A three-cornered hat with gold trim.",
+  "icon": "c_tricorn"
+ },
+ "C_Round_Glasses": {
+  "num": 900019,
+  "name": "Scholar's Round Glasses",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_round_glasses",
+  "desc": "Round spectacles for the studious.",
+  "icon": "c_round_glasses"
+ },
+ "C_Masquerade": {
+  "num": 900020,
+  "name": "Masquerade Mask",
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "model": "c_masquerade",
+  "desc": "An elegant purple eye mask.",
+  "icon": "c_masquerade"
+ },
+ "Mount_Whistle_Ram": {
+  "num": 905001,
+  "name": "Mushroomcap Dino Whistle",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "mount",
+   "model": "mount_dino"
+  },
+  "icon": "mount_dino",
+  "reusable": true,
+  "desc": "Calls your Mushroomcap Dino. Use again to dismount. Riding gives 2.5x movement speed."
+ },
+ "Enchant_STR_1": {
+  "num": 906001,
+  "name": "STR Enchant Stone I",
+  "type": "enchant",
+  "price": 500,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Str": 1
+  },
+  "icon": "gem_red",
+  "desc": "A glowing stone that grants STR +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_STR_2": {
+  "num": 906002,
+  "name": "STR Enchant Stone II",
+  "type": "enchant",
+  "price": 2000,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Str": 2
+  },
+  "icon": "gem_red",
+  "desc": "A glowing stone that grants STR +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_STR_3": {
+  "num": 906003,
+  "name": "STR Enchant Stone III",
+  "type": "enchant",
+  "price": 4500,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Str": 3
+  },
+  "icon": "gem_red",
+  "desc": "A glowing stone that grants STR +3 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_AGI_1": {
+  "num": 906004,
+  "name": "AGI Enchant Stone I",
+  "type": "enchant",
+  "price": 500,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Agi": 1
+  },
+  "icon": "gem_green",
+  "desc": "A glowing stone that grants AGI +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_AGI_2": {
+  "num": 906005,
+  "name": "AGI Enchant Stone II",
+  "type": "enchant",
+  "price": 2000,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Agi": 2
+  },
+  "icon": "gem_green",
+  "desc": "A glowing stone that grants AGI +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_AGI_3": {
+  "num": 906006,
+  "name": "AGI Enchant Stone III",
+  "type": "enchant",
+  "price": 4500,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Agi": 3
+  },
+  "icon": "gem_green",
+  "desc": "A glowing stone that grants AGI +3 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_VIT_1": {
+  "num": 906007,
+  "name": "VIT Enchant Stone I",
+  "type": "enchant",
+  "price": 500,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Vit": 1
+  },
+  "icon": "gem_yellow",
+  "desc": "A glowing stone that grants VIT +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_VIT_2": {
+  "num": 906008,
+  "name": "VIT Enchant Stone II",
+  "type": "enchant",
+  "price": 2000,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Vit": 2
+  },
+  "icon": "gem_yellow",
+  "desc": "A glowing stone that grants VIT +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_VIT_3": {
+  "num": 906009,
+  "name": "VIT Enchant Stone III",
+  "type": "enchant",
+  "price": 4500,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Vit": 3
+  },
+  "icon": "gem_yellow",
+  "desc": "A glowing stone that grants VIT +3 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_INT_1": {
+  "num": 906010,
+  "name": "INT Enchant Stone I",
+  "type": "enchant",
+  "price": 500,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Int": 1
+  },
+  "icon": "gem_purple",
+  "desc": "A glowing stone that grants INT +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_INT_2": {
+  "num": 906011,
+  "name": "INT Enchant Stone II",
+  "type": "enchant",
+  "price": 2000,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Int": 2
+  },
+  "icon": "gem_purple",
+  "desc": "A glowing stone that grants INT +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_INT_3": {
+  "num": 906012,
+  "name": "INT Enchant Stone III",
+  "type": "enchant",
+  "price": 4500,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Int": 3
+  },
+  "icon": "gem_purple",
+  "desc": "A glowing stone that grants INT +3 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_DEX_1": {
+  "num": 906013,
+  "name": "DEX Enchant Stone I",
+  "type": "enchant",
+  "price": 500,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Dex": 1
+  },
+  "icon": "gem_blue",
+  "desc": "A glowing stone that grants DEX +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_DEX_2": {
+  "num": 906014,
+  "name": "DEX Enchant Stone II",
+  "type": "enchant",
+  "price": 2000,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Dex": 2
+  },
+  "icon": "gem_blue",
+  "desc": "A glowing stone that grants DEX +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_DEX_3": {
+  "num": 906015,
+  "name": "DEX Enchant Stone III",
+  "type": "enchant",
+  "price": 4500,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Dex": 3
+  },
+  "icon": "gem_blue",
+  "desc": "A glowing stone that grants DEX +3 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_LUK_1": {
+  "num": 906016,
+  "name": "LUK Enchant Stone I",
+  "type": "enchant",
+  "price": 500,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Luk": 1
+  },
+  "icon": "gem_white",
+  "desc": "A glowing stone that grants LUK +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_LUK_2": {
+  "num": 906017,
+  "name": "LUK Enchant Stone II",
+  "type": "enchant",
+  "price": 2000,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Luk": 2
+  },
+  "icon": "gem_white",
+  "desc": "A glowing stone that grants LUK +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_LUK_3": {
+  "num": 906018,
+  "name": "LUK Enchant Stone III",
+  "type": "enchant",
+  "price": 4500,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "Luk": 3
+  },
+  "icon": "gem_white",
+  "desc": "A glowing stone that grants LUK +3 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_ATK": {
+  "num": 906019,
+  "name": "Strike Enchant Stone",
+  "type": "enchant",
+  "price": 2000,
+  "weight": 10,
+  "locations": [
+   "Right_Hand"
+  ],
+  "bonus": {
+   "Atk": 5
+  },
+  "icon": "gem_black",
+  "desc": "A rare stone with a strike charm. One enchant per piece of gear."
+ },
+ "Enchant_DEF": {
+  "num": 906020,
+  "name": "Guard Enchant Stone",
+  "type": "enchant",
+  "price": 2000,
+  "weight": 10,
+  "locations": [
+   "Armor",
+   "Left_Hand"
+  ],
+  "bonus": {
+   "Def": 3
+  },
+  "icon": "gem_black",
+  "desc": "A rare stone with a guard charm. One enchant per piece of gear."
+ },
+ "Enchant_HP": {
+  "num": 906021,
+  "name": "Vitality Enchant Stone",
+  "type": "enchant",
+  "price": 2000,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "MaxHP": 200
+  },
+  "icon": "gem_red",
+  "desc": "A rare stone with a vitality charm. One enchant per piece of gear."
+ },
+ "Enchant_SP": {
+  "num": 906022,
+  "name": "Spirit Enchant Stone",
+  "type": "enchant",
+  "price": 2000,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "bonus": {
+   "MaxSP": 50
+  },
+  "icon": "gem_blue",
+  "desc": "A rare stone with a spirit charm. One enchant per piece of gear."
+ },
+ "C_Black_Hyorinmaru_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900101,
+  "name": "Black Hyorinmaru Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "black_hyorinmaru_wings",
+  "desc": "Vast black dragon wings, ridged and clawed, folded on the back.",
+  "icon": "c_black_hyorinmaru_wings"
+ },
+ "C_Black_Valkyrie_Helm": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900102,
+  "name": "Black Valkyrie Helm",
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "model": "black_valkyrie_helm",
+  "desc": "A dark gold-trimmed helm crowned with black feathered wings.",
+  "icon": "c_black_valkyrie_helm",
+  "hides_hair": 2
+ },
+ "C_Black_Hyorinmaru_Suit": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900103,
+  "name": "Black Hyorinmaru Suit",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "black_hyorinmaru_suit",
+  "suit": true,
+  "desc": "Full obsidian dragon-knight armour with a dragon helm and wings. A suit: covers the head costume slots (a garment costume can still be worn), only the face shows.",
+  "icon": "c_black_hyorinmaru_suit"
+ },
+ "Elemental_Fire": {
+  "num": 12114,
+  "name": "Elemental Converter (Fire)",
+  "type": "usable",
+  "price": 2,
+  "weight": 10,
+  "use": {
+   "type": "skill",
+   "skill": "ITEM_ENCHANTARMS",
+   "level": 4
+  },
+  "script": "itemskill \"ITEM_ENCHANTARMS\",4;",
+  "desc": "Endows the weapon with the Fire element."
+ },
+ "Elemental_Water": {
+  "num": 12115,
+  "name": "Elemental Converter (Water)",
+  "type": "usable",
+  "price": 2,
+  "weight": 10,
+  "use": {
+   "type": "skill",
+   "skill": "ITEM_ENCHANTARMS",
+   "level": 2
+  },
+  "script": "itemskill \"ITEM_ENCHANTARMS\",2;",
+  "desc": "Endows the weapon with the Water element."
+ },
+ "Elemental_Wind": {
+  "num": 12117,
+  "name": "Elemental Converter (Wind)",
+  "type": "usable",
+  "price": 2,
+  "weight": 10,
+  "use": {
+   "type": "skill",
+   "skill": "ITEM_ENCHANTARMS",
+   "level": 5
+  },
+  "script": "itemskill \"ITEM_ENCHANTARMS\",5;",
+  "desc": "Endows the weapon with the Wind element."
+ },
+ "Elemental_Earth": {
+  "num": 12116,
+  "name": "Elemental Converter (Earth)",
+  "type": "usable",
+  "price": 2,
+  "weight": 10,
+  "use": {
+   "type": "skill",
+   "skill": "ITEM_ENCHANTARMS",
+   "level": 3
+  },
+  "script": "itemskill \"ITEM_ENCHANTARMS\",3;",
+  "desc": "Endows the weapon with the Earth element."
+ },
+ "Halloween_Coin": {
+  "num": 6658,
+  "name": "Halloween Coin",
+  "type": "etc",
+  "price": 0,
+  "weight": 0,
+  "desc": "A coin that smells faintly of burnt pumpkin. Blair's ghosts drop them all over Halloween Town; the Halloween Exchanger in Niflheim trades them for treats."
+ },
+ "Pet_Egg_Scroll7": {
+  "num": 12990,
+  "name": "Halloween Spooky Pack",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "desc": "A little pack Jakk swears he fished out of Blair's cauldron.\nSomething inside it is wriggling.\nOpen it to find out what followed you home from Halloween Town.",
+  "script": "getgroupitem(IG_Pet_Egg_Scroll7);"
+ },
+ "C_Crimson_Horned_Helm": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900104,
+  "name": "Crimson Horned Helm",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "crimson_horned_helm",
+  "desc": "A blood-red war helm with curling golden horns, closed round the whole head.",
+  "icon": "c_crimson_horned_helm",
+  "costume_kind": "head_full",
+  "hides_hair": 2
+ },
+ "C_Frostfire_Helm": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900105,
+  "name": "Frostfire Helm",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "frostfire_helm",
+  "desc": "An iridescent crested helm that shimmers between ice blue and ember gold.",
+  "icon": "c_frostfire_helm",
+  "costume_kind": "head_full",
+  "hides_hair": 2
+ },
+ "C_Jade_Visor_Helmet": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900106,
+  "name": "Green Ranger Helmet",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "jade_visor_helmet",
+  "desc": "A green full-face helmet with a dark wraparound visor.",
+  "icon": "c_jade_visor_helmet",
+  "costume_kind": "head_full",
+  "hides_hair": 2,
+  "replaces_head": true
+ },
+ "C_Crimson_Racer_Helmet": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900107,
+  "name": "Crimson Hood Helmet",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "crimson_racer_helmet",
+  "desc": "A glossy crimson full-face helmet with narrow white eyes.",
+  "icon": "c_crimson_racer_helmet",
+  "costume_kind": "head_full",
+  "hides_hair": 2
+ },
+ "C_Neon_Mech_Helmet": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900108,
+  "name": "Neon Mech Helmet",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "neon_mech_helmet",
+  "desc": "Black plated mech armour for the head, its visor glowing violet.",
+  "icon": "c_neon_mech_helmet",
+  "costume_kind": "head_full",
+  "hides_hair": 2
+ },
+ "C_Pink_Winged_Helmet": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900109,
+  "name": "Pink Winged Helmet",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "pink_winged_helmet",
+  "desc": "A rose-pink helmet with a barred visor and feathered wings.",
+  "icon": "c_pink_winged_helmet",
+  "costume_kind": "head_full",
+  "hides_hair": 2
+ },
+ "C_Horned_Trickster_Helm": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900110,
+  "name": "Horned Trickster Helm",
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "model": "horned_trickster_helm",
+  "desc": "A golden helm with long sweeping horns; the face stays bare.",
+  "icon": "c_horned_trickster_helm",
+  "costume_kind": "head_top",
+  "hides_hair": 2
+ },
+ "C_Beastjaw_Mask": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900114,
+  "name": "Beastjaw Mask",
+  "locations": [
+   "Costume_Head_Low"
+  ],
+  "model": "beastjaw_mask",
+  "desc": "A snarling metal jaw strapped over the mouth.",
+  "icon": "c_beastjaw_mask",
+  "costume_kind": "head_low"
+ },
+ "C_Midnight_Mask": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900115,
+  "name": "Midnight Mask",
+  "locations": [
+   "Costume_Head_Low"
+  ],
+  "model": "midnight_mask",
+  "desc": "A plain black cloth mask over the nose and mouth.",
+  "icon": "c_midnight_mask",
+  "costume_kind": "head_low"
+ },
+ "C_Azure_Glasses": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900116,
+  "name": "Azure Glasses",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "azure_glasses",
+  "desc": "Light rimless glasses with blue-tinted lenses.",
+  "icon": "c_azure_glasses",
+  "costume_kind": "head_mid"
+ },
+ "C_Sunset_Shades": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900117,
+  "name": "Sunset Shades",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "sunset_shades",
+  "desc": "Gold-rimmed aviators with mirrored orange lenses.",
+  "icon": "c_sunset_shades",
+  "costume_kind": "head_mid"
+ },
+ "C_Pixel_Shades": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900118,
+  "name": "Pixel Shades",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "pixel_shades",
+  "desc": "Blocky black sunglasses, as cool as they look.",
+  "icon": "c_pixel_shades",
+  "costume_kind": "head_mid"
+ },
+ "C_Neon_Enforcer_Suit": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900119,
+  "name": "Neon Enforcer Suit",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "neon_enforcer_suit",
+  "desc": "Heavy black cyber armour traced with cyan and magenta light. A suit: covers the head costume slots, only the face shows.",
+  "icon": "c_neon_enforcer_suit",
+  "costume_kind": "suit",
+  "suit": true
+ },
+ "C_Neon_Valkyrie_Suit": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900120,
+  "name": "Neon Valkyrie Suit",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "neon_valkyrie_suit",
+  "desc": "Slim black cyber armour with glowing magenta seams. A suit: covers the head costume slots, only the face shows.",
+  "icon": "c_neon_valkyrie_suit",
+  "costume_kind": "suit",
+  "suit": true
+ },
+ "C_Hellfire_Ninja_Suit": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900121,
+  "name": "Hellfire Ninja Suit",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "hellfire_ninja_suit",
+  "desc": "A yellow and black ninja garb with a masked hood. A suit: covers the head costume slots, only the face shows.",
+  "icon": "c_hellfire_ninja_suit",
+  "costume_kind": "suit",
+  "suit": true
+ },
+ "C_Golden_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900122,
+  "name": "Golden Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "golden_wings",
+  "desc": "Gleaming golden feathered wings, tall and proud.",
+  "icon": "c_golden_wings",
+  "costume_kind": "garment"
+ },
+ "C_Angel_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900123,
+  "name": "Angel Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "angel_wings",
+  "desc": "Small soft white wings, light as a cloud.",
+  "icon": "c_angel_wings",
+  "costume_kind": "garment"
+ },
+ "C_Seraph_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900124,
+  "name": "Seraph Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "seraph_wings",
+  "desc": "Broad cream-white wings with gilded tips.",
+  "icon": "c_seraph_wings",
+  "costume_kind": "garment"
+ },
+ "C_Demonic_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900125,
+  "name": "Demonic Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "demonic_wings",
+  "desc": "Black bat wings with glowing pink membranes.",
+  "icon": "c_demonic_wings",
+  "costume_kind": "garment"
+ },
+ "C_Phoenix_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900126,
+  "name": "Phoenix Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "phoenix_wings",
+  "desc": "Wings of flame-orange feathers that seem to smoulder.",
+  "icon": "c_phoenix_wings",
+  "costume_kind": "garment"
+ },
+ "C_Ethereal_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900127,
+  "name": "Ethereal Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "ethereal_wings",
+  "desc": "Bright cyan feathered wings edged in white.",
+  "icon": "c_ethereal_wings",
+  "costume_kind": "garment"
+ },
+ "C_Spectral_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900128,
+  "name": "Frost Shard Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "spectral_wings",
+  "desc": "Wings of jagged blue crystal shards.",
+  "icon": "c_spectral_wings",
+  "costume_kind": "garment"
+ },
+ "C_Galactic_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900129,
+  "name": "Galactic Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "galactic_wings",
+  "desc": "Dark starry bat wings full of violet nebulae.",
+  "icon": "c_galactic_wings",
+  "costume_kind": "garment"
+ },
+ "Mount_Whistle_Cyber_Cat": {
+  "num": 905002,
+  "name": "Cyber Cat Whistle",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "mount",
+   "model": "mount_cyber_cat"
+  },
+  "icon": "mount_cyber_cat",
+  "reusable": true,
+  "desc": "Calls your Cyber Cat, a great winged cat with glowing violet wings. Use again to dismount. Riding gives 2.5x movement speed."
+ },
+ "C_Night_Bat_Helm": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906023,
+  "name": "Night Bat Helm",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "night_bat_helm",
+  "desc": "A black armoured cowl with tall pointed ears that hides the whole head.",
+  "icon": "c_night_bat_helm",
+  "costume_kind": "head_full",
+  "hides_hair": 2
+ },
+ "C_Silver_Valkyrie_Helm": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906100,
+  "name": "White Valkyrie Helm",
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "model": "black_valkyrie_helm",
+  "desc": "A white helm crowned with feathered wings, trimmed in gold.",
+  "icon": "c_silver_valkyrie_helm",
+  "hides_hair": 2,
+  "colour": "White"
+ },
+ "C_Crimson_Valkyrie_Helm": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906101,
+  "name": "Crimson Valkyrie Helm",
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "model": "black_valkyrie_helm",
+  "desc": "A crimson helm crowned with feathered wings, trimmed in gold.",
+  "icon": "c_crimson_valkyrie_helm",
+  "hides_hair": 2,
+  "colour": "Crimson"
+ },
+ "C_Azure_Valkyrie_Helm": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906102,
+  "name": "Azure Valkyrie Helm",
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "model": "black_valkyrie_helm",
+  "desc": "A azure helm crowned with feathered wings, trimmed in gold.",
+  "icon": "c_azure_valkyrie_helm",
+  "hides_hair": 2,
+  "colour": "Azure"
+ },
+ "C_Emerald_Valkyrie_Helm": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906103,
+  "name": "Emerald Valkyrie Helm",
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "model": "black_valkyrie_helm",
+  "desc": "A emerald helm crowned with feathered wings, trimmed in gold.",
+  "icon": "c_emerald_valkyrie_helm",
+  "hides_hair": 2,
+  "colour": "Emerald"
+ },
+ "C_Violet_Valkyrie_Helm": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906104,
+  "name": "Violet Valkyrie Helm",
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "model": "black_valkyrie_helm",
+  "desc": "A violet helm crowned with feathered wings, trimmed in gold.",
+  "icon": "c_violet_valkyrie_helm",
+  "hides_hair": 2,
+  "colour": "Violet"
+ },
+ "C_Gold_Valkyrie_Helm": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906105,
+  "name": "Gold Valkyrie Helm",
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "model": "black_valkyrie_helm",
+  "desc": "A gold helm crowned with feathered wings, trimmed in gold.",
+  "icon": "c_gold_valkyrie_helm",
+  "hides_hair": 2,
+  "colour": "Gold"
+ },
+ "C_Rose_Valkyrie_Helm": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906106,
+  "name": "Rose Valkyrie Helm",
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "model": "black_valkyrie_helm",
+  "desc": "A rose helm crowned with feathered wings, trimmed in gold.",
+  "icon": "c_rose_valkyrie_helm",
+  "hides_hair": 2,
+  "colour": "Rose"
+ },
+ "C_Silver_Hyorinmaru_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906107,
+  "name": "White Hyorinmaru Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "black_hyorinmaru_wings",
+  "desc": "Vast white dragon wings, ridged and clawed, folded on the back.",
+  "icon": "c_silver_hyorinmaru_wings",
+  "colour": "White"
+ },
+ "C_Crimson_Hyorinmaru_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906108,
+  "name": "Crimson Hyorinmaru Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "black_hyorinmaru_wings",
+  "desc": "Vast crimson dragon wings, ridged and clawed, folded on the back.",
+  "icon": "c_crimson_hyorinmaru_wings",
+  "colour": "Crimson"
+ },
+ "C_Azure_Hyorinmaru_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906109,
+  "name": "Azure Hyorinmaru Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "black_hyorinmaru_wings",
+  "desc": "Vast azure dragon wings, ridged and clawed, folded on the back.",
+  "icon": "c_azure_hyorinmaru_wings",
+  "colour": "Azure"
+ },
+ "C_Emerald_Hyorinmaru_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906110,
+  "name": "Emerald Hyorinmaru Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "black_hyorinmaru_wings",
+  "desc": "Vast emerald dragon wings, ridged and clawed, folded on the back.",
+  "icon": "c_emerald_hyorinmaru_wings",
+  "colour": "Emerald"
+ },
+ "C_Violet_Hyorinmaru_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906111,
+  "name": "Violet Hyorinmaru Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "black_hyorinmaru_wings",
+  "desc": "Vast violet dragon wings, ridged and clawed, folded on the back.",
+  "icon": "c_violet_hyorinmaru_wings",
+  "colour": "Violet"
+ },
+ "C_Gold_Hyorinmaru_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906112,
+  "name": "Gold Hyorinmaru Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "black_hyorinmaru_wings",
+  "desc": "Vast gold dragon wings, ridged and clawed, folded on the back.",
+  "icon": "c_gold_hyorinmaru_wings",
+  "colour": "Gold"
+ },
+ "C_Rose_Hyorinmaru_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906113,
+  "name": "Rose Hyorinmaru Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "black_hyorinmaru_wings",
+  "desc": "Vast rose dragon wings, ridged and clawed, folded on the back.",
+  "icon": "c_rose_hyorinmaru_wings",
+  "colour": "Rose"
+ },
+ "C_Orange_Valkyrie_Helm": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906137,
+  "name": "Orange Valkyrie Helm",
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "model": "black_valkyrie_helm",
+  "desc": "A orange helm crowned with feathered wings, trimmed in gold.",
+  "icon": "c_orange_valkyrie_helm",
+  "hides_hair": 2,
+  "colour": "Orange"
+ },
+ "C_Orange_Hyorinmaru_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906115,
+  "name": "Orange Hyorinmaru Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "black_hyorinmaru_wings",
+  "desc": "Vast orange dragon wings, ridged and clawed, folded on the back.",
+  "icon": "c_orange_hyorinmaru_wings",
+  "colour": "Orange"
+ },
+ "Cosmic_Knife": {
+  "num": 905300,
+  "name": "Cosmic Knife",
+  "type": "weapon",
+  "subtype": "Dagger",
+  "price": 0,
+  "weight": 40,
+  "locations": [
+   "Right_Hand"
+  ],
+  "atk": 50,
+  "def": 0,
+  "range": 1,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "All"
+  ],
+  "look_like": "Knife",
+  "cosmic": true,
+  "icon": "cosmic_knife",
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"MG_FIREBALL\",5,50;",
+  "desc": "A knife forged from a fallen star: the night sky turns inside its blade.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Fire Ball Lv 5 on the target when you attack."
+ },
+ "Cosmic_Shield": {
+  "num": 905301,
+  "name": "Cosmic Shield",
+  "type": "armor",
+  "price": 0,
+  "weight": 300,
+  "locations": [
+   "Left_Hand"
+  ],
+  "atk": 0,
+  "def": 50,
+  "slots": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "All"
+  ],
+  "look_like": "Guard",
+  "cosmic": true,
+  "icon": "cosmic_shield",
+  "script": "bonus bCosmicReflect,3;",
+  "desc": "A shield with a galaxy held in its face.\n3% chance to turn a blow or a spell back on whoever sent it, all of it, and take none yourself.\nCosmic set: wear 7 or more Cosmic pieces (weapons, Shield, Helm, Sunglasses, Cigarette, Armor, Cape, Boots, Earrings, Ring) and all the damage you deal is doubled."
+ },
+ "Cosmic_Ring": {
+  "num": 905302,
+  "name": "Cosmic Ring",
+  "type": "armor",
+  "price": 0,
+  "weight": 100,
+  "locations": [
+   "Both_Accessory"
+  ],
+  "atk": 0,
+  "def": 15,
+  "slots": 1,
+  "equip_level": 1,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "cosmic": true,
+  "icon": "cosmic_ring",
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; bonus bShortAtkRate,5; bonus bLongAtkRate,5; bonus bMatkRate,5;",
+  "desc": "A ring holding a speck of the cosmos.\nATK +15, MATK +15.\nMelee, ranged and magic damage +5%.\nCosmic set: wear 7 or more Cosmic pieces (weapons, Shield, Helm, Sunglasses, Cigarette, Armor, Cape, Boots, Earrings, Ring) and all the damage you deal is doubled."
+ },
+ "Cosmic_Earrings": {
+  "num": 905303,
+  "name": "Cosmic Earrings",
+  "type": "armor",
+  "price": 0,
+  "weight": 100,
+  "locations": [
+   "Both_Accessory"
+  ],
+  "atk": 0,
+  "def": 15,
+  "slots": 1,
+  "equip_level": 1,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "cosmic": true,
+  "icon": "cosmic_earrings",
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; bonus bCosmicDrain,5;",
+  "desc": "Earrings that hum with the pull of a distant star.\nATK +15, MATK +15.\n5% chance, on any damage you deal to an enemy, to draw half of it back as HP and as SP.\nCosmic set: wear 7 or more Cosmic pieces (weapons, Shield, Helm, Sunglasses, Cigarette, Armor, Cape, Boots, Earrings, Ring) and all the damage you deal is doubled."
+ },
+ "Cosmos_Treasure_1": {
+  "num": 905310,
+  "name": "Cosmos Treasure #1",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "cosmos_treasure_1",
+  "script": ".@r = rand(10000);\nif (.@r < 20) { getitem \"Sleipnir\",1; announce strcharinfo(0) + \" found Sleipnir in a Cosmos Treasure #1!\",bc_all; }\nelse if (.@r < 40) { getitem \"Brysinggamen\",1; announce strcharinfo(0) + \" found Brisingamen in a Cosmos Treasure #1!\",bc_all; }\nelse if (.@r < 60) { getitem \"Magingiorde\",1; announce strcharinfo(0) + \" found Megingjard in a Cosmos Treasure #1!\",bc_all; }\nelse if (.@r < 80) { getitem \"Asprika\",1; announce strcharinfo(0) + \" found Asprika in a Cosmos Treasure #1!\",bc_all; }\nelse if (.@r < 100) { getitem \"Mjolnir\",1; announce strcharinfo(0) + \" found Mjolnir in a Cosmos Treasure #1!\",bc_all; }\nelse if (.@r < 134) { getitem \"Cosmic_Knife\",1; announce strcharinfo(0) + \" found Cosmic Knife in a Cosmos Treasure #1!\",bc_all; }\nelse if (.@r < 168) { getitem \"Cosmic_Shield\",1; announce strcharinfo(0) + \" found Cosmic Shield in a Cosmos Treasure #1!\",bc_all; }\nelse if (.@r < 202) { getitem \"Cosmic_Ring\",1; announce strcharinfo(0) + \" found Cosmic Ring in a Cosmos Treasure #1!\",bc_all; }\nelse if (.@r < 236) { getitem \"Cosmic_Earrings\",1; announce strcharinfo(0) + \" found Cosmic Earrings in a Cosmos Treasure #1!\",bc_all; }\nelse if (.@r < 270) { getitem \"Cosmic_Helm\",1; announce strcharinfo(0) + \" found Cosmic Helm in a Cosmos Treasure #1!\",bc_all; }\nelse if (.@r < 304) { getitem \"Cosmic_Sunglasses\",1; announce strcharinfo(0) + \" found Cosmic Sunglasses in a Cosmos Treasure #1!\",bc_all; }\nelse if (.@r < 338) { getitem \"Cosmic_Armor\",1; announce strcharinfo(0) + \" found Cosmic Armor in a Cosmos Treasure #1!\",bc_all; }\nelse if (.@r < 372) { getitem \"Cosmic_Cape\",1; announce strcharinfo(0) + \" found Cosmic Cape in a Cosmos Treasure #1!\",bc_all; }\nelse if (.@r < 406) { getitem \"Cosmic_Boots\",1; announce strcharinfo(0) + \" found Cosmic Boots in a Cosmos Treasure #1!\",bc_all; }\nelse if (.@r < 507) getitem \"Valkyrja's_Shield\",1;\nelse if (.@r < 608) getitem \"Valkyrie_Armor\",1;\nelse if (.@r < 709) getitem \"Horn_Of_Lord_Kaho\",1;\nelse if (.@r < 810) getitem \"Variant_Shoes\",1;\nelse if (.@r < 911) getitem \"Combat_Knife\",1;\nelse if (.@r < 1012) getitem \"House_Auger\",1;\nelse if (.@r < 1285) getitem \"Valkyrie_Manteau\",1;\nelse if (.@r < 1558) getitem \"Valkyrie_Shoes\",1;\nelse if (.@r < 1831) getitem \"Morrigane's_Manteau\",1;\nelse if (.@r < 2104) getitem \"Guarantee_Weapon_9Up\",1;\nelse if (.@r < 2377) getitem \"Guarantee_Armor_9Up\",1;\nelse if (.@r < 3743) getgroupitem(IG_Cosmos_Costume);\nelse if (.@r < 4699) getgroupitem(IG_Cosmos_Pet_Egg);\nelse if (.@r < 5382) getitem \"Old_Card_Album\",1;\nelse if (.@r < 6151) getitem \"Battle_Manual_X3\",5;\nelse if (.@r < 6920) getitem \"HE_Bubble_Gum\",3;\nelse if (.@r < 7689) getitem \"Yggdrasilberry\",10;\nelse if (.@r < 8458) getitem \"Bloody_Dead_Branch\",3;\nelse if (.@r < 9227) getitem \"HD_Oridecon\",5;\nelse getitem \"HD_Elunium\",5;",
+  "desc": "A treasure chest of the Cosmos Shop, sealed with starlight. Open it for one of:\nSleipnir  0.2%\nBrisingamen  0.2%\nMegingjard  0.2%\nAsprika  0.2%\nMjolnir  0.2%\nCosmic Knife  0.34%\nCosmic Shield  0.34%\nCosmic Ring  0.34%\nCosmic Earrings  0.34%\nCosmic Helm  0.34%\nCosmic Sunglasses  0.34%\nCosmic Armor  0.34%\nCosmic Cape  0.34%\nCosmic Boots  0.34%\nValkyrja's Shield  1.01%\nValkyrian Armor  1.01%\nLord Kaho's Horn  1.01%\nVariant Shoes  1.01%\nCombat Knife  1.01%\nIce Pick  1.01%\nValkyrian Manteau  2.73%\nValkyrian Shoes  2.73%\nMorrigane's Manteau  2.73%\n+9 Weapon Refine Ticket  2.73%\n+9 Armor Refine Ticket  2.73%\na random Cosmos costume  13.66%\na random Cosmos pet egg  9.56%\nOld Card Album  6.83%\nField Manual 300% x5  7.69%\nHE Bubble Gum x3  7.69%\nYggdrasil Berry x10  7.69%\nBloody Branch x3  7.69%\nHD Oridecon x5  7.69%\nHD Elunium x5  7.73%"
+ },
+ "Cosmic_Shard": {
+  "num": 905320,
+  "name": "Cosmic Shard",
+  "type": "etc",
+  "price": 0,
+  "weight": 1,
+  "icon": "cosmic_shard",
+  "desc": "A splinter of the Starsea, still warm. The echoes of the cosmic dimension shed them, and the Fissure Wardens bleed them by the handful. The Stellar Exchange in Cosmopolis trades them for treasures."
+ },
+ "C_Midnight_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900130,
+  "name": "Midnight Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "midnight_wings",
+  "desc": "Raven-black feathered wings, dark as a moonless night.",
+  "icon": "c_midnight_wings",
+  "costume_kind": "garment"
+ },
+ "Guarantee_Weapon_10Up": {
+  "type": "etc",
+  "price": 0,
+  "weight": 0,
+  "icon": "ro/6228",
+  "num": 906120,
+  "name": "+10 Weapon Refine Ticket",
+  "desc": "A Safe Refine certificate: the Safe Refiner takes your equipped weapon to +10, without a chance of failure. One use."
+ },
+ "Guarantee_Armor_10Up": {
+  "type": "etc",
+  "price": 0,
+  "weight": 0,
+  "icon": "ro/6232",
+  "num": 906121,
+  "name": "+10 Armor Refine Ticket",
+  "desc": "A Safe Refine certificate: the Safe Refiner takes one piece of your equipped armour to +10, without a chance of failure. One use."
+ },
+ "Dr_Life_Potion_02": {
+  "num": 22987,
+  "name": "Basil",
+  "type": "usable",
+  "price": 400,
+  "weight": 10,
+  "use": {
+   "type": "heal",
+   "hp": [
+    280,
+    360
+   ],
+   "sp": [
+    20,
+    30
+   ]
+  },
+  "icon": "Green_Herb",
+  "desc": "A Far-Star herb the Doram chew on long patrols. Restores HP and a little SP."
+ },
+ "Cosmos_Treasure_2": {
+  "num": 905311,
+  "name": "Cosmos Treasure #2",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "cosmos_treasure_2",
+  "script": ".@r = rand(10000);\nif (.@r < 300) { getrandgroupitem(IG_COSMOS_DEEP_1,1); announce strcharinfo(0) + \" found \" + .@got$ + \" in a Cosmos Treasure #2!\",bc_all; }\nelse if (.@r < 450) { getrandgroupitem(IG_COSMOS_DEEP_2,1); announce strcharinfo(0) + \" found \" + .@got$ + \" in a Cosmos Treasure #2!\",bc_all; }\nelse if (.@r < 520) { getrandgroupitem(IG_COSMOS_DEEP_3,1); announce strcharinfo(0) + \" found \" + .@got$ + \" in a Cosmos Treasure #2!\",bc_all; }\nelse if (.@r < 1847) getitem \"Battle_Manual\",3;\nelse if (.@r < 2321) getitem \"Battle_Manual_X3\",1;\nelse if (.@r < 2890) getitem \"Job_Manual50\",2;\nelse if (.@r < 4028) getitem \"White_Potion\",30;\nelse if (.@r < 4976) getitem \"Blue_Potion\",15;\nelse if (.@r < 5450) getitem \"Awakening_Potion\",10;\nelse if (.@r < 5829) getitem \"Berserk_Potion\",5;\nelse if (.@r < 6398) getitem \"Yggdrasilberry\",3;\nelse if (.@r < 6967) getitem \"Seed_Of_Yggdrasil\",5;\nelse if (.@r < 7346) getitem \"Inc_Agi_10_Scroll\",10;\nelse if (.@r < 7725) getitem \"Blessing_10_Scroll\",10;\nelse if (.@r < 8104) getitem \"Bubble_Gum\",1;\nelse if (.@r < 8673) getitem \"Old_Blue_Box\",2;\nelse if (.@r < 8863) getitem \"Old_Violet_Box\",1;\nelse if (.@r < 8958) getitem \"Old_Card_Album\",1;\nelse if (.@r < 9242) getitem \"Elunium\",3;\nelse if (.@r < 9526) getitem \"Oridecon\",3;\nelse if (.@r < 9716) getitem \"Token_Of_Siegfried\",1;\nelse getitem \"Kafra_Card\",5;",
+  "desc": "A treasure chest of the Cosmos Shop, sealed with teal starlight. Open it for one of:\n\nGear from beyond the level cap, worn here at level 99 (5.2% in all, the chest announces it):\n856 pieces for every class (Fifth Element, Paracelsus Coat, Enforcer Shoes...): 276 accessories, 136 headgear, 135 garments, 132 armour, 121 shoes, 30 weapons, 26 shields.\n3%  a piece once of level 100 to 149 (one of 483)\n1.5%  a piece once of level 150 to 199 (one of 192)\n0.7%  a piece once of level 200 and up (one of 181)\n\nOr one of these:\nBattle Manual x3  13.27%\nField Manual 300%  4.74%\nJOB Battle Manual x2  5.69%\nWhite Potion x30  11.38%\nBlue Potion x15  9.48%\nAwakening Potion x10  4.74%\nBerserk Potion x5  3.79%\nYggdrasil Berry x3  5.69%\nYggdrasil Seed x5  5.69%\nLV10 Agil Scroll x10  3.79%\nLV10 Blessing Scroll x10  3.79%\nBubble Gum  3.79%\nOld Blue Box x2  5.69%\nOld Purple Box  1.9%\nOld Card Album  0.95%\nElunium x3  2.84%\nOridecon x3  2.84%\nToken Of Siegfried  1.9%\nKafra Card x5  2.84%"
+ },
+ "Cosmic_Unripe_Apple": {
+  "num": 907000,
+  "name": "Cosmic Unripe Apple",
+  "type": "usable",
+  "price": 4000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Unripe_Apple",
+  "cosmic_pet": true,
+  "desc": "Unripe Apple, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Poring.\nUse it, then pick the monster."
+ },
+ "Cosmic_Poring_Egg": {
+  "num": 907200,
+  "name": "Cosmic Poring Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Poring_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Poring asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Orange_Juice": {
+  "num": 907001,
+  "name": "Cosmic Orange Juice",
+  "type": "usable",
+  "price": 6000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Orange_Juice",
+  "cosmic_pet": true,
+  "desc": "Orange Juice, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Drops.\nUse it, then pick the monster."
+ },
+ "Cosmic_Drops_Egg": {
+  "num": 907201,
+  "name": "Cosmic Drops Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Drops_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Drops asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Bitter_Herb": {
+  "num": 907002,
+  "name": "Cosmic Bitter Herb",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Bitter_Herb",
+  "cosmic_pet": true,
+  "desc": "Bitter Herb, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Poporing.\nUse it, then pick the monster."
+ },
+ "Cosmic_Poporing_Egg": {
+  "num": 907202,
+  "name": "Cosmic Poporing Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Poporing_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Poporing asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Rainbow_Carrot": {
+  "num": 907003,
+  "name": "Cosmic Rainbow Carrot",
+  "type": "usable",
+  "price": 10000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Rainbow_Carrot",
+  "cosmic_pet": true,
+  "desc": "Rainbow Carrot, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Lunatic.\nUse it, then pick the monster."
+ },
+ "Cosmic_Lunatic_Egg": {
+  "num": 907203,
+  "name": "Cosmic Lunatic Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Lunatic_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Lunatic asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Earthworm_The_Dude": {
+  "num": 907004,
+  "name": "Cosmic Earthworm the Dude",
+  "type": "usable",
+  "price": 16000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Earthworm_The_Dude",
+  "cosmic_pet": true,
+  "desc": "Earthworm the Dude, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Picky.\nUse it, then pick the monster."
+ },
+ "Cosmic_Picky_Egg": {
+  "num": 907204,
+  "name": "Cosmic Picky Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Picky_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Picky asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Rotten_Fish": {
+  "num": 907005,
+  "name": "Cosmic Rotten Fish",
+  "type": "usable",
+  "price": 10000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Rotten_Fish",
+  "cosmic_pet": true,
+  "desc": "Rotten Fish, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Chonchon.\nUse it, then pick the monster."
+ },
+ "Cosmic_Chonchon_Egg": {
+  "num": 907205,
+  "name": "Cosmic Chonchon Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Chonchon_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Chonchon asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Lusty_Iron": {
+  "num": 907006,
+  "name": "Cosmic Rusty Iron",
+  "type": "usable",
+  "price": 400,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Lusty_Iron",
+  "cosmic_pet": true,
+  "desc": "Rusty Iron, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Steel Chonchon.\nUse it, then pick the monster."
+ },
+ "Cosmic_Steel_Chonchon_Egg": {
+  "num": 907206,
+  "name": "Cosmic Steel Chonchon Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Steel_Chonchon_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Steel Chonchon asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Monster_Juice": {
+  "num": 907007,
+  "name": "Cosmic Monster Juice",
+  "type": "usable",
+  "price": 6000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Monster_Juice",
+  "cosmic_pet": true,
+  "desc": "Monster Juice, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Hunter Fly.\nUse it, then pick the monster."
+ },
+ "Cosmic_Hunter_Fly_Egg": {
+  "num": 907207,
+  "name": "Cosmic Hunter Fly Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Hunter_Fly_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Hunter Fly asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Sweet_Milk": {
+  "num": 907008,
+  "name": "Cosmic Sweet Milk",
+  "type": "usable",
+  "price": 28000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Sweet_Milk",
+  "cosmic_pet": true,
+  "desc": "Sweet Milk, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Savage Babe.\nUse it, then pick the monster."
+ },
+ "Cosmic_Savage_Bebe_Egg": {
+  "num": 907208,
+  "name": "Cosmic Savage Babe Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Savage_Bebe_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Savage Babe asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Well_Dried_Bone": {
+  "num": 907009,
+  "name": "Cosmic Well-Dried Bone",
+  "type": "usable",
+  "price": 40000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Well_Dried_Bone",
+  "cosmic_pet": true,
+  "desc": "Well-Dried Bone, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Baby Desert Wolf.\nUse it, then pick the monster."
+ },
+ "Cosmic_Baby_Desert_Wolf_Egg": {
+  "num": 907209,
+  "name": "Cosmic Baby Desert Wolf Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Baby_Desert_Wolf_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Baby Desert Wolf asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Singing_Flower": {
+  "num": 907010,
+  "name": "Cosmic Singing Flower",
+  "type": "usable",
+  "price": 1200,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Singing_Flower",
+  "cosmic_pet": true,
+  "desc": "Singing Flower, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Rocker.\nUse it, then pick the monster."
+ },
+ "Cosmic_Rocker_Egg": {
+  "num": 907210,
+  "name": "Cosmic Rocker Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Rocker_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Rocker asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Dew_Laden_Moss": {
+  "num": 907011,
+  "name": "Cosmic Dew Laden Moss",
+  "type": "usable",
+  "price": 40,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Dew_Laden_Moss",
+  "cosmic_pet": true,
+  "desc": "Dew Laden Moss, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Spore.\nUse it, then pick the monster."
+ },
+ "Cosmic_Spore_Egg": {
+  "num": 907211,
+  "name": "Cosmic Spore Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Spore_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Spore asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Deadly_Noxious_Herb": {
+  "num": 907012,
+  "name": "Cosmic Deadly Noxious Herb",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Deadly_Noxious_Herb",
+  "cosmic_pet": true,
+  "desc": "Deadly Noxious Herb, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Poison Spore.\nUse it, then pick the monster."
+ },
+ "Cosmic_Poison_Spore_Egg": {
+  "num": 907212,
+  "name": "Cosmic Poison Spore Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Poison_Spore_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Poison Spore asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Fatty_Chubby_Earthworm": {
+  "num": 907013,
+  "name": "Cosmic Fatty Chubby Earthworm",
+  "type": "usable",
+  "price": 20000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Fatty_Chubby_Earthworm",
+  "cosmic_pet": true,
+  "desc": "Fatty Chubby Earthworm, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Peco Peco.\nUse it, then pick the monster."
+ },
+ "Cosmic_PecoPeco_Egg": {
+  "num": 907213,
+  "name": "Cosmic Peco Peco Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "PecoPeco_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Peco Peco asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Baked_Yam": {
+  "num": 907014,
+  "name": "Cosmic Sweet Potato",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Baked_Yam",
+  "cosmic_pet": true,
+  "desc": "Sweet Potato, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Smokie.\nUse it, then pick the monster."
+ },
+ "Cosmic_Smokie_Egg": {
+  "num": 907214,
+  "name": "Cosmic Smokie Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Smokie_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Smokie asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Tropical_Banana": {
+  "num": 907015,
+  "name": "Cosmic Tropical Banana",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Tropical_Banana",
+  "cosmic_pet": true,
+  "desc": "Tropical Banana, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Yoyo.\nUse it, then pick the monster."
+ },
+ "Cosmic_Yoyo_Egg": {
+  "num": 907215,
+  "name": "Cosmic Yoyo Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Yoyo_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Yoyo asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Horror_Of_Tribe": {
+  "num": 907016,
+  "name": "Cosmic Orc Trophy",
+  "type": "usable",
+  "price": 1200,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Horror_Of_Tribe",
+  "cosmic_pet": true,
+  "desc": "Orc Trophy, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Orc Warrior.\nUse it, then pick the monster."
+ },
+ "Cosmic_Orc_Warrior_Egg": {
+  "num": 907216,
+  "name": "Cosmic Orc Warrior Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Orc_Warrior_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Orc Warrior asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_No_Recipient": {
+  "num": 907017,
+  "name": "Cosmic No Recipient",
+  "type": "usable",
+  "price": 400,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "No_Recipient",
+  "cosmic_pet": true,
+  "desc": "No Recipient, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Munak.\nUse it, then pick the monster."
+ },
+ "Cosmic_Munak_Egg": {
+  "num": 907217,
+  "name": "Cosmic Munak Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Munak_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Munak asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Old_Broom": {
+  "num": 907018,
+  "name": "Cosmic Old Broom",
+  "type": "usable",
+  "price": 1400,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Old_Broom",
+  "cosmic_pet": true,
+  "desc": "Old Broom, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Dokebi.\nUse it, then pick the monster."
+ },
+ "Cosmic_Dokkaebi_Egg": {
+  "num": 907218,
+  "name": "Cosmic Dokebi Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Dokkaebi_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Dokebi asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Silver_Knife_Of_Chaste": {
+  "num": 907019,
+  "name": "Cosmic Silver Knife of Chastity",
+  "type": "usable",
+  "price": 48000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Silver_Knife_Of_Chaste",
+  "cosmic_pet": true,
+  "desc": "Silver Knife of Chastity, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Sohee.\nUse it, then pick the monster."
+ },
+ "Cosmic_Sohee_Egg": {
+  "num": 907219,
+  "name": "Cosmic Sohee Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Sohee_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Sohee asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Armlet_Of_Obedience": {
+  "num": 907020,
+  "name": "Cosmic Armlet of Obedience",
+  "type": "usable",
+  "price": 72000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Armlet_Of_Obedience",
+  "cosmic_pet": true,
+  "desc": "Armlet of Obedience, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Isis.\nUse it, then pick the monster."
+ },
+ "Cosmic_Isis_Egg": {
+  "num": 907220,
+  "name": "Cosmic Isis Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Isis_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Isis asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Shining_Stone": {
+  "num": 907021,
+  "name": "Cosmic Shining Stone",
+  "type": "usable",
+  "price": 12000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Shining_Stone",
+  "cosmic_pet": true,
+  "desc": "Shining Stone, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Petite.\nUse it, then pick the monster."
+ },
+ "Cosmic_Green_Petite_Egg": {
+  "num": 907221,
+  "name": "Cosmic Petite Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Green_Petite_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Petite asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Contracts_In_Shadow": {
+  "num": 907022,
+  "name": "Cosmic Contract in Shadow",
+  "type": "usable",
+  "price": 400,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Contracts_In_Shadow",
+  "cosmic_pet": true,
+  "desc": "Contract in Shadow, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Deviruchi.\nUse it, then pick the monster."
+ },
+ "Cosmic_Deviruchi_Egg": {
+  "num": 907222,
+  "name": "Cosmic Deviruchi Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Deviruchi_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Deviruchi asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Book_Of_Devil": {
+  "num": 907023,
+  "name": "Cosmic Book of the Devil",
+  "type": "usable",
+  "price": 7200,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Book_Of_Devil",
+  "cosmic_pet": true,
+  "desc": "Book of the Devil, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Baphomet Jr..\nUse it, then pick the monster."
+ },
+ "Cosmic_Bapho_Jr._Egg": {
+  "num": 907223,
+  "name": "Cosmic Baphomet Jr. Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Bapho_Jr._Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Baphomet Jr. asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Heart_Of_Her": {
+  "num": 907024,
+  "name": "Cosmic Her Heart",
+  "type": "usable",
+  "price": 2000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Heart_Of_Her",
+  "cosmic_pet": true,
+  "desc": "Her Heart, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Bongun.\nUse it, then pick the monster."
+ },
+ "Cosmic_Bongun_Egg": {
+  "num": 907224,
+  "name": "Cosmic Bongun Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Bongun_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Bongun asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Prohibition_Red_Candle": {
+  "num": 907025,
+  "name": "Cosmic Forbidden Red Candle",
+  "type": "usable",
+  "price": 80000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Prohibition_Red_Candle",
+  "cosmic_pet": true,
+  "desc": "Forbidden Red Candle, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Zealotus.\nUse it, then pick the monster."
+ },
+ "Cosmic_Zherlthsh_Egg": {
+  "num": 907225,
+  "name": "Cosmic Zealotus Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Zherlthsh_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Zealotus asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Sway_Apron": {
+  "num": 907026,
+  "name": "Cosmic Soft Apron",
+  "type": "usable",
+  "price": 80000,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Sway_Apron",
+  "cosmic_pet": true,
+  "desc": "Soft Apron, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Alice.\nUse it, then pick the monster."
+ },
+ "Cosmic_Alice_Egg": {
+  "num": 907226,
+  "name": "Cosmic Alice Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Alice_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Alice asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Tantanmen": {
+  "num": 907029,
+  "name": "Cosmic Tantan Noodle",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Tantanmen",
+  "cosmic_pet": true,
+  "desc": "Tantan Noodle, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Green Maiden.\nUse it, then pick the monster."
+ },
+ "Cosmic_Chung_E_Egg": {
+  "num": 907229,
+  "name": "Cosmic Green Maiden Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Chung_E_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Green Maiden asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Knife_Goblin_Ring": {
+  "num": 907031,
+  "name": "Cosmic Knife Goblin Ring",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Knife_Goblin_Ring",
+  "cosmic_pet": true,
+  "desc": "Knife Goblin Ring, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Goblin.\nUse it, then pick the monster."
+ },
+ "Cosmic_Knife_Goblin_Egg": {
+  "num": 907231,
+  "name": "Cosmic Goblin Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Knife_Goblin_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Goblin asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Flail_Goblin_Ring": {
+  "num": 907032,
+  "name": "Cosmic Flail Goblin Ring",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Flail_Goblin_Ring",
+  "cosmic_pet": true,
+  "desc": "Flail Goblin Ring, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Goblin.\nUse it, then pick the monster."
+ },
+ "Cosmic_Flail_Goblin_Egg": {
+  "num": 907232,
+  "name": "Cosmic Goblin Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Flail_Goblin_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Goblin asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Hammer_Goblin_Ring": {
+  "num": 907033,
+  "name": "Cosmic Hammer Goblin Ring",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Hammer_Goblin_Ring",
+  "cosmic_pet": true,
+  "desc": "Hammer Goblin Ring, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Goblin.\nUse it, then pick the monster."
+ },
+ "Cosmic_Hammer_Goblin_Egg": {
+  "num": 907233,
+  "name": "Cosmic Goblin Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Hammer_Goblin_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Goblin asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Holy_Marble": {
+  "num": 907034,
+  "name": "Cosmic Holy Marble",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Holy_Marble",
+  "cosmic_pet": true,
+  "desc": "Holy Marble, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Deleter.\nUse it, then pick the monster."
+ },
+ "Cosmic_Red_Deleter_Egg": {
+  "num": 907234,
+  "name": "Cosmic Deleter Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Red_Deleter_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Deleter asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Red_Burning_Stone": {
+  "num": 907035,
+  "name": "Cosmic Red Burning Stone",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Red_Burning_Stone",
+  "cosmic_pet": true,
+  "desc": "Red Burning Stone, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Diabolic.\nUse it, then pick the monster."
+ },
+ "Cosmic_Diabolic_Egg": {
+  "num": 907235,
+  "name": "Cosmic Diabolic Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Diabolic_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Diabolic asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Skull_Of_Vagabond": {
+  "num": 907036,
+  "name": "Cosmic Vagabond's Skull",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Skull_Of_Vagabond",
+  "cosmic_pet": true,
+  "desc": "Vagabond's Skull, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Wanderer.\nUse it, then pick the monster."
+ },
+ "Cosmic_Wanderer_Egg": {
+  "num": 907236,
+  "name": "Cosmic Wanderer Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Wanderer_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Wanderer asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Magical_Lithography": {
+  "num": 907038,
+  "name": "Cosmic Magical Lithography",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Magical_Lithography",
+  "cosmic_pet": true,
+  "desc": "Magical Lithography, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Golem.\nUse it, then pick the monster."
+ },
+ "Cosmic_Golem_Egg": {
+  "num": 907238,
+  "name": "Cosmic Golem Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Golem_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Golem asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Delicious_Shaved_Ice": {
+  "num": 907039,
+  "name": "Cosmic Delicious Shaved Ice",
+  "type": "usable",
+  "price": 0,
+  "weight": 0,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Delicious_Shaved_Ice",
+  "cosmic_pet": true,
+  "desc": "Delicious Shaved Ice, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Marionette.\nUse it, then pick the monster."
+ },
+ "Cosmic_Marionette_Egg": {
+  "num": 907239,
+  "name": "Cosmic Marionette Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Marionette_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Marionette asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Splendid_Mirror": {
+  "num": 907040,
+  "name": "Cosmic Splendid Mirror",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Splendid_Mirror",
+  "cosmic_pet": true,
+  "desc": "Splendid Mirror, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Medusa.\nUse it, then pick the monster."
+ },
+ "Cosmic_Medusa_Egg": {
+  "num": 907240,
+  "name": "Cosmic Medusa Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Medusa_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Medusa asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Fit_Pipe": {
+  "num": 907041,
+  "name": "Cosmic Fit Pipe",
+  "type": "usable",
+  "price": 0,
+  "weight": 0,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Fit_Pipe",
+  "cosmic_pet": true,
+  "desc": "Fit Pipe, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Whisper.\nUse it, then pick the monster."
+ },
+ "Cosmic_Whisper_Egg": {
+  "num": 907241,
+  "name": "Cosmic Whisper Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Whisper_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Whisper asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Staff_Of_Leader": {
+  "num": 907042,
+  "name": "Cosmic Staff Of Leader",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Staff_Of_Leader",
+  "cosmic_pet": true,
+  "desc": "Staff Of Leader, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Goblin Leader.\nUse it, then pick the monster."
+ },
+ "Cosmic_Goblin_Leader_Egg": {
+  "num": 907242,
+  "name": "Cosmic Goblin Leader Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Goblin_Leader_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Goblin Leader asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Boy's_Naivety": {
+  "num": 907043,
+  "name": "Cosmic Boy's Pure Heart",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Boy's_Naivety",
+  "cosmic_pet": true,
+  "desc": "Boy's Pure Heart, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Succubus.\nUse it, then pick the monster."
+ },
+ "Cosmic_Succubus_Egg": {
+  "num": 907243,
+  "name": "Cosmic Succubus Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Succubus_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Succubus asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Gril's_Naivety": {
+  "num": 907044,
+  "name": "Cosmic Girl's Naivety",
+  "type": "usable",
+  "price": 0,
+  "weight": 0,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Gril's_Naivety",
+  "cosmic_pet": true,
+  "desc": "Girl's Naivety, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Incubus.\nUse it, then pick the monster."
+ },
+ "Cosmic_Incubus_Egg": {
+  "num": 907244,
+  "name": "Cosmic Incubus Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Incubus_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Incubus asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Hell_Contract": {
+  "num": 907045,
+  "name": "Cosmic Hell Contract",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Hell_Contract",
+  "cosmic_pet": true,
+  "desc": "Hell Contract, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Nightmare Terror.\nUse it, then pick the monster."
+ },
+ "Cosmic_Nightmare_Terror_Egg": {
+  "num": 907245,
+  "name": "Cosmic Nightmare Terror Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Nightmare_Terror_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Nightmare Terror asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Kuloren": {
+  "num": 907046,
+  "name": "Cosmic Kuloren",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Kuloren",
+  "cosmic_pet": true,
+  "desc": "Kuloren, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Shinobi.\nUse it, then pick the monster."
+ },
+ "Cosmic_Shinobi_Egg": {
+  "num": 907246,
+  "name": "Cosmic Shinobi Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Shinobi_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Shinobi asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Gril_Doll": {
+  "num": 907047,
+  "name": "Cosmic Girl's Doll",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Gril_Doll",
+  "cosmic_pet": true,
+  "desc": "Girl's Doll, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Miyabi Doll.\nUse it, then pick the monster."
+ },
+ "Cosmic_Miyabi_Ningyo_Egg": {
+  "num": 907247,
+  "name": "Cosmic Miyabi Doll Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Miyabi_Ningyo_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Miyabi Doll asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Charming_Lotus": {
+  "num": 907048,
+  "name": "Cosmic Charming Lotus",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Charming_Lotus",
+  "cosmic_pet": true,
+  "desc": "Charming Lotus, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Evil Nymph.\nUse it, then pick the monster."
+ },
+ "Cosmic_Wicked_Nymph_Egg": {
+  "num": 907248,
+  "name": "Cosmic Evil Nymph Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Wicked_Nymph_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Evil Nymph asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Oilpalm_Coconut": {
+  "num": 907049,
+  "name": "Cosmic Oilpalm Coconut",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Oilpalm_Coconut",
+  "cosmic_pet": true,
+  "desc": "Oilpalm Coconut, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Stone Shooter.\nUse it, then pick the monster."
+ },
+ "Cosmic_Stone_Shooter_Egg": {
+  "num": 907249,
+  "name": "Cosmic Stone Shooter Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Stone_Shooter_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Stone Shooter asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Luxury_Whisky_Bottle": {
+  "num": 907050,
+  "name": "Cosmic Luxury Whisky Bottle",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Luxury_Whisky_Bottle",
+  "cosmic_pet": true,
+  "desc": "Luxury Whisky Bottle, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Dullahan.\nUse it, then pick the monster."
+ },
+ "Cosmic_Dullahan_Egg": {
+  "num": 907250,
+  "name": "Cosmic Dullahan Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Dullahan_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Dullahan asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Very_Red_Juice": {
+  "num": 907051,
+  "name": "Cosmic Very Red Juice",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Very_Red_Juice",
+  "cosmic_pet": true,
+  "desc": "Very Red Juice, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Loli Ruri.\nUse it, then pick the monster."
+ },
+ "Cosmic_Loli_Ruri_Egg": {
+  "num": 907251,
+  "name": "Cosmic Loli Ruri Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Loli_Ruri_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Loli Ruri asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Fan_Of_Wind": {
+  "num": 907052,
+  "name": "Cosmic Fan Of Wind",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Fan_Of_Wind",
+  "cosmic_pet": true,
+  "desc": "Fan Of Wind, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Mao Guai.\nUse it, then pick the monster."
+ },
+ "Cosmic_Civil_Servant_Egg": {
+  "num": 907252,
+  "name": "Cosmic Mao Guai Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Civil_Servant_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Mao Guai asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Very_Soft_Plant": {
+  "num": 907053,
+  "name": "Cosmic Very Soft Plant",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Very_Soft_Plant",
+  "cosmic_pet": true,
+  "desc": "Very Soft Plant, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Leaf Cat.\nUse it, then pick the monster."
+ },
+ "Cosmic_Leaf_Cat_Egg": {
+  "num": 907253,
+  "name": "Cosmic Leaf Cat Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Leaf_Cat_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Leaf Cat asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Shiny_Wing_Gown": {
+  "num": 907054,
+  "name": "Cosmic Shiny Wing Gown",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Shiny_Wing_Gown",
+  "cosmic_pet": true,
+  "desc": "Shiny Wing Gown, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic White Lady.\nUse it, then pick the monster."
+ },
+ "Cosmic_Bacsojin_Egg": {
+  "num": 907254,
+  "name": "Cosmic White Lady Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Bacsojin_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic White Lady asleep inside. A Pet Incubator hatches it."
+ },
+ "Cosmic_Flaming_Ice": {
+  "num": 907055,
+  "name": "Cosmic Ice Fireworks",
+  "type": "usable",
+  "price": 80,
+  "weight": 50,
+  "use": {
+   "type": "unsupported"
+  },
+  "script": "pet;",
+  "icon": "Flaming_Ice",
+  "cosmic_pet": true,
+  "desc": "Ice Fireworks, steeped in the light of the Starsea: the echoes cannot resist it.\nTames: Cosmic Fire Imp.\nUse it, then pick the monster."
+ },
+ "Cosmic_Imp_Egg": {
+  "num": 907255,
+  "name": "Cosmic Fire Imp Egg",
+  "type": "petegg",
+  "price": 20,
+  "weight": 0,
+  "icon": "Imp_Egg",
+  "cosmic_pet": true,
+  "desc": "An egg with a Cosmic Fire Imp asleep inside. A Pet Incubator hatches it."
+ },
+ "Mount_Key_Motorbike": {
+  "num": 905003,
+  "name": "Motorbike Key",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "mount",
+   "model": "mount_bike"
+  },
+  "icon": "mount_bike",
+  "reusable": true,
+  "desc": "The key to a black motorbike with teal-lit wheels. Use it to ride, and again to get off. Riding gives 2.5x movement speed."
+ },
+ "C_Dark_Moon_Wings": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 900131,
+  "name": "Dark Moon Wings",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "dark_moon_wings",
+  "desc": "Wide wings of jet-black feathers, layered like a raven's.",
+  "icon": "c_dark_moon_wings",
+  "costume_kind": "garment"
+ },
+ "C_Konoha_Bandana": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "name": "Konoha Bandana",
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "model": "konoha_bandana",
+  "costume_kind": "head_top",
+  "desc": "A dark blue cloth headband tied at the back, a polished metal plate across the brow.",
+  "num": 906116,
+  "icon": "c_konoha_bandana"
+ },
+ "C_Kakashi_Bandana": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "name": "Kakashi's Bandana",
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "model": "kakashi_bandana",
+  "costume_kind": "head_top",
+  "desc": "The same blue headband worn slanted, its metal plate pulled down over the left eye. The right eye stays free for an eye costume.",
+  "num": 906117,
+  "icon": "c_kakashi_bandana"
+ },
+ "C_Kakashi_Mask": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "name": "Kakashi's Mask",
+  "locations": [
+   "Costume_Head_Low"
+  ],
+  "model": "kakashi_mask",
+  "costume_kind": "head_low",
+  "desc": "A close-fitting dark blue cloth mask pulled up over the nose, covering the mouth and the neck.",
+  "num": 906118,
+  "icon": "c_kakashi_mask"
+ },
+ "C_Sharingan_Eyes": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "name": "Sharingan Eyes",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "sharingan_eyes",
+  "costume_kind": "head_mid",
+  "desc": "Costume eyes: a red iris with three black tomoe circling the pupil.",
+  "num": 906119,
+  "icon": "c_sharingan_eyes",
+  "on_face": true
+ },
+ "C_Byakugan_Eyes": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "name": "Byakugan Eyes",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "byakugan_eyes",
+  "costume_kind": "head_mid",
+  "desc": "Costume eyes: pale lavender irises with no pupil at all, as if nothing could stay hidden from them.",
+  "num": 906122,
+  "icon": "c_byakugan_eyes",
+  "on_face": true
+ },
+ "C_Rinnegan_Eyes": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "name": "Rinnegan Eyes",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "rinnegan_eyes",
+  "costume_kind": "head_mid",
+  "desc": "Costume eyes: pale purple ripples spreading out from the pupil across the whole eye.",
+  "num": 906123,
+  "icon": "c_rinnegan_eyes",
+  "on_face": true
+ },
+ "C_Sasuke_Eyes": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "name": "Sasuke's Eyes",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "sasuke_eyes",
+  "costume_kind": "head_mid",
+  "desc": "Costume eyes: a rippled purple left eye with six tomoe, and a red right eye marked with a black bladed star.",
+  "num": 906124,
+  "icon": "c_sasuke_eyes",
+  "on_face": true
+ },
+ "C_Sage_Eyes": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "name": "Naruto's Sage Eyes",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "sage_eyes",
+  "costume_kind": "head_mid",
+  "desc": "Costume eyes: golden toad eyes with a bar-shaped pupil and orange markings round the lids.",
+  "num": 906125,
+  "icon": "c_sage_eyes",
+  "on_face": true
+ },
+ "C_Gaara_Eyes": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "name": "Gaara's Eyes",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "gaara_eyes",
+  "costume_kind": "head_mid",
+  "desc": "Costume eyes: pale sea-blue eyes with no pupil, ringed in black all round.",
+  "num": 906138,
+  "icon": "c_gaara_eyes",
+  "on_face": true
+ },
+ "Cosmic_Yggdrasilberry": {
+  "num": 905330,
+  "name": "Cosmic Yggdrasil Berry",
+  "type": "usable",
+  "price": 0,
+  "weight": 300,
+  "cosmic": true,
+  "icon": "cosmic_yggdrasilberry",
+  "use": {
+   "type": "party_heal"
+  },
+  "script": "callfunc \"F_CosmicBerry\";",
+  "desc": "A berry of the World Tree, ripened under a foreign sky. Its starlight scatters to everyone in your party within sight.\nRestores 100% HP and 100% SP of every party member on screen: you, your mercenaries, bots and friends."
+ },
+ "Cosmic_Yggdrasil_Leaf": {
+  "num": 905331,
+  "name": "Cosmic Yggdrasil Leaf",
+  "type": "usable",
+  "price": 0,
+  "weight": 100,
+  "cosmic": true,
+  "icon": "cosmic_yggdrasil_leaf",
+  "use": {
+   "type": "party_revive"
+  },
+  "script": "callfunc \"F_CosmicLeaf\";",
+  "desc": "A leaf of the World Tree that drifted through a fissure. Raised over the fallen, it calls every one of them back at once.\nRevives every fallen party member on screen with full HP and SP. Kept if no one has fallen."
+ },
+ "Tool_Bell": {
+  "num": 905004,
+  "name": "Tool Bell",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "icon": "tool_bell",
+  "reusable": true,
+  "use": {
+   "type": "shop"
+  },
+  "script": "callfunc \"F_ToolBell\";",
+  "desc": "A little brass bell. Ring it anywhere and a travelling tool dealer answers: potions, herbs, wings, gemstones, arrows, bullets, kunai and the other basics a hunt runs on.\nBuy or sell on the spot. It is never used up."
+ },
+ "Cosmic_Axe": {
+  "num": 905340,
+  "name": "Cosmic Axe",
+  "type": "weapon",
+  "subtype": "2hAxe",
+  "price": 0,
+  "weight": 2000,
+  "locations": [
+   "Both_Hand"
+  ],
+  "atk": 150,
+  "def": 0,
+  "range": 1,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "Swordman",
+   "Merchant",
+   "Knight",
+   "Blacksmith",
+   "Crusader",
+   "Alchemist",
+   "Swordman_High",
+   "Merchant_High",
+   "Lord_Knight",
+   "Whitesmith",
+   "Paladin",
+   "Creator",
+   "Baby_Swordman",
+   "Baby_Merchant",
+   "Baby_Knight",
+   "Baby_Blacksmith",
+   "Baby_Crusader",
+   "Baby_Alchemist",
+   "Druid",
+   "Karnos"
+  ],
+  "icon": "cosmic_axe",
+  "hand_model": "res://assets/weapons/cosmic/cosmic_axe.glb",
+  "edge_turn": true,
+  "cosmic_gear": true,
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"WZ_EARTHSPIKE\",5,50;",
+  "desc": "A two-handed axe whose twin blades hold a violet nebula.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Earth Spike Lv 5 on the target when you attack."
+ },
+ "Cosmic_Claymore": {
+  "num": 905341,
+  "name": "Cosmic Claymore",
+  "type": "weapon",
+  "subtype": "2hSword",
+  "price": 0,
+  "weight": 2200,
+  "locations": [
+   "Both_Hand"
+  ],
+  "atk": 160,
+  "def": 0,
+  "range": 1,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "Knight",
+   "Crusader",
+   "Lord_Knight",
+   "Paladin",
+   "Baby_Knight",
+   "Baby_Crusader"
+  ],
+  "icon": "cosmic_claymore",
+  "hand_model": "res://assets/weapons/cosmic/cosmic_claymore.glb",
+  "cosmic_gear": true,
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"MG_LIGHTNINGBOLT\",5,50;",
+  "desc": "A two-handed sword torn from the edge of a dying star.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Lightning Bolt Lv 5 on the target when you attack."
+ },
+ "Cosmic_Scythe": {
+  "num": 905342,
+  "name": "Cosmic Scythe",
+  "type": "weapon",
+  "subtype": "2hSpear",
+  "price": 0,
+  "weight": 2000,
+  "locations": [
+   "Both_Hand"
+  ],
+  "atk": 160,
+  "def": 0,
+  "range": 3,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "Swordman",
+   "Knight",
+   "Crusader",
+   "Swordman_High",
+   "Lord_Knight",
+   "Paladin",
+   "Baby_Swordman",
+   "Baby_Knight",
+   "Baby_Crusader"
+  ],
+  "icon": "cosmic_scythe",
+  "hand_model": "res://assets/weapons/cosmic/cosmic_scythe.glb",
+  "grip_at": [
+   0.0,
+   0.42,
+   0.0
+  ],
+  "edge_turn": true,
+  "cosmic_gear": true,
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"MG_SOULSTRIKE\",5,50;",
+  "desc": "A two-handed reaper's lance: its blade cuts the dark between the stars.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Soul Strike Lv 5 on the target when you attack."
+ },
+ "Cosmic_Claws": {
+  "num": 905343,
+  "name": "Cosmic Claws",
+  "type": "weapon",
+  "subtype": "Katar",
+  "price": 0,
+  "weight": 1200,
+  "locations": [
+   "Both_Hand"
+  ],
+  "atk": 120,
+  "def": 0,
+  "range": 1,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "Assassin",
+   "Assassin_Cross",
+   "Baby_Assassin"
+  ],
+  "icon": "cosmic_claws",
+  "hand_model": "res://assets/weapons/cosmic/cosmic_claw.glb",
+  "cosmic": true,
+  "cosmic_gear": true,
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"MG_COLDBOLT\",5,50;",
+  "desc": "A pair of three-bladed claws, one for each hand, with the night sky running over their steel.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Cold Bolt Lv 5 on the target when you attack.",
+  "grip_at": [
+   0.0,
+   -0.067,
+   -0.0244
+  ]
+ },
+ "Cosmic_Revolvers": {
+  "num": 905344,
+  "name": "Cosmic Revolvers",
+  "type": "weapon",
+  "subtype": "Revolver",
+  "price": 0,
+  "weight": 800,
+  "locations": [
+   "Both_Hand"
+  ],
+  "atk": 60,
+  "def": 0,
+  "range": 7,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "Gunslinger"
+  ],
+  "icon": "cosmic_revolvers",
+  "hand_model": "res://assets/weapons/cosmic/cosmic_revolver.glb",
+  "cosmic": true,
+  "dual": true,
+  "cosmic_gear": true,
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"MG_FIREBOLT\",5,50;",
+  "desc": "Twin revolvers, one in each hand: starlight moves under their plating.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Fire Bolt Lv 5 on the target when you attack."
+ },
+ "Cosmic_Sword_and_Shield": {
+  "num": 905345,
+  "name": "Cosmic Sword and Shield",
+  "type": "weapon",
+  "subtype": "1hSword",
+  "price": 0,
+  "weight": 2000,
+  "locations": [
+   "Both_Hand"
+  ],
+  "atk": 100,
+  "def": 0,
+  "range": 1,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "Novice",
+   "Swordman",
+   "Merchant",
+   "Thief",
+   "Knight",
+   "Blacksmith",
+   "Assassin",
+   "Crusader",
+   "Rogue",
+   "Alchemist",
+   "Novice_High",
+   "Swordman_High",
+   "Merchant_High",
+   "Thief_High",
+   "Lord_Knight",
+   "Whitesmith",
+   "Assassin_Cross",
+   "Paladin",
+   "Stalker",
+   "Creator",
+   "Supernovice",
+   "Baby",
+   "Baby_Swordman",
+   "Baby_Merchant",
+   "Baby_Thief",
+   "Baby_Knight",
+   "Baby_Blacksmith",
+   "Baby_Assassin",
+   "Baby_Crusader",
+   "Baby_Rogue",
+   "Baby_Alchemist",
+   "Super_Baby"
+  ],
+  "icon": "cosmic_sword_and_shield",
+  "hand_model": "res://assets/weapons/cosmic/cosmic_sword.glb",
+  "left_model": "res://assets/weapons/cosmic/cosmic_sword_shield.glb",
+  "cosmic_gear": true,
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"MG_THUNDERSTORM\",5,50; bonus bDef,50; bonus bCosmicReflect,3;",
+  "desc": "A blade and a shield forged as one: they fill both hands, strike as a weapon and guard as armor.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Thunderstorm Lv 5 on the target when you attack.\nDEF +50. 3% chance to turn a blow or a spell back on whoever sent it, all of it, and take none yourself."
+ },
+ "Cosmic_Talisman": {
+  "num": 905346,
+  "name": "Cosmic Talisman",
+  "type": "weapon",
+  "subtype": "Knuckle",
+  "price": 0,
+  "weight": 300,
+  "locations": [
+   "Right_Hand"
+  ],
+  "atk": 80,
+  "def": 0,
+  "range": 1,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "All"
+  ],
+  "icon": "cosmic_talisman",
+  "hand_model": "res://assets/weapons/cosmic/cosmic_talisman.glb",
+  "acts_as": "Fist",
+  "hold": "fist_front",
+  "grip_at": [
+   0.0,
+   0.025,
+   0.0
+  ],
+  "cosmic_gear": true,
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"MG_SOULSTRIKE\",5,50;",
+  "desc": "A nine-pointed emblem that needs no blade: whoever holds it fights as with bare hands (a Taekwon keeps its kicks), with the talisman's might behind every blow. For any class.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Soul Strike Lv 5 on the target when you attack."
+ },
+ "Cosmic_Whip": {
+  "num": 905347,
+  "name": "Cosmic Whip",
+  "type": "weapon",
+  "subtype": "Whip",
+  "price": 0,
+  "weight": 300,
+  "locations": [
+   "Right_Hand"
+  ],
+  "atk": 110,
+  "def": 0,
+  "range": 2,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "Bard",
+   "Dancer",
+   "Clown",
+   "Gypsy",
+   "Baby_Bard",
+   "Baby_Dancer"
+  ],
+  "icon": "cosmic_whip",
+  "look_like": "Whip",
+  "cosmic": true,
+  "cosmic_gear": true,
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"MG_FROSTDIVER\",5,50;",
+  "desc": "A whip braided from a comet's tail.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Frost Diver Lv 5 on the target when you attack."
+ },
+ "Cosmic_Staff": {
+  "num": 905349,
+  "name": "Cosmic Staff",
+  "type": "weapon",
+  "subtype": "Staff",
+  "price": 0,
+  "weight": 500,
+  "locations": [
+   "Right_Hand"
+  ],
+  "atk": 60,
+  "def": 0,
+  "range": 1,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "Novice",
+   "Mage",
+   "Acolyte",
+   "Priest",
+   "Wizard",
+   "Monk",
+   "Sage",
+   "Novice_High",
+   "Mage_High",
+   "Acolyte_High",
+   "High_Priest",
+   "High_Wizard",
+   "Champion",
+   "Professor",
+   "Supernovice",
+   "Soul_Linker",
+   "Baby",
+   "Baby_Mage",
+   "Baby_Acolyte",
+   "Baby_Priest",
+   "Baby_Wizard",
+   "Baby_Monk",
+   "Baby_Sage",
+   "Super_Baby"
+  ],
+  "icon": "cosmic_staff",
+  "hand_model": "res://assets/weapons/cosmic/cosmic_staff.glb",
+  "cosmic_gear": true,
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"WZ_JUPITEL\",5,50; bonus bMatkRate,15;",
+  "desc": "A staff crowned with an amethyst that drinks starlight.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Jupitel Thunder Lv 5 on the target when you attack.\nMATK +15%."
+ },
+ "Cosmic_Book": {
+  "num": 905350,
+  "name": "Cosmic Book",
+  "type": "weapon",
+  "subtype": "Book",
+  "price": 0,
+  "weight": 600,
+  "locations": [
+   "Right_Hand"
+  ],
+  "atk": 90,
+  "def": 0,
+  "range": 1,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "Priest",
+   "Sage",
+   "High_Priest",
+   "Professor",
+   "Star_Gladiator",
+   "Baby_Priest",
+   "Baby_Sage"
+  ],
+  "icon": "cosmic_book",
+  "hand_model": "res://assets/weapons/cosmic/cosmic_book.glb",
+  "cosmic_gear": true,
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"MG_NAPALMBEAT\",5,50;",
+  "desc": "A grimoire whose pages chart skies no one has seen.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Napalm Beat Lv 5 on the target when you attack."
+ },
+ "Cosmic_Bow": {
+  "num": 905351,
+  "name": "Cosmic Bow",
+  "type": "weapon",
+  "subtype": "Bow",
+  "price": 0,
+  "weight": 500,
+  "locations": [
+   "Both_Hand"
+  ],
+  "atk": 80,
+  "def": 0,
+  "range": 5,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "Archer",
+   "Thief",
+   "Hunter",
+   "Rogue",
+   "Bard",
+   "Dancer",
+   "Archer_High",
+   "Thief_High",
+   "Sniper",
+   "Stalker",
+   "Clown",
+   "Gypsy",
+   "Baby_Archer",
+   "Baby_Thief",
+   "Baby_Hunter",
+   "Baby_Rogue",
+   "Baby_Bard",
+   "Baby_Dancer"
+  ],
+  "icon": "cosmic_bow",
+  "hand_model": "res://assets/weapons/cosmic/cosmic_bow.glb",
+  "cosmic_gear": true,
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"MG_THUNDERSTORM\",5,50;",
+  "desc": "A recurve bow of void shards, strung with a thread of light.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Thunderstorm Lv 5 on the target when you attack."
+ },
+ "Cosmic_Kunai": {
+  "num": 905352,
+  "name": "Cosmic Kunai",
+  "type": "weapon",
+  "subtype": "Dagger",
+  "price": 0,
+  "weight": 300,
+  "locations": [
+   "Right_Hand"
+  ],
+  "atk": 70,
+  "def": 0,
+  "range": 1,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "Ninja",
+   "Baby_Ninja"
+  ],
+  "icon": "cosmic_kunai",
+  "hand_model": "res://assets/weapons/cosmic/cosmic_kunai.glb",
+  "cosmic_gear": true,
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"MG_FROSTDIVER\",5,50;",
+  "desc": "A ninja's blade of frozen starfire.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Frost Diver Lv 5 on the target when you attack."
+ },
+ "Cosmic_Mace": {
+  "num": 905353,
+  "name": "Cosmic Mace",
+  "type": "weapon",
+  "subtype": "Mace",
+  "price": 0,
+  "weight": 800,
+  "locations": [
+   "Right_Hand"
+  ],
+  "atk": 100,
+  "def": 0,
+  "range": 1,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "Novice",
+   "Swordman",
+   "Acolyte",
+   "Merchant",
+   "Knight",
+   "Priest",
+   "Blacksmith",
+   "Crusader",
+   "Monk",
+   "Alchemist",
+   "Novice_High",
+   "Swordman_High",
+   "Acolyte_High",
+   "Merchant_High",
+   "Lord_Knight",
+   "High_Priest",
+   "Whitesmith",
+   "Paladin",
+   "Champion",
+   "Creator",
+   "Supernovice",
+   "Baby",
+   "Baby_Swordman",
+   "Baby_Acolyte",
+   "Baby_Merchant",
+   "Baby_Knight",
+   "Baby_Priest",
+   "Baby_Blacksmith",
+   "Baby_Crusader",
+   "Baby_Monk",
+   "Baby_Alchemist",
+   "Super_Baby",
+   "Druid",
+   "Karnos"
+  ],
+  "icon": "cosmic_mace",
+  "hand_model": "res://assets/weapons/cosmic/cosmic_mace.glb",
+  "cosmic_gear": true,
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"WZ_HEAVENDRIVE\",5,50;",
+  "desc": "A mace whose head is a spiked violet star.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Heaven's Drive Lv 5 on the target when you attack."
+ },
+ "Cosmic_Guitar": {
+  "num": 905354,
+  "name": "Cosmic Guitar",
+  "type": "weapon",
+  "subtype": "Musical",
+  "price": 0,
+  "weight": 700,
+  "locations": [
+   "Right_Hand"
+  ],
+  "atk": 110,
+  "def": 0,
+  "range": 1,
+  "slots": 2,
+  "weapon_level": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "jobs": [
+   "Bard",
+   "Dancer",
+   "Clown",
+   "Gypsy",
+   "Baby_Bard",
+   "Baby_Dancer"
+  ],
+  "icon": "cosmic_guitar",
+  "hand_model": "res://assets/weapons/cosmic/cosmic_guitar.glb",
+  "cosmic_gear": true,
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; if (getrefine() >= 3) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 6) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 9) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 12) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 15) { bonus bBaseAtk,5; bonus bMatk,5; } if (getrefine() >= 18) { bonus bBaseAtk,5; bonus bMatk,5; } bonus3 bAutoSpell,\"MG_FIREBALL\",5,50;",
+  "desc": "An axe of a guitar with a nebula under its strings.\nATK +15, MATK +15, and 5 more of each for every 3 refines.\n5% chance to cast Fire Ball Lv 5 on the target when you attack."
+ },
+ "Cosmic_Cigarette": {
+  "num": 905348,
+  "name": "Cosmic Cigarette",
+  "type": "armor",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Head_Low"
+  ],
+  "atk": 0,
+  "def": 2,
+  "slots": 1,
+  "equip_level": 1,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "icon": "cosmic_cigarette",
+  "cosmic_gear": true,
+  "gear_model": "res://assets/weapons/cosmic/cosmic_cigarette.glb",
+  "gear_head": true,
+  "gear_at": [
+   0.0,
+   -1.072,
+   1.321,
+   -78.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "smoke": [
+   0.0,
+   -0.004,
+   0.0
+  ],
+  "script": "bonus bBaseAtk,15; bonus bMatk,15;",
+  "desc": "A cigar rolled from leaves that never grew under this sky. It is always lit: a thin smoke trails from its tip.\nATK +15, MATK +15. One card slot."
+ },
+ "C_Black_Monk_Hat": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906130,
+  "name": "Black Monk Hat",
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "model": "black_monk_hat",
+  "desc": "A wide black woven hat with a chin cord, as wandering monks wear against sun and rain.",
+  "icon": "c_black_monk_hat",
+  "costume_kind": "head_top"
+ },
+ "C_Cyborg_Mask": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906131,
+  "name": "Cyborg Mask",
+  "locations": [
+   "Costume_Head_Low"
+  ],
+  "model": "cyborg_mask",
+  "desc": "A dark mechanical half-mask with twin filters over the mouth.",
+  "icon": "c_cyborg_mask",
+  "costume_kind": "head_low"
+ },
+ "C_Prophet_Mask": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906132,
+  "name": "Prophet Mask",
+  "locations": [
+   "Costume_Head_Low"
+  ],
+  "model": "prophet_mask",
+  "desc": "An iron mask over the mouth, a pair of wings engraved across its cheeks.",
+  "icon": "c_prophet_mask",
+  "costume_kind": "head_low"
+ },
+ "C_Rave_Glasses": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906133,
+  "name": "Rave Glasses",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "rave_glasses",
+  "desc": "Thick black square shades for nights that never end.",
+  "icon": "c_rave_glasses",
+  "costume_kind": "head_mid"
+ },
+ "C_West_Coast_Mask": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906134,
+  "name": "West Coast Mask",
+  "locations": [
+   "Costume_Head_Low"
+  ],
+  "model": "west_coast_mask",
+  "desc": "A green paisley bandana tied over the nose and mouth.",
+  "icon": "c_west_coast_mask",
+  "costume_kind": "head_low"
+ },
+ "C_Cavalier_Shield": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906135,
+  "name": "Cavalier Shield",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "cavalier_shield",
+  "desc": "A steel crest shield with a knight's helm and a sword, slung across the back.",
+  "icon": "c_cavalier_shield",
+  "costume_kind": "garment"
+ },
+ "C_Royal_Shield": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906136,
+  "name": "Royal Shield",
+  "locations": [
+   "Costume_Garment"
+  ],
+  "model": "royal_shield",
+  "desc": "A blue and gold shield bearing a lion's head, slung across the back.",
+  "icon": "c_royal_shield",
+  "costume_kind": "garment"
+ },
+ "Cosmos_Treasure_3": {
+  "num": 905312,
+  "name": "Cosmos Treasure #3",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "cosmos_treasure_3",
+  "script": "getgroupitem(IG_Cosmos_Costume);\n.@r = rand(10000);\nif (.@r < 1) { getrandgroupitem(IG_COSMIC_MVP_CARD,1); announce strcharinfo(0) + \" found \" + .@got$ + \" in a Cosmos Treasure #3!\",bc_all; }\nelse if (.@r < 201) { getrandgroupitem(IG_COSMIC_GEAR,1); announce strcharinfo(0) + \" found \" + .@got$ + \" in a Cosmos Treasure #3!\",bc_all; }\nelse if (.@r < 1377) getitem \"White_Potion\",30;\nelse if (.@r < 2357) getitem \"Blue_Potion\",15;\nelse if (.@r < 3141) getitem \"Yggdrasilberry\",5;\nelse if (.@r < 3729) getitem \"Royal_Jelly\",10;\nelse if (.@r < 4513) getitem \"Battle_Manual\",2;\nelse if (.@r < 5493) getitem \"Old_Blue_Box\",2;\nelse if (.@r < 6473) getitem \"Old_Violet_Box\",1;\nelse if (.@r < 7257) getitem \"Old_Card_Album\",1;\nelse if (.@r < 8041) getitem \"Elunium\",5;\nelse if (.@r < 8825) getitem \"Oridecon\",5;\nelse if (.@r < 9217) getitem \"Enriched_Elunium\",1;\nelse if (.@r < 9609) getitem \"Enriched_Oridecon\",1;\nelse if (.@r < 9805) getitem \"HD_Elunium\",2;\nelse getitem \"HD_Oridecon\",2;",
+  "desc": "A treasure chest of the Cosmos Shop, sealed with rose-gold starlight.\nEvery chest holds a costume: any one of the 72 in the Cosmos Shop, each as likely as the next.\n\nAnd a mystery gift, one of:\nWhite Potion x30  11.76%\nBlue Potion x15  9.8%\nYggdrasil Berry x5  7.84%\nRoyal Jelly x10  5.88%\nBattle Manual x2  7.84%\nOld Blue Box x2  9.8%\nOld Purple Box  9.8%\nOld Card Album  7.84%\nElunium x5  7.84%\nOridecon x5  7.84%\nEnriched Elunium  3.92%\nEnriched Oridecon  3.92%\nHD Elunium x2  1.96%\nHD Oridecon x2  1.95%\n\n2% of the chests hold cosmic gear in the gift's place: any of the 19 cosmic weapons (Axe, Claymore, Scythe, Claws, Revolvers, Sword and Shield, Talisman, Whip, Staff, Book, Bow, Kunai, Mace, Guitar) or the Cosmic Cigarette.\nOne chest in 10,000 (0.01%) holds a Cosmic MVP card instead, and the whole server hears of it."
+ },
+ "Mount_Whistle_Celestial_Horse": {
+  "num": 905010,
+  "name": "Celestial Horse Whistle",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "mount",
+   "model": "mount_celestial_horse"
+  },
+  "icon": "mount_celestial_horse",
+  "reusable": true,
+  "desc": "Calls your Celestial Horse, a steed from the star fields. Use again to dismount. Riding gives 2.5x movement speed."
+ },
+ "Mount_Whistle_Cosmic_Hippogryph": {
+  "num": 905011,
+  "name": "Cosmic Hippogryph Whistle",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "mount",
+   "model": "mount_cosmic_hippogryph"
+  },
+  "icon": "mount_cosmic_hippogryph",
+  "reusable": true,
+  "desc": "Calls your Cosmic Hippogryph, half eagle, half horse, all cosmos. Use again to dismount. Riding gives 2.5x movement speed."
+ },
+ "Mount_Whistle_Ether_Goat": {
+  "num": 905012,
+  "name": "Ether Goat Whistle",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "mount",
+   "model": "mount_ether_goat"
+  },
+  "icon": "mount_ether_goat",
+  "reusable": true,
+  "desc": "Calls your Ether Goat, sure-footed on any ground. Use again to dismount. Riding gives 2.5x movement speed."
+ },
+ "Mount_Whistle_Gladiator_Chicken": {
+  "num": 905013,
+  "name": "Gladiator Chicken Whistle",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "mount",
+   "model": "mount_gladiator_chicken"
+  },
+  "icon": "mount_gladiator_chicken",
+  "reusable": true,
+  "desc": "Calls your Gladiator Chicken, armoured and fearless. Use again to dismount. Riding gives 2.5x movement speed."
+ },
+ "Mount_Whistle_Dragon": {
+  "num": 905014,
+  "name": "Dragon Whistle",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "mount",
+   "model": "mount_dragon"
+  },
+  "icon": "mount_dragon",
+  "reusable": true,
+  "desc": "Calls your Dragon. It walks; you ride. Use again to dismount. Riding gives 2.5x movement speed."
+ },
+ "Mount_Skateboard": {
+  "num": 905015,
+  "name": "Skateboard",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {
+   "type": "mount",
+   "model": "mount_skateboard"
+  },
+  "icon": "mount_skateboard",
+  "reusable": true,
+  "desc": "A skateboard. You ride it standing side-on, knees bent, and its wheels spin as it rolls. Use again to step off. Riding gives 2.5x movement speed."
+ },
+ "Etel_Skyblue_Jewel": {
+  "num": 1000325,
+  "name": "Etel Aquamarine",
+  "type": "etc",
+  "price": 0,
+  "weight": 10,
+  "icon": "etel_aquamarine",
+  "desc": "A sky-blue jewel grown from Etel. The Grade Enhancer uses it to raise gradable equipment to Grade D."
+ },
+ "Etel_Topaz": {
+  "num": 1000326,
+  "name": "Etel Topaz",
+  "type": "etc",
+  "price": 0,
+  "weight": 10,
+  "icon": "etel_topaz",
+  "desc": "A golden jewel grown from Etel. The Grade Enhancer uses it to raise Grade D equipment to Grade C."
+ },
+ "Etel_Violet_Jewel": {
+  "num": 1000327,
+  "name": "Etel Amethyst",
+  "type": "etc",
+  "price": 0,
+  "weight": 10,
+  "icon": "etel_amethyst",
+  "desc": "A violet jewel grown from Etel. The Grade Enhancer uses it to raise Grade C equipment to Grade B."
+ },
+ "Etel_Amber": {
+  "num": 1000328,
+  "name": "Etel Amber",
+  "type": "etc",
+  "price": 0,
+  "weight": 10,
+  "icon": "etel_amber",
+  "desc": "A deep amber jewel grown from Etel. The Grade Enhancer uses it to raise Grade B equipment to Grade A."
+ },
+ "Blessed_Etel_Dust": {
+  "num": 1000337,
+  "name": "Blessed Etel Dust",
+  "type": "etc",
+  "price": 0,
+  "weight": 10,
+  "icon": "blessed_etel_dust",
+  "desc": "Etel ground fine and blessed. Each measure the Grade Enhancer adds raises the chance of a grade enhancement by 1%."
+ },
+ "Enchant_Pow_1": {
+  "num": 906030,
+  "name": "POW Enchant Stone I",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bPow,1;",
+  "icon": "gem_red",
+  "trait": true,
+  "desc": "A stone that grants POW +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_Pow_2": {
+  "num": 906031,
+  "name": "POW Enchant Stone II",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bPow,2;",
+  "icon": "gem_red",
+  "trait": true,
+  "desc": "A stone that grants POW +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_Sta_1": {
+  "num": 906032,
+  "name": "STA Enchant Stone I",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bSta,1;",
+  "icon": "gem_green",
+  "trait": true,
+  "desc": "A stone that grants STA +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_Sta_2": {
+  "num": 906033,
+  "name": "STA Enchant Stone II",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bSta,2;",
+  "icon": "gem_green",
+  "trait": true,
+  "desc": "A stone that grants STA +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_Wis_1": {
+  "num": 906034,
+  "name": "WIS Enchant Stone I",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bWis,1;",
+  "icon": "gem_blue",
+  "trait": true,
+  "desc": "A stone that grants WIS +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_Wis_2": {
+  "num": 906035,
+  "name": "WIS Enchant Stone II",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bWis,2;",
+  "icon": "gem_blue",
+  "trait": true,
+  "desc": "A stone that grants WIS +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_Spl_1": {
+  "num": 906036,
+  "name": "SPL Enchant Stone I",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bSpl,1;",
+  "icon": "gem_purple",
+  "trait": true,
+  "desc": "A stone that grants SPL +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_Spl_2": {
+  "num": 906037,
+  "name": "SPL Enchant Stone II",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bSpl,2;",
+  "icon": "gem_purple",
+  "trait": true,
+  "desc": "A stone that grants SPL +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_Con_1": {
+  "num": 906038,
+  "name": "CON Enchant Stone I",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bCon,1;",
+  "icon": "gem_yellow",
+  "trait": true,
+  "desc": "A stone that grants CON +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_Con_2": {
+  "num": 906039,
+  "name": "CON Enchant Stone II",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bCon,2;",
+  "icon": "gem_yellow",
+  "trait": true,
+  "desc": "A stone that grants CON +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_Crt_1": {
+  "num": 906040,
+  "name": "CRT Enchant Stone I",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bCrt,1;",
+  "icon": "gem_white",
+  "trait": true,
+  "desc": "A stone that grants CRT +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_Crt_2": {
+  "num": 906041,
+  "name": "CRT Enchant Stone II",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bCrt,2;",
+  "icon": "gem_white",
+  "trait": true,
+  "desc": "A stone that grants CRT +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_PAtk_1": {
+  "num": 906042,
+  "name": "P.ATK Enchant Stone I",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bPAtk,1;",
+  "icon": "gem_red",
+  "trait": true,
+  "desc": "A stone that grants P.ATK +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_PAtk_2": {
+  "num": 906043,
+  "name": "P.ATK Enchant Stone II",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bPAtk,2;",
+  "icon": "gem_red",
+  "trait": true,
+  "desc": "A stone that grants P.ATK +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_SMatk_1": {
+  "num": 906044,
+  "name": "S.MATK Enchant Stone I",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bSMatk,1;",
+  "icon": "gem_purple",
+  "trait": true,
+  "desc": "A stone that grants S.MATK +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_SMatk_2": {
+  "num": 906045,
+  "name": "S.MATK Enchant Stone II",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bSMatk,2;",
+  "icon": "gem_purple",
+  "trait": true,
+  "desc": "A stone that grants S.MATK +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_CRate_1": {
+  "num": 906046,
+  "name": "C.RATE Enchant Stone I",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bCRate,1;",
+  "icon": "gem_white",
+  "trait": true,
+  "desc": "A stone that grants C.RATE +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_CRate_2": {
+  "num": 906047,
+  "name": "C.RATE Enchant Stone II",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bCRate,2;",
+  "icon": "gem_white",
+  "trait": true,
+  "desc": "A stone that grants C.RATE +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_HPlus_1": {
+  "num": 906048,
+  "name": "H.PLUS Enchant Stone I",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bHPlus,1;",
+  "icon": "gem_green",
+  "trait": true,
+  "desc": "A stone that grants H.PLUS +1 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_HPlus_2": {
+  "num": 906049,
+  "name": "H.PLUS Enchant Stone II",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bHPlus,2;",
+  "icon": "gem_green",
+  "trait": true,
+  "desc": "A stone that grants H.PLUS +2 to the gear it is set into. One enchant per piece of gear."
+ },
+ "Enchant_Clockwork_Pow": {
+  "num": 906050,
+  "name": "Clockwork Stone (POW)",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bPow,3+getenchantgrade();",
+  "icon": "gem_black",
+  "trait": true,
+  "desc": "A stone of tiny gears that grants POW +3 to the gear it is set into, and +1 more for each grade of that gear (D +4, C +5, B +6, A +7). One enchant per piece of gear."
+ },
+ "Enchant_Clockwork_Sta": {
+  "num": 906051,
+  "name": "Clockwork Stone (STA)",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bSta,3+getenchantgrade();",
+  "icon": "gem_black",
+  "trait": true,
+  "desc": "A stone of tiny gears that grants STA +3 to the gear it is set into, and +1 more for each grade of that gear (D +4, C +5, B +6, A +7). One enchant per piece of gear."
+ },
+ "Enchant_Clockwork_Wis": {
+  "num": 906052,
+  "name": "Clockwork Stone (WIS)",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bWis,3+getenchantgrade();",
+  "icon": "gem_black",
+  "trait": true,
+  "desc": "A stone of tiny gears that grants WIS +3 to the gear it is set into, and +1 more for each grade of that gear (D +4, C +5, B +6, A +7). One enchant per piece of gear."
+ },
+ "Enchant_Clockwork_Spl": {
+  "num": 906053,
+  "name": "Clockwork Stone (SPL)",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bSpl,3+getenchantgrade();",
+  "icon": "gem_black",
+  "trait": true,
+  "desc": "A stone of tiny gears that grants SPL +3 to the gear it is set into, and +1 more for each grade of that gear (D +4, C +5, B +6, A +7). One enchant per piece of gear."
+ },
+ "Enchant_Clockwork_Con": {
+  "num": 906054,
+  "name": "Clockwork Stone (CON)",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bCon,3+getenchantgrade();",
+  "icon": "gem_black",
+  "trait": true,
+  "desc": "A stone of tiny gears that grants CON +3 to the gear it is set into, and +1 more for each grade of that gear (D +4, C +5, B +6, A +7). One enchant per piece of gear."
+ },
+ "Enchant_Clockwork_Crt": {
+  "num": 906055,
+  "name": "Clockwork Stone (CRT)",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bCrt,3+getenchantgrade();",
+  "icon": "gem_black",
+  "trait": true,
+  "desc": "A stone of tiny gears that grants CRT +3 to the gear it is set into, and +1 more for each grade of that gear (D +4, C +5, B +6, A +7). One enchant per piece of gear."
+ },
+ "Enchant_Clockwork_PAtk": {
+  "num": 906056,
+  "name": "Clockwork Stone (P.ATK)",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bPAtk,3+getenchantgrade();",
+  "icon": "gem_black",
+  "trait": true,
+  "desc": "A stone of tiny gears that grants P.ATK +3 to the gear it is set into, and +1 more for each grade of that gear (D +4, C +5, B +6, A +7). One enchant per piece of gear."
+ },
+ "Enchant_Clockwork_SMatk": {
+  "num": 906057,
+  "name": "Clockwork Stone (S.MATK)",
+  "type": "enchant",
+  "price": 0,
+  "weight": 10,
+  "locations": [
+   "Any"
+  ],
+  "script": "bonus bSMatk,3+getenchantgrade();",
+  "icon": "gem_black",
+  "trait": true,
+  "desc": "A stone of tiny gears that grants S.MATK +3 to the gear it is set into, and +1 more for each grade of that gear (D +4, C +5, B +6, A +7). One enchant per piece of gear."
+ },
+ "Cosmic_Power_Potion": {
+  "num": 905332,
+  "name": "Cosmic Power Potion",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "cosmic": true,
+  "icon": "Realgar_Wine",
+  "use": {
+   "type": "status",
+   "sc": "SC_ATKPOTION",
+   "duration": 300000,
+   "value": 30
+  },
+  "script": "specialeffect2 EF_MAGICALATTHIT;\nsc_start SC_ATKPOTION,300000,30;\nsc_start SC_MATKPOTION,300000,30;",
+  "desc": "A draught that burns like a falling star.\nATK +30 and MATK +30 for 5 minutes."
+ },
+ "Cosmic_Guard_Potion": {
+  "num": 905333,
+  "name": "Cosmic Guard Potion",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "cosmic": true,
+  "icon": "B_Def_Potion",
+  "use": {
+   "type": "status",
+   "sc": "SC_DEF_RATE",
+   "duration": 300000,
+   "value": 10
+  },
+  "script": "specialeffect2 EF_GUARD;\nsc_start SC_DEF_RATE,300000,10;\nsc_start SC_MDEF_RATE,300000,10;",
+  "desc": "A draught that settles over you like a second skin.\nDEF +10% and MDEF +10 for 5 minutes."
+ },
+ "C_Red_Ranger_Helmet": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906139,
+  "name": "Red Ranger Helmet",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "red_ranger_helmet",
+  "desc": "A red full-face helmet with a fanged silver mouthguard and a black visor.",
+  "icon": "c_red_ranger_helmet",
+  "costume_kind": "head_full",
+  "hides_hair": 2,
+  "replaces_head": true
+ },
+ "C_Blue_Ranger_Helmet": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906140,
+  "name": "Blue Ranger Helmet",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "blue_ranger_helmet",
+  "desc": "A blue full-face helmet crowned and jawed in gold plate.",
+  "icon": "c_blue_ranger_helmet",
+  "costume_kind": "head_full",
+  "hides_hair": 2,
+  "replaces_head": true
+ },
+ "C_Black_Ranger_Helmet": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906141,
+  "name": "Black Ranger Helmet",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "black_ranger_helmet",
+  "desc": "A black full-face helmet banded in gold, a tall golden crest over its brow.",
+  "icon": "c_black_ranger_helmet",
+  "costume_kind": "head_full",
+  "hides_hair": 2,
+  "replaces_head": true
+ },
+ "C_Yellow_Ranger_Helmet": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906142,
+  "name": "Yellow Ranger Helmet",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "yellow_ranger_helmet",
+  "desc": "A yellow full-face helmet with a wide black visor and a silver mouthguard.",
+  "icon": "c_yellow_ranger_helmet",
+  "costume_kind": "head_full",
+  "hides_hair": 2,
+  "replaces_head": true
+ },
+ "C_Pink_Ranger_Helmet": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906143,
+  "name": "Pink Ranger Helmet",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "pink_ranger_helmet",
+  "desc": "A pink full-face helmet with a winged black visor and a silver mouthguard.",
+  "icon": "c_pink_ranger_helmet",
+  "costume_kind": "head_full",
+  "hides_hair": 2,
+  "replaces_head": true
+ },
+ "C_White_Ranger_Helmet": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906144,
+  "name": "White Ranger Helmet",
+  "locations": [
+   "Costume_Head_Top",
+   "Costume_Head_Mid",
+   "Costume_Head_Low"
+  ],
+  "model": "white_ranger_helmet",
+  "desc": "A white full-face helmet striped in gold, with a black visor.",
+  "icon": "c_white_ranger_helmet",
+  "costume_kind": "head_full",
+  "hides_hair": 2,
+  "replaces_head": true
+ },
+ "C_Dragon_Samurai_Helm": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906145,
+  "name": "Dragon Samurai Helm",
+  "locations": [
+   "Costume_Head_Top"
+  ],
+  "model": "dragon_samurai_helm",
+  "desc": "A black lacquered war helm with a tiered neck guard and a golden dragon rearing on its brow.",
+  "icon": "c_dragon_samurai_helm",
+  "costume_kind": "head_full",
+  "hides_hair": 2
+ },
+ "C_Crimson_Mask": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906146,
+  "name": "Crimson Mask",
+  "locations": [
+   "Costume_Head_Low"
+  ],
+  "model": "crimson_mask",
+  "desc": "A black half-mask over the nose and jaw, veined in glowing red.",
+  "icon": "c_crimson_mask",
+  "costume_kind": "head_low"
+ },
+ "C_Runic_Mask": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906147,
+  "name": "Runic Mask",
+  "locations": [
+   "Costume_Head_Low"
+  ],
+  "model": "runic_mask",
+  "desc": "A dark iron half-mask over the nose and jaw, wings and runes engraved across it.",
+  "icon": "c_runic_mask",
+  "costume_kind": "head_low"
+ },
+ "C_Crimson_Masquerade": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906148,
+  "name": "Crimson Masquerade",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "crimson_masquerade",
+  "desc": "A winged black eye mask edged in red, for balls and worse.",
+  "icon": "c_crimson_masquerade",
+  "costume_kind": "head_mid"
+ },
+ "C_Cyber_Glasses": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906149,
+  "name": "Cyber Glasses",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "cyber_glasses",
+  "desc": "Angular black sport glasses with violet mirror lenses.",
+  "icon": "c_cyber_glasses",
+  "costume_kind": "head_mid"
+ },
+ "C_Cyclops_Glasses": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906150,
+  "name": "Cyclops Glasses",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "cyclops_glasses",
+  "desc": "A golden visor across the eyes with one narrow slit of red glass.",
+  "icon": "c_cyclops_glasses",
+  "costume_kind": "head_mid"
+ },
+ "C_Frozen_Glasses": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906151,
+  "name": "Frozen Glasses",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "frozen_glasses",
+  "desc": "A white wraparound visor with an ice-blue lens.",
+  "icon": "c_frozen_glasses",
+  "costume_kind": "head_mid"
+ },
+ "C_Kenshis_Bandana": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906152,
+  "name": "Kenshi's Bandana",
+  "locations": [
+   "Costume_Head_Mid"
+  ],
+  "model": "kenshis_bandana",
+  "desc": "A dark red cloth tied over the eyes, its long ends hanging behind. Whoever wears it is said to see well enough.",
+  "icon": "c_kenshis_bandana",
+  "costume_kind": "head_mid"
+ },
+ "C_Long_Pipe": {
+  "type": "armor",
+  "price": 0,
+  "weight": 0,
+  "atk": 0,
+  "def": 0,
+  "slots": 0,
+  "equip_level": 0,
+  "refineable": false,
+  "jobs": [
+   "All"
+  ],
+  "costume": true,
+  "num": 906153,
+  "name": "Long Pipe",
+  "locations": [
+   "Costume_Head_Low"
+  ],
+  "desc": "A long-stemmed wooden pipe, its bowl stuffed with fresh spinach. A thin smoke rises from it all the same.",
+  "icon": "c_long_pipe",
+  "gear_model": "res://assets/costumes/long_pipe/long_pipe.glb",
+  "gear_head": true,
+  "gear_at": [
+   0.0,
+   -0.89,
+   0.51,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "smoke": [
+   0.0003,
+   -0.0443,
+   0.2029
+  ]
+ },
+ "Cosmos_Crate_Healing": {
+  "num": 906160,
+  "name": "Healing Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/12531",
+  "script": "getitem \"White_Potion\",100;\ngetitem \"White_Slim_Potion\",50;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Mana": {
+  "num": 906161,
+  "name": "Mana Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/13810",
+  "script": "getitem \"Blue_Potion\",60;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Remedy": {
+  "num": 906162,
+  "name": "Remedy Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/644",
+  "script": "getitem \"Green_Potion\",30;\ngetitem \"Panacea\",30;\ngetitem \"Holy_Water\",30;\ngetitem \"Royal_Jelly\",20;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Second_Wind": {
+  "num": 906163,
+  "name": "Second Wind Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/12534",
+  "script": "getitem \"Leaf_Of_Yggdrasil\",30;\ngetitem \"Fruit_Of_Mastela\",30;\ngetitem \"Anodyne\",10;\ngetitem \"Aloebera\",10;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Tempo": {
+  "num": 906164,
+  "name": "Tempo Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/12902",
+  "script": "getitem \"Awakening_Potion\",30;\ngetitem \"Berserk_Potion\",30;\ngetitem \"Center_Potion\",30;\ngetitem \"Speed_Up_Potion\",10;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Feast": {
+  "num": 906165,
+  "name": "Feast Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/12901",
+  "script": "getitem \"Str_Dish10\",3;\ngetitem \"Agi_Dish10\",3;\ngetitem \"Vit_Dish10\",3;\ngetitem \"Int_Dish10\",3;\ngetitem \"Dex_Dish10\",3;\ngetitem \"Luk_Dish10\",3;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Warding": {
+  "num": 906166,
+  "name": "Warding Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/12912",
+  "script": "getitem \"Resist_Fire\",5;\ngetitem \"Resist_Water\",5;\ngetitem \"Resist_Earth\",5;\ngetitem \"Resist_Wind\",5;\ngetitem \"Holy_Element_Scroll\",3;\ngetitem \"Undead_Element_Scroll\",3;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Traveller": {
+  "num": 906167,
+  "name": "Traveller's Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/12910",
+  "script": "getitem \"Wing_Of_Fly\",200;\ngetitem \"Wing_Of_Butterfly\",30;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Gemstone": {
+  "num": 906168,
+  "name": "Gemstone Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/12909",
+  "script": "getitem \"Blue_Gemstone\",100;\ngetitem \"Yellow_Gemstone\",50;\ngetitem \"Red_Gemstone\",50;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Archer": {
+  "num": 906169,
+  "name": "Archer's Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/13909",
+  "script": "getitem \"Fire_Arrow_Container\",2;\ngetitem \"Silver_Arrow_Container\",2;\ngetitem \"Crystal_Arrow_Container\",2;\ngetitem \"Wind_Arrow_Container\",2;\ngetitem \"Stone_Arrow_Container\",2;\ngetitem \"Holy_Arrow_Quiver\",2;\ngetitem \"Booby_Trap\",200;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Marksman": {
+  "num": 906170,
+  "name": "Marksman's Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/13909",
+  "script": "getitem \"Bullet\",1000;\ngetitem \"Silver_Bullet\",500;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Bombardier": {
+  "num": 906171,
+  "name": "Bombardier's Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/13696",
+  "script": "getitem \"Acid_Bottle\",50;\ngetitem \"MenEater_Plant_Bottle\",30;\ngetitem \"Mini_Bottle\",30;\ngetitem \"Coating_Bottle\",30;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Venom": {
+  "num": 906172,
+  "name": "Venom Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/13990",
+  "script": "getitem \"Poison_Bottle\",30;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Branches": {
+  "num": 906173,
+  "name": "Branch Bundle",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/12922",
+  "script": "getitem \"Branch_Of_Dead_Tree\",30;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Curio": {
+  "num": 906174,
+  "name": "Curio Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/617",
+  "script": "getitem \"Old_Blue_Box\",10;\ngetitem \"Old_Violet_Box\",5;\ngetitem \"Gift_Box\",10;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Smith": {
+  "num": 906175,
+  "name": "Smith's Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/17104",
+  "script": "getitem \"Iron\",100;\ngetitem \"Steel\",50;\ngetitem \"Coal\",30;\ngetitem \"Star_Crumb\",20;\ngetitem \"Flame_Heart\",5;\ngetitem \"Mistic_Frozen\",5;\ngetitem \"Rough_Wind\",5;\ngetitem \"Great_Nature\",5;\ngetitem \"Iron_Hammer\",10;\ngetitem \"Golden_Hammer\",10;\ngetitem \"Oridecon_Hammer\",10;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Apothecary": {
+  "num": 906176,
+  "name": "Apothecary's Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/12531",
+  "script": "getitem \"Empty_Bottle\",200;\ngetitem \"Empty_Cylinder\",50;\ngetitem \"Medicine_Bowl\",200;\ngetitem \"Red_Herb\",100;\ngetitem \"Yellow_Herb\",100;\ngetitem \"White_Herb\",100;\ngetitem \"Blue_Herb\",50;\ngetitem \"Green_Herb\",50;\ngetitem \"Alchol\",30;\ngetitem \"Stem\",50;\ngetitem \"Poison_Spore\",50;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Reagents": {
+  "num": 906177,
+  "name": "Reagent Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/13810",
+  "script": "getitem \"Blossom_Of_Maneater\",30;\ngetitem \"Heart_Of_Mermaid\",30;\ngetitem \"Transparent_Cloth\",30;\ngetitem \"Life_Force_Pot\",30;\ngetitem \"Karvodailnirol\",20;\ngetitem \"Detrimindexta\",20;\ngetitem \"Counteragent\",20;\ngetitem \"Mixture\",20;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Elements": {
+  "num": 906178,
+  "name": "Elemental Ore Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/17105",
+  "script": "getitem \"Crystal_Blue\",30;\ngetitem \"Yellow_Live\",30;\ngetitem \"Boody_Red\",30;\ngetitem \"Wind_Of_Verdure\",30;\ngetitem \"Scell\",30;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Rough_Ore": {
+  "num": 906179,
+  "name": "Rough Ore Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/17104",
+  "script": "getitem \"Oridecon_Stone\",100;\ngetitem \"Elunium_Stone\",100;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Refiner": {
+  "num": 906180,
+  "name": "Refiner's Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/17105",
+  "script": "getitem \"Phracon\",50;\ngetitem \"Emveretarcon\",50;\ngetitem \"Oridecon\",20;\ngetitem \"Elunium\",20;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Enriched": {
+  "num": 906181,
+  "name": "Enriched Ore Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/17104",
+  "script": "getitem \"Enriched_Oridecon\",10;\ngetitem \"Enriched_Elunium\",10;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_High_Ore": {
+  "num": 906182,
+  "name": "High Ore Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/17105",
+  "script": "getitem \"Bradium\",20;\ngetitem \"Carnium\",20;\ngetitem \"HD_Bradium\",5;\ngetitem \"HD_Carnium\",5;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Etel_Dust": {
+  "num": 906183,
+  "name": "Etel Dust Crate",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/12909",
+  "script": "getitem \"Blessed_Etel_Dust\",10;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Stat_Stones_1": {
+  "num": 906184,
+  "name": "Stat Stone Set I",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/644",
+  "script": "getitem \"Enchant_STR_1\",1;\ngetitem \"Enchant_AGI_1\",1;\ngetitem \"Enchant_VIT_1\",1;\ngetitem \"Enchant_INT_1\",1;\ngetitem \"Enchant_DEX_1\",1;\ngetitem \"Enchant_LUK_1\",1;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Stat_Stones_2": {
+  "num": 906185,
+  "name": "Stat Stone Set II",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/644",
+  "script": "getitem \"Enchant_STR_2\",1;\ngetitem \"Enchant_AGI_2\",1;\ngetitem \"Enchant_VIT_2\",1;\ngetitem \"Enchant_INT_2\",1;\ngetitem \"Enchant_DEX_2\",1;\ngetitem \"Enchant_LUK_2\",1;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Cosmos_Crate_Battle_Stones": {
+  "num": 906186,
+  "name": "Battle Stone Set",
+  "type": "usable",
+  "price": 0,
+  "weight": 10,
+  "use": {},
+  "icon": "ro/644",
+  "script": "getitem \"Enchant_ATK\",1;\ngetitem \"Enchant_DEF\",1;\ngetitem \"Enchant_HP\",1;\ngetitem \"Enchant_SP\",1;",
+  "desc": "A crate from the Cosmos Shop, packed and sealed. Open it to take out what is inside.",
+  "crate": true
+ },
+ "Grade_Ticket_D": {
+  "num": 1000400,
+  "name": "Grade D Ticket",
+  "type": "etc",
+  "price": 0,
+  "weight": 0,
+  "icon": "Guarantee_Weapon_11Up",
+  "grade_ticket": "D",
+  "desc": "A sealed order to the Grade Enhancer in Prontera: she raises one gradable piece from no grade to Grade D for sure, with no jewels, no zeny and no risk, and its refine stays as it is."
+ },
+ "Grade_Ticket_C": {
+  "num": 1000401,
+  "name": "Grade C Ticket",
+  "type": "etc",
+  "price": 0,
+  "weight": 0,
+  "icon": "Guarantee_Weapon_11Up",
+  "grade_ticket": "C",
+  "desc": "A sealed order to the Grade Enhancer in Prontera: she raises one gradable piece from Grade D to Grade C for sure, with no jewels, no zeny and no risk, and its refine stays as it is."
+ },
+ "Grade_Ticket_B": {
+  "num": 1000402,
+  "name": "Grade B Ticket",
+  "type": "etc",
+  "price": 0,
+  "weight": 0,
+  "icon": "Guarantee_Weapon_11Up",
+  "grade_ticket": "B",
+  "desc": "A sealed order to the Grade Enhancer in Prontera: she raises one gradable piece from Grade C to Grade B for sure, with no jewels, no zeny and no risk, and its refine stays as it is."
+ },
+ "Grade_Ticket_A": {
+  "num": 1000403,
+  "name": "Grade A Ticket",
+  "type": "etc",
+  "price": 0,
+  "weight": 0,
+  "icon": "Guarantee_Weapon_11Up",
+  "grade_ticket": "A",
+  "desc": "A sealed order to the Grade Enhancer in Prontera: she raises one gradable piece from Grade B to Grade A for sure, with no jewels, no zeny and no risk, and its refine stays as it is."
+ },
+ "Cosmic_Helm": {
+  "num": 905355,
+  "name": "Cosmic Helm",
+  "type": "armor",
+  "price": 0,
+  "weight": 400,
+  "locations": [
+   "Head_Top"
+  ],
+  "atk": 0,
+  "def": 12,
+  "slots": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "look_like": "Magestic_Goat",
+  "cosmic": true,
+  "cosmic_gear": true,
+  "icon": "cosmic_helm",
+  "jobs": [
+   "All"
+  ],
+  "script": "bonus bBaseAtk,15; bonus bMatk,15; bonus bMaxHPrate,5; bonus2 bResEff,Eff_Stun,3000;",
+  "desc": "Great horns of void-stone, curled around a sliver of night sky.\nATK +15, MATK +15, MaxHP +5%.\n30% resistance to Stun.\nCosmic set: wear 7 or more Cosmic pieces (weapons, Shield, Helm, Sunglasses, Cigarette, Armor, Cape, Boots, Earrings, Ring) and all the damage you deal is doubled."
+ },
+ "Cosmic_Sunglasses": {
+  "num": 905356,
+  "name": "Cosmic Sunglasses",
+  "type": "armor",
+  "price": 0,
+  "weight": 50,
+  "locations": [
+   "Head_Mid"
+  ],
+  "atk": 0,
+  "def": 3,
+  "slots": 1,
+  "equip_level": 1,
+  "refineable": false,
+  "look_like": "Sunglasses",
+  "cosmic": true,
+  "cosmic_gear": true,
+  "icon": "cosmic_sunglasses",
+  "jobs": [
+   "All"
+  ],
+  "script": "bonus bBaseAtk,10; bonus bMatk,10; bonus bCritical,10; bonus2 bResEff,Eff_Blind,10000;",
+  "desc": "Lenses cut from a dark nebula: the stars show through them, the glare does not.\nATK +10, MATK +10, CRIT +10.\nImmune to Blind.\nCosmic set: wear 7 or more Cosmic pieces (weapons, Shield, Helm, Sunglasses, Cigarette, Armor, Cape, Boots, Earrings, Ring) and all the damage you deal is doubled."
+ },
+ "Cosmic_Armor": {
+  "num": 905357,
+  "name": "Cosmic Armor",
+  "type": "armor",
+  "price": 0,
+  "weight": 1200,
+  "locations": [
+   "Armor"
+  ],
+  "atk": 0,
+  "def": 70,
+  "slots": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "cosmic": true,
+  "cosmic_gear": true,
+  "icon": "cosmic_armor",
+  "jobs": [
+   "All"
+  ],
+  "script": "bonus bMaxHPrate,15; bonus bMaxSPrate,10; bonus bDef,10;",
+  "desc": "Plate forged in the heart of a dying star; it is cold to the touch and lighter than it looks.\nMaxHP +15%, MaxSP +10%, DEF +10.\nCosmic set: if you wear 7 or more Cosmic pieces from the set (weapons, Shield, Helm, Sunglasses, Cigarette, Armor, Cape, Boots, Earrings, Ring), your damage output straight up doubles, on top of all your existing damage."
+ },
+ "Cosmic_Cape": {
+  "num": 905358,
+  "name": "Cosmic Cape",
+  "type": "armor",
+  "price": 0,
+  "weight": 300,
+  "locations": [
+   "Garment"
+  ],
+  "atk": 0,
+  "def": 15,
+  "slots": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "cosmic": true,
+  "cosmic_gear": true,
+  "icon": "cosmic_cape",
+  "jobs": [
+   "All"
+  ],
+  "script": "bonus bFlee,15; bonus bFlee2,5; bonus2 bSubEle,Ele_Neutral,15;",
+  "desc": "A mantle woven from the dark between the stars.\nFLEE +15, Perfect Dodge +5.\nNeutral damage taken -15%.\nCosmic set: wear 7 or more Cosmic pieces (weapons, Shield, Helm, Sunglasses, Cigarette, Armor, Cape, Boots, Earrings, Ring) and all the damage you deal is doubled."
+ },
+ "Cosmic_Boots": {
+  "num": 905359,
+  "name": "Cosmic Boots",
+  "type": "armor",
+  "price": 0,
+  "weight": 350,
+  "locations": [
+   "Shoes"
+  ],
+  "atk": 0,
+  "def": 20,
+  "slots": 1,
+  "equip_level": 1,
+  "refineable": true,
+  "cosmic": true,
+  "cosmic_gear": true,
+  "icon": "cosmic_boots",
+  "jobs": [
+   "All"
+  ],
+  "script": "bonus bMaxHPrate,10; bonus bAspdRate,5; bonus bAgi,5;",
+  "desc": "Boots that leave stardust where they step.\nMaxHP +10%, ASPD +5%, AGI +5.\nCosmic set: wear 7 or more Cosmic pieces (weapons, Shield, Helm, Sunglasses, Cigarette, Armor, Cape, Boots, Earrings, Ring) and all the damage you deal is doubled."
+ }
+}

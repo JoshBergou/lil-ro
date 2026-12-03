@@ -1,0 +1,1167 @@
+[
+{
+"items": [
+"Dragon_Slayer",
+"Dragon_Breath"
+],
+"script": "bonus2 bAddRace,RC_Dragon,5;"
+},
+{
+"items": [
+"Gae_Bolg",
+"Dragon_Breath"
+],
+"script": "bonus2 bAddRace,RC_Dragon,5;"
+},
+{
+"items": [
+"Dragon_Breath",
+"Dragon_Killer"
+],
+"script": "bonus2 bAddRace,RC_Dragon,5;"
+},
+{
+"items": [
+"Long_Horn",
+"Valkyrja's_Shield"
+],
+"script": "bonus3 bAutoSpellWhenHit,\"HP_ASSUMPTIO\",2,5;"
+},
+{
+"items": [
+"Long_Horn_M",
+"Valkyrja's_Shield"
+],
+"script": "bonus3 bAutoSpellWhenHit,\"HP_ASSUMPTIO\",2,5;"
+},
+{
+"items": [
+"Long_Horn",
+"Tournament_Shield"
+],
+"script": "bonus2 bAddClass,Class_All,4;\nbonus bDef,2;"
+},
+{
+"items": [
+"Battle_Hook",
+"Tournament_Shield"
+],
+"script": "bonus2 bAddClass,Class_All,4;\nbonus bDef,2;"
+},
+{
+"items": [
+"Hunting_Spear",
+"Tournament_Shield"
+],
+"script": "bonus2 bAddClass,Class_All,4;\nbonus bDef,2;"
+},
+{
+"items": [
+"Staff_Of_Soul",
+"Spiritual_Ring"
+],
+"script": "bonus bMatkRate,6;\nbonus bDex,2;\nbonus bCastrate,-getequiprefinerycnt(EQI_HEAD_TOP);"
+},
+{
+"items": [
+"Wizardy_Staff",
+"Spiritual_Ring"
+],
+"script": "bonus bMatkRate,6;\nbonus bDex,2;\nbonus bCastrate,-getequiprefinerycnt(EQI_HEAD_TOP);"
+},
+{
+"items": [
+"Staff_Of_Soul",
+"Spiritual_Ring_C"
+],
+"script": "bonus bMatkRate,6;\nbonus bDex,2;\nbonus bCastrate,-getequiprefinerycnt(EQI_HAND_R);"
+},
+{
+"items": [
+"Wizardy_Staff",
+"Spiritual_Ring_C"
+],
+"script": "bonus bMatkRate,6;\nbonus bDex,2;\nbonus bCastrate,-getequiprefinerycnt(EQI_HAND_R);"
+},
+{
+"items": [
+"Spectral_Spear",
+"Red_Silk_Seal"
+],
+"script": "bonus2 bResEff,Eff_Confusion,9500;"
+},
+{
+"items": [
+"Spectral_Spear_",
+"Red_Silk_Seal"
+],
+"script": "bonus2 bResEff,Eff_Confusion,9500;"
+},
+{
+"items": [
+"Hollgrehenn_Hammer",
+"B_Harword_Card"
+],
+"script": "bonus bBreakArmorRate,900;\nbonus bBreakWeaponRate,900;"
+},
+{
+"items": [
+"Principles_Of_Magic",
+"Librarian_Glove",
+"Pocket_Watch_"
+],
+"script": "bonus bInt,5;\nbonus bMaxHP,700;\nbonus bAspdRate,5;"
+},
+{
+"items": [
+"Ancient_Magic",
+"Librarian_Glove",
+"Pocket_Watch_"
+],
+"script": "bonus bInt,5;\nbonus bMaxHP,700;\nbonus bAspdRate,5;"
+},
+{
+"items": [
+"Ancient_Magic",
+"Mage_Coat"
+],
+"script": "bonus bMdef,8;\nbonus bMaxSPRate,10;\nbonus bInt,4;"
+},
+{
+"items": [
+"Ancient_Magic",
+"Mage_Coat_"
+],
+"script": "bonus bMdef,8;\nbonus bMaxSPRate,10;\nbonus bInt,4;"
+},
+{
+"items": [
+"Bone_Wand",
+"Skull_Cap"
+],
+"script": "bonus bMatk,10*getequiprefinerycnt(EQI_HAND_R);\nbonus bCastRate,-10;"
+},
+{
+"items": [
+"Thorn_Staff",
+"Skull_Cap"
+],
+"script": "bonus bMatk,10*getequiprefinerycnt(EQI_HAND_R);\nbonus bCastRate,-10;"
+},
+{
+"items": [
+"Staff_Of_Wing",
+"Wing_Of_Eagle"
+],
+"script": "bonus bSpeedRate,25;"
+},
+{
+"items": [
+"Survival_Rod_",
+"Clack_Of_Servival"
+],
+"script": "bonus bMaxHP,300;\nbonus bMatkRate,min(5, getequiprefinerycnt(EQI_HAND_R)-5);\nbonus2 bSubEle,Ele_Neutral,min(30, getequiprefinerycnt(EQI_GARMENT)*3);"
+},
+{
+"items": [
+"Survival_Rod_",
+"Cloak_Of_Survival_C"
+],
+"script": "bonus bMatkRate,5;\nbonus2 bSubEle,Ele_Neutral,25;"
+},
+{
+"items": [
+"Survival_Rod2_",
+"Cloak_Of_Survival_C"
+],
+"script": "bonus bMatkRate,5;\nbonus2 bSubEle,Ele_Neutral,25;"
+},
+{
+"items": [
+"Survival_Rod2_",
+"Clack_Of_Servival"
+],
+"script": "bonus bMaxHP,300;\nbonus bMatkRate,getequiprefinerycnt(EQI_HAND_R)-5;\nif (getequiprefinerycnt(EQI_GARMENT) > 10) {\n   bonus2 bSubEle,Ele_Neutral,30;\n}\nelse {\n   bonus2 bSubEle,Ele_Neutral,getequiprefinerycnt(EQI_GARMENT)*3;\n}"
+},
+{
+"items": [
+"Walking_Stick",
+"Magician_Hat"
+],
+"script": "bonus bDex,2;\nbonus bInt,2;\nbonus bSPrecovRate,5;\nbonus bMatkRate,getequiprefinerycnt(EQI_HAND_R);"
+},
+{
+"items": [
+"Holy_Stick",
+"Exorcism_Bible"
+],
+"script": "bonus2 bSkillAtk,\"PR_MAGNUS\",20;\nbonus3 bAutoSpellWhenHit,\"PR_TURNUNDEAD\",1,20;"
+},
+{
+"items": [
+"Luna_Bow",
+"Lunatic_Brooch"
+],
+"script": "bonus bDex,1;\nbonus bMaxSP,50;\nbonus bSPrecovRate,10;"
+},
+{
+"items": [
+"Burning_Bow",
+"Fire_Arrow"
+],
+"script": "bonus bLongAtkRate,25;"
+},
+{
+"items": [
+"Frozen_Bow",
+"Crystal_Arrow"
+],
+"script": "bonus bLongAtkRate,25;"
+},
+{
+"items": [
+"Earth_Bow",
+"Stone_Arrow"
+],
+"script": "bonus bLongAtkRate,25;\nbonus2 bAddEff,Eff_Stone,1000;"
+},
+{
+"items": [
+"Gust_Bow",
+"Arrow_Of_Wind"
+],
+"script": "bonus bLongAtkRate,25;\nbonus3 bAutoSpell,\"NJ_HUUJIN\",5,100;\nif (readparam(bInt) > 39)\n   bonus3 bAutoSpell,\"NJ_HUUJIN\",5,200;"
+},
+{
+"items": [
+"Orc_Archer_Bow",
+"Steel_Arrow"
+],
+"script": "bonus bLongAtkRate,50;"
+},
+{
+"items": [
+"Cursed_Lyre",
+"Cursed_Star"
+],
+"script": "bonus bAtk,25;\nbonus3 bAddEff,Eff_Curse,200,ATF_WEAPON|ATF_LONG|ATF_TARGET;"
+},
+{
+"items": [
+"Divine_Cross",
+"Spiritual_Ring"
+],
+"script": "bonus bMatkRate,10;\nbonus bDex,2;\nbonus2 bSubRace,RC_Demon,10;\nbonus2 bSubRace,RC_Undead,10;"
+},
+{
+"items": [
+"Divine_Cross",
+"Spiritual_Ring_C"
+],
+"script": "bonus bMatkRate,10;\nbonus bDex,2;\nbonus2 bSubRace,RC_Demon,10;\nbonus2 bSubRace,RC_Undead,10;"
+},
+{
+"items": [
+"Memorize_Book",
+"Pocket_Watch_",
+"One_Eyed_Glass"
+],
+"script": "bonus bHPrecovRate,15;\nbonus bSPrecovRate,15;\nbonus bMatkRate,7;"
+},
+{
+"items": [
+"Memorize_Book_",
+"Pocket_Watch_",
+"One_Eyed_Glass"
+],
+"script": "bonus bHPrecovRate,15;\nbonus bSPrecovRate,15;\nbonus bMatkRate,7;"
+},
+{
+"items": [
+"Stone_Buckler",
+"Odin's_Blessing",
+"Magni_Cap"
+],
+"script": "bonus bStr,2;\nbonus bDef,5;\nbonus bMdef,5;\nif (BaseClass == Job_Swordman)\n   bonus bDef,6;"
+},
+{
+"items": [
+"Valkyrja's_Shield",
+"Odin's_Blessing",
+"Fricca_Circlet"
+],
+"script": "bonus bDef,2-getequiprefinerycnt(EQI_HAND_L)-getequiprefinerycnt(EQI_HEAD_TOP);\nbonus bMdef,5+getequiprefinerycnt(EQI_HAND_L)+getequiprefinerycnt(EQI_HEAD_TOP);"
+},
+{
+"items": [
+"Valkyrja's_Shield_C",
+"Odin's_Blessing",
+"Fricca_Circlet"
+],
+"script": "bonus bDef,2-getequiprefinerycnt(EQI_HAND_L)-getequiprefinerycnt(EQI_HEAD_TOP);\nbonus bMdef,5+getequiprefinerycnt(EQI_HAND_L)+getequiprefinerycnt(EQI_HEAD_TOP);"
+},
+{
+"items": [
+"Angel's_Safeguard",
+"Angel's_Protection",
+"Angel's_Arrival",
+"Angel's_Warmth",
+"Kiss_Of_Angel"
+],
+"script": "bonus bMaxHP,900;\nbonus bMaxSP,100;\nbonus3 bAutoSpellWhenHit,\"HP_ASSUMPTIO\",1,30;"
+},
+{
+"items": [
+"Orleans_Server",
+"Orleans_Glove"
+],
+"script": "bonus bCastrate,-10;"
+},
+{
+"items": [
+"Thorny_Buckler",
+"Bison_Horn"
+],
+"script": "bonus bAspdRate,10;\nbonus bShortWeaponDamageReturn,5;"
+},
+{
+"items": [
+"Shadow_Guard",
+"Shadow_Walk"
+],
+"script": "bonus2 bAddEff,Eff_Blind,500;\nautobonus \"{ bonus bFlee,20; }\",200,10000,BF_WEAPON,\"{ specialeffect2 EF_INCAGILITY; }\";"
+},
+{
+"items": [
+"Mr_Smile",
+"Wit_Pumpkin_Hat"
+],
+"script": "bonus2 bAddMonsterDropItem,12192,1;"
+},
+{
+"items": [
+"Phantom_Of_Opera",
+"Wit_Pumpkin_Hat"
+],
+"script": "bonus bFlee,10;\nbonus2 bAddEff,Eff_Stun,1000;"
+},
+{
+"items": [
+"Elven_Ears",
+"Skull_Cap"
+],
+"script": "bonus bUseSPrate,-3;"
+},
+{
+"items": [
+"Elven_Ears_",
+"Skull_Cap"
+],
+"script": "bonus bUseSPrate,-3;"
+},
+{
+"items": [
+"Padded_Armor",
+"Hyper_Changer"
+],
+"script": "bonus bDef,5;\nbonus bMaxHP,150;"
+},
+{
+"items": [
+"Padded_Armor_",
+"Hyper_Changer"
+],
+"script": "bonus bDef,5;\nbonus bMaxHP,150;"
+},
+{
+"items": [
+"Ninja_Suit",
+"Shinobi's_Sash"
+],
+"script": "bonus bUseSPrate,-20;\nbonus bMaxHP,300;"
+},
+{
+"items": [
+"Ninja_Suit_",
+"Shinobi's_Sash"
+],
+"script": "bonus bUseSPrate,-20;\nbonus bMaxHP,300;"
+},
+{
+"items": [
+"G_Strings",
+"Undershirt"
+],
+"script": "bonus bAgi,5;\nbonus bFlee,10;"
+},
+{
+"items": [
+"G_Strings",
+"Undershirt_"
+],
+"script": "bonus bAgi,5;\nbonus bFlee,10;"
+},
+{
+"items": [
+"G_Strings_",
+"Undershirt"
+],
+"script": "bonus bAgi,5;\nbonus bFlee,10;"
+},
+{
+"items": [
+"G_Strings_",
+"Undershirt_"
+],
+"script": "bonus bAgi,5;\nbonus bFlee,10;"
+},
+{
+"items": [
+"Odin's_Blessing",
+"Fricco_Shoes",
+"Falcon_Robe"
+],
+"script": "bonus bAgi,3;\nbonus bMaxHPrate,5;\nbonus bMaxSPrate,5;"
+},
+{
+"items": [
+"Odin's_Blessing",
+"Vidar's_Boots",
+"Vali's_Manteau"
+],
+"script": "bonus bVit,5;\nbonus bHPrecovRate,10;\nbonus bSPrecovRate,10;"
+},
+{
+"items": [
+"Odin's_Blessing",
+"Ulle_Cap"
+],
+"script": "if (readparam(bDex) > 69)\n   bonus bUseSPrate,-10;"
+},
+{
+"items": [
+"Odin's_Blessing",
+"Ulle_Cap_I"
+],
+"script": "if (readparam(bDex) > 69)\n   bonus bUseSPrate,-10;"
+},
+{
+"items": [
+"Goibne's_Armor",
+"Goibne's_Combat_Boots",
+"Goibne's_Shoulder_Arms",
+"Goibne's_Helmet"
+],
+"script": "bonus bVit,5;\nbonus bMaxHPrate,15;\nbonus bMaxSPrate,5;\nbonus bDef,5;\nbonus bMdef,15;\nbonus2 bSubEle,Ele_Water,10;\nbonus2 bSubEle,Ele_Earth,10;\nbonus2 bSubEle,Ele_Fire,10;\nbonus2 bSubEle,Ele_Wind,10;"
+},
+{
+"items": [
+"Valkyrie_Armor",
+"Valkyrie_Shoes",
+"Valkyrie_Manteau",
+"Valkyrie_Helm"
+],
+"script": "bonus bAllStats,1;"
+},
+{
+"items": [
+"Munak_Card",
+"Bon_Gun_Card",
+"Hyegun_Card"
+],
+"script": "bonus bAllStats,1;"
+},
+{
+"items": [
+"Dress_Of_Angel",
+"Angeling_Hairpin"
+],
+"script": "bonus bLuk,6;\nbonus bFlee,5;\nbonus bInt,2;"
+},
+{
+"items": [
+"Freyja_Overcoat",
+"Freyja_Boots",
+"Freyja_Cape",
+"Freyja_Crown"
+],
+"script": "bonus2 bSubRace,RC_DemiHuman,10;\nbonus2 bSubRace,RC_Player_Human,10;\nbonus bMaxHPrate,20;\nbonus2 bResEff,Eff_Freeze,10000;\nskill \"WZ_FROSTNOVA\",10;"
+},
+{
+"items": [
+"Diabolus_Robe",
+"Diabolus_Ring"
+],
+"script": "bonus2 bAddClass,Class_All,3;\nbonus bMatkRate,3;"
+},
+{
+"items": [
+"Diabolus_Armor",
+"Diabolus_Ring"
+],
+"script": "bonus2 bAddClass,Class_All,3;\nbonus bMatkRate,3;"
+},
+{
+"items": [
+"Assaulter_Plate",
+"Battle_Greave",
+"Commander_Manteau"
+],
+"script": "bonus2 bSubRace,RC_All,-300;\nbonus2 bSubRace,RC_DemiHuman,300;\nbonus2 bSubRace,RC_Player_Human,300;\nbonus bVit,3;\nbonus bMaxHPRate,12;\nbonus bHealpower2,10;\nbonus bAddItemHealRate,10;\nautobonus2 \"{ bonus2 bHPRegenRate,600,1000; }\",5,10000,BF_WEAPON,\"{ specialeffect2 EF_HEAL; }\";"
+},
+{
+"items": [
+"Elite_Engineer_Armor",
+"Battle_Greave",
+"Commander_Manteau"
+],
+"script": "bonus2 bSubRace,RC_All,-300;\nbonus2 bSubRace,RC_DemiHuman,300;\nbonus2 bSubRace,RC_Player_Human,300;\nbonus bStr,3;\nbonus bMaxHPRate,12;\nbonus2 bSkillAtk,\"MC_MAMMONITE\",20;\nbonus2 bSkillHeal,\"AM_POTIONPITCHER\",10;\nbonus2 bSkillHeal2,\"AM_POTIONPITCHER\",10;\nbonus2 bSkillHeal2,\"AL_HEAL\",10;\nbonus bUnbreakableArmor;"
+},
+{
+"items": [
+"Assassin_Robe",
+"Battle_Greave",
+"Commander_Manteau"
+],
+"script": "bonus2 bSubRace,RC_All,-300;\nbonus2 bSubRace,RC_DemiHuman,300;\nbonus2 bSubRace,RC_Player_Human,300;\nbonus bAgi,3;\nbonus bMaxHPRate,12;\nbonus bCritical,5;\nbonus bAspdRate,5;\nautobonus \"{ bonus2 bHPRegenRate,300,1000; }\",10,10000,BF_WEAPON,\"{ specialeffect2 EF_HEAL; }\";"
+},
+{
+"items": [
+"Warlock_Battle_Robe",
+"Combat_Boots",
+"Commander_Manteau_"
+],
+"script": "bonus2 bSubRace,RC_All,-300;\nbonus2 bSubRace,RC_DemiHuman,300;\nbonus2 bSubRace,RC_Player_Human,300;\nbonus bInt,3;\nbonus bMaxHPRate,12;\nbonus2 bResEff,Eff_Stun,2000;\nautobonus2 \"{ bonus bDefEle,Ele_Ghost; }\",30,10000,BF_WEAPON,\"{ specialeffect2 EF_ENERGYCOAT; }\";"
+},
+{
+"items": [
+"Medic_Robe",
+"Combat_Boots",
+"Commander_Manteau_"
+],
+"script": "bonus2 bSubRace,RC_All,-300;\nbonus2 bSubRace,RC_DemiHuman,300;\nbonus2 bSubRace,RC_Player_Human,300;\nbonus bInt,3;\nbonus bMaxHPRate,12;\nbonus2 bCastrate,\"AL_HOLYLIGHT\",-50;\nbonus bHealPower,6;\nautobonus2 \"{ bonus bDefEle,Ele_Ghost; }\",30,10000,BF_WEAPON,\"{ specialeffect2 EF_ENERGYCOAT; }\";"
+},
+{
+"items": [
+"Elite_Archer_Suit",
+"Combat_Boots",
+"Commander_Manteau_"
+],
+"script": "bonus2 bSubRace,RC_All,-300;\nbonus2 bSubRace,RC_DemiHuman,300;\nbonus2 bSubRace,RC_Player_Human,300;\nbonus bDex,3;\nbonus bMaxHPRate,12;\nbonus bLongAtkDef,10;\nbonus bDelayRate,-25;"
+},
+{
+"items": [
+"Elite_Shooter_Suit",
+"Battle_Boots",
+"Sheriff_Manteau"
+],
+"script": "bonus2 bSubRace,RC_All,-300;\nbonus2 bSubRace,RC_DemiHuman,300;\nbonus2 bSubRace,RC_Player_Human,300;\nbonus bDex,3;\nbonus bMaxHPRate,12;\nbonus bLongAtkDef,10;\nbonus bDelayRate,-25;"
+},
+{
+"items": [
+"Sprint_Mail",
+"Sprint_Shoes",
+"Sprint_Ring"
+],
+"script": "bonus bMaxHPrate,7;\nbonus bMaxSPrate,7;\nbonus bCastrate,-3;\nbonus bDelayrate,-15;"
+},
+{
+"items": [
+"Improved_Tights",
+"Linen_Glove"
+],
+"script": "bonus bFlee2,5;"
+},
+{
+"items": [
+"Krieger_Suit1",
+"Krieger_Shoes1",
+"Krieger_Muffler1"
+],
+"script": "bonus2 bAddClass,Class_All,5;\nbonus bMatkRate,5;\nbonus2 bResEff,Eff_Freeze,10000;\nbonus2 bSkillHeal2,\"AM_POTIONPITCHER\",3;\nbonus2 bSkillHeal2,\"AL_HEAL\",3;\nbonus2 bSkillHeal2,\"PR_SANCTUARY\",3;"
+},
+{
+"items": [
+"Dragon_Vest",
+"Dragon_Manteau"
+],
+"script": "bonus bAgi,5;\nbonus bFlee,15;"
+},
+{
+"items": [
+"Cuffs",
+"Bloody_Iron_Ball"
+],
+"script": "bonus bBaseAtk,50;\nbonus2 bAddDefMonster,1196,20;\nbonus2 bAddDefMonster,1197,20;"
+},
+{
+"items": [
+"Tidal_Shoes",
+"Wool_Scarf"
+],
+"script": "bonus bHPrecovRate,5;\nbonus bMaxHPrate,10;"
+},
+{
+"items": [
+"Black_Leather_Boots",
+"Rider_Insignia"
+],
+"script": "bonus bFlee,10;"
+},
+{
+"items": [
+"Black_Leather_Boots",
+"Rider_Insignia_"
+],
+"script": "bonus bFlee,10;"
+},
+{
+"items": [
+"Black_Leather_Boots",
+"Rider_Insignia_M"
+],
+"script": "bonus bFlee,10;"
+},
+{
+"items": [
+"Black_Leather_Boots_",
+"Rider_Insignia"
+],
+"script": "bonus bFlee,10;"
+},
+{
+"items": [
+"Black_Leather_Boots_",
+"Rider_Insignia_"
+],
+"script": "bonus bFlee,10;"
+},
+{
+"items": [
+"Black_Leather_Boots_",
+"Rider_Insignia_M"
+],
+"script": "bonus bFlee,10;"
+},
+{
+"items": [
+"Diabolus_Boots",
+"Diabolus_Manteau"
+],
+"script": "bonus bMaxHPRate,6;"
+},
+{
+"items": [
+"Beach_Sandal",
+"Beach_Manteau"
+],
+"script": "bonus bFlee,5;"
+},
+{
+"items": [
+"Morpheus's_Shawl",
+"Morpheus's_Ring",
+"Morpheus's_Armlet",
+"Morpheus's_Hood"
+],
+"script": "bonus bInt,5;\nbonus bMdef,11;\nbonus bMaxSPrate,20;\nbonus bNoCastCancel;\nbonus bCastrate,25;"
+},
+{
+"items": [
+"Morrigane's_Manteau",
+"Morrigane's_Belt",
+"Morrigane's_Pendant",
+"Morrigane's_Helm"
+],
+"script": "bonus bStr,2;\nbonus bLuk,9;\nbonus bCritical,13;\nbonus bBaseAtk,18;\nbonus bFlee2,13;"
+},
+{
+"items": [
+"Clip",
+"Spiritual_Ring"
+],
+"script": "bonus2 bSkillAtk,\"AL_HEAL\",50;\nbonus2 bSkillAtk,\"PR_MAGNUS\",30;\nbonus bSPrecovRate,9;"
+},
+{
+"items": [
+"Clip",
+"Spiritual_Ring_C"
+],
+"script": "bonus2 bSkillAtk,\"AL_HEAL\",50;\nbonus2 bSkillAtk,\"PR_MAGNUS\",30;\nbonus bSPrecovRate,9;"
+},
+{
+"items": [
+"Clip",
+"Spiritual_Ring_M"
+],
+"script": "bonus2 bSkillAtk,\"AL_HEAL\",50;\nbonus2 bSkillAtk,\"PR_MAGNUS\",30;\nbonus bSPrecovRate,9;"
+},
+{
+"items": [
+"Rosary",
+"Spiritual_Ring"
+],
+"script": "bonus2 bSkillAtk,\"AL_HEAL\",50;\nbonus2 bSkillAtk,\"PR_MAGNUS\",30;\nbonus bSPrecovRate,9;"
+},
+{
+"items": [
+"Rosary",
+"Spiritual_Ring_C"
+],
+"script": "bonus2 bSkillAtk,\"AL_HEAL\",50;\nbonus2 bSkillAtk,\"PR_MAGNUS\",30;\nbonus bSPrecovRate,9;"
+},
+{
+"items": [
+"Rosary",
+"Spiritual_Ring_M"
+],
+"script": "bonus2 bSkillAtk,\"AL_HEAL\",50;\nbonus2 bSkillAtk,\"PR_MAGNUS\",30;\nbonus bSPrecovRate,9;"
+},
+{
+"items": [
+"Rosary_",
+"Spiritual_Ring"
+],
+"script": "bonus2 bSkillAtk,\"AL_HEAL\",50;\nbonus2 bSkillAtk,\"PR_MAGNUS\",30;\nbonus bSPrecovRate,9;"
+},
+{
+"items": [
+"Rosary_",
+"Spiritual_Ring_C"
+],
+"script": "bonus2 bSkillAtk,\"AL_HEAL\",50;\nbonus2 bSkillAtk,\"PR_MAGNUS\",30;\nbonus bSPrecovRate,9;"
+},
+{
+"items": [
+"Rosary_",
+"Spiritual_Ring_M"
+],
+"script": "bonus2 bSkillAtk,\"AL_HEAL\",50;\nbonus2 bSkillAtk,\"PR_MAGNUS\",30;\nbonus bSPrecovRate,9;"
+},
+{
+"items": [
+"Ring_Of_Rogue",
+"Cold_Heart"
+],
+"script": "bonus2 bAddSize,Size_Medium,8;\nbonus bAspdRate,getequiprefinerycnt(EQI_HAND_R)/2;"
+},
+{
+"items": [
+"Ring_Of_Rogue",
+"Black_Cat"
+],
+"script": "bonus2 bAddSize,Size_Large,8;\nbonus bHit,getequiprefinerycnt(EQI_HAND_R)/2;\nbonus bCastrate,-getequiprefinerycnt(EQI_HAND_R)/2;"
+},
+{
+"items": [
+"Ring_Of_Flame_Lord",
+"Ring_Of_Resonance"
+],
+"script": "bonus4 bAutoSpell,\"MO_EXTREMITYFIST\",1,3,1;\nbonus3 bAutoSpell,\"PR_LEXAETERNA\",1,20;\nbonus3 bAutoSpell,\"AS_SONICBLOW\",5,50;\nbonus3 bAutoSpell,\"MO_INVESTIGATE\",5,20;\nbonus3 bAutoSpell,\"ASC_METEORASSAULT\",2,50;"
+},
+{
+"items": [
+"Medal_Swordman",
+"Krieger_Ring1"
+],
+"script": "bonus2 bAddClass,Class_All,5;\nbonus bMatkRate,3;\nbonus bHealPower,5;"
+},
+{
+"items": [
+"Medal_Thief",
+"Krieger_Ring1"
+],
+"script": "bonus2 bAddClass,Class_All,5;\nbonus bMatkRate,3;\nbonus bHealPower,5;"
+},
+{
+"items": [
+"Medal_Acolyte",
+"Krieger_Ring1"
+],
+"script": "bonus2 bAddClass,Class_All,5;\nbonus bMatkRate,3;\nbonus bHealPower,5;"
+},
+{
+"items": [
+"Medal_Mage",
+"Krieger_Ring1"
+],
+"script": "bonus2 bAddClass,Class_All,5;\nbonus bMatkRate,3;\nbonus bHealPower,5;"
+},
+{
+"items": [
+"Medal_Archer",
+"Krieger_Ring1"
+],
+"script": "bonus2 bAddClass,Class_All,5;\nbonus bMatkRate,3;\nbonus bHealPower,5;"
+},
+{
+"items": [
+"Medal_Merchant",
+"Krieger_Ring1"
+],
+"script": "bonus2 bAddClass,Class_All,5;\nbonus bMatkRate,3;\nbonus bHealPower,5;"
+},
+{
+"items": [
+"Medal_Gunner",
+"Krieger_Ring1"
+],
+"script": "bonus2 bAddClass,Class_All,5;\nbonus bMatkRate,3;\nbonus bHealPower,5;"
+},
+{
+"items": [
+"Icarus_Wing",
+"Bowman_Scarf"
+],
+"script": "bonus bUseSPrate,-25;"
+},
+{
+"items": [
+"Shaman_Ring",
+"Shaman_Earing",
+"Shaman's_Hair_Ornament"
+],
+"script": "bonus bMaxHP,300;\nbonus bMatkRate,5;\nbonus2 bSubEle,Ele_Neutral,5;"
+},
+{
+"items": [
+"Dark_Knight_Belt",
+"Dark_Knight_Glove",
+"Dark_Knight_Mask"
+],
+"script": "bonus bMatkRate,10;\nbonus bInt,5;\nbonus2 bSubRace,RC_Angel,10;"
+},
+{
+"items": [
+"Dark_Knight_Belt",
+"Dark_Knight_Glove",
+"Dark_Knight_MaskB"
+],
+"script": "bonus bMatkRate,10;\nbonus bInt,5;\nbonus2 bSubRace,RC_Angel,10;"
+},
+{
+"items": [
+"Poring_Card",
+"Mastering_Card"
+],
+"script": "bonus bFlee,18;"
+},
+{
+"items": [
+"Lunatic_Card",
+"Eclipse_Card"
+],
+"script": "bonus bFlee,18;"
+},
+{
+"items": [
+"Chonchon_Card",
+"Dragon_Fly_Card"
+],
+"script": "bonus bFlee,18;"
+},
+{
+"items": [
+"Roda_Frog_Card",
+"Toad_Card"
+],
+"script": "bonus bFlee,18;"
+},
+{
+"items": [
+"Rocker_Card",
+"Vocal_Card"
+],
+"script": "bonus bFlee,18;"
+},
+{
+"items": [
+"Wolf_Card",
+"Vagabond_Wolf_Card"
+],
+"script": "bonus bFlee,18;"
+},
+{
+"items": [
+"Skeleton_Card",
+"Skel_Prisoner_Card"
+],
+"script": "bonus2 bAddEffWhenHit,Eff_Sleep,600;"
+},
+{
+"items": [
+"Tarou_Card",
+"Cramp_Card"
+],
+"script": "bonus bStr,3;"
+},
+{
+"items": [
+"Pecopeco_Card",
+"Grand_Peco_Card"
+],
+"script": "bonus bDef,3;\nbonus bVit,3;"
+},
+{
+"items": [
+"Muka_Card",
+"Raggler_Card",
+"Baby_Leopard_Card",
+"Zipper_Bear_Card",
+"Mole_Card"
+],
+"script": "bonus bStr,4;\nbonus bMaxHPrate,7;\nbonus bMaxSPrate,7;\nbonus2 bSkillAtk,\"MC_MAMMONITE\",20;\nbonus bSPDrainValue,1;\nif (BaseJob == Job_Alchemist) {\n   bonus3 bAutoSpell,\"BS_ADRENALINE\",1,10;\n   bonus2 bAddMonsterDropItem,7139,3;\n   bonus2 bAddMonsterDropItem,905,10;\n}"
+},
+{
+"items": [
+"Stainer_Card",
+"Wander_Man_Card",
+"Shinobi_Card",
+"Wild_Rose_Card",
+"Whikebain_Card"
+],
+"script": "bonus bStr,6;\nbonus bAgi,4;\nbonus2 bSkillAtk,\"RG_BACKSTAP\",10;\nif (getskilllv(\"RG_STRIPARMOR\") == 5)\n   bonus3 bAutoSpell,\"RG_STRIPARMOR\",5,50;\n   if (BaseJob == Job_Rogue) {\n      bonus bUseSPrate,-20;\n      bonus3 bAutoSpell,\"RG_INTIMIDATE\",1,-20;\n   }"
+},
+{
+"items": [
+"BigFoot_Card",
+"Grizzly_Card"
+],
+"script": "bonus2 bAddEffWhenHit,Eff_Blind,600;"
+},
+{
+"items": [
+"Mummy_Card",
+"Ancient_Mummy_Card"
+],
+"script": "bonus bPerfectHitAddRate,20;"
+},
+{
+"items": [
+"Nightmare_Card",
+"Nightmare_Terror_Card"
+],
+"script": "bonus2 bAddEffWhenHit,Eff_Curse,600;"
+},
+{
+"items": [
+"Crab_Card",
+"Aster_Card",
+"Shellfish_Card"
+],
+"script": "bonus3 bAddMonsterDropItem,544,RC_Fish,3000;\nbonus2 bAddEle,Ele_Water,30;"
+},
+{
+"items": [
+"Dark_Lord_Card",
+"Dark_Illusion_Card"
+],
+"script": "bonus bMaxHPrate,20;\nbonus bMaxSPrate,20;\nbonus bCastrate,-10;"
+},
+{
+"items": [
+"The_Paper_Card",
+"Wander_Man_Card",
+"Shinobi_Card",
+"Wild_Rose_Card",
+"Dancing_Dragon_Card"
+],
+"script": "bonus bAgi,5;\nbonus bStr,5;\nbonus bAspdRate,5;\nbonus bSpeedRate,25;\nbonus bSPDrainValue,1;\nif (BaseClass == Job_Thief)\n   bonus bNoGemStone;"
+},
+{
+"items": [
+"Dragon_Tail_Card",
+"Merman_Card",
+"Anolian_Card",
+"Alligator_Card",
+"Cruiser_Card"
+],
+"script": "bonus bAgi,5;\nbonus bDex,3;\nbonus bLongAtkRate,20;\nbonus bPerfectHitAddRate,20;\nif (BaseClass == Job_Archer) {\n   bonus2 bExpAddRace,RC_Brute,5;\n   bonus2 bComaRace,RC_Brute,100;\n   bonus2 bComaRace,RC_Player_Doram,100;\n}"
+},
+{
+"items": [
+"Dragon_Tail_Card",
+"Anolian_Card",
+"Alligator_Card",
+"Cruiser_Card",
+"Ferus__Card"
+],
+"script": "bonus bDex,5;\nbonus2 bSkillAtk,\"CG_ARROWVULCAN\",5;\nbonus2 bSkillAtk,\"DC_THROWARROW\",10;\nbonus2 bSkillAtk,\"BA_MUSICALSTRIKE\",10;\nif (BaseJob == Job_Bard || BaseJob == Job_Dancer)\n   bonus3 bAutoSpellWhenHit,\"CG_TAROTCARD\",2,50;"
+},
+{
+"items": [
+"Rideword_Card",
+"Live_Peach_Tree_Card",
+"Geographer_Card",
+"Cookie_Card",
+"Fur_Seal_Card"
+],
+"script": "bonus bVit,10;\nbonus bCastrate,-10;\nbonus bUseSPRate,-10;\nif (BaseClass == Job_Acolyte) {\n   bonus2 bExpAddRace,RC_Undead,5;\n   bonus2 bExpAddRace,RC_Demon,5;\n   bonus2 bSubRace,RC_Undead,30;\n   bonus2 bSubRace,RC_Demon,30;\n}"
+},
+{
+"items": [
+"Rideword_Card",
+"Cookie_Card",
+"Fur_Seal_Card",
+"Waste_Stove_Card"
+],
+"script": "bonus bStr,3;\nbonus bMaxSP,80;\nbonus bBaseAtk,25;\nbonus3 bAutoSpell,\"AL_CRUCIS\",5,10;\nbonus2 bSkillAtk,\"MO_EXTREMITYFIST\",10;\nif (BaseJob == Job_Monk) {\n   bonus bUseSPrate,-10;\n   bonus bNoCastCancel;\n}"
+},
+{
+"items": [
+"Raggler_Card",
+"Mystcase_Card",
+"Baby_Leopard_Card",
+"Zipper_Bear_Card",
+"Hylozoist_Card"
+],
+"script": "bonus bLuk,10;\nbonus bSPDrainValue,2;\nbonus2 bSkillAtk,\"MC_MAMMONITE\",20;\nif (BaseClass == Job_Merchant) {\n   bonus2 bAddMonsterDropItem,617,5;\n   bonus bMagicDamageReturn,20;\n}"
+},
+{
+"items": [
+"Loli_Ruri_Card",
+"Miyabi_Ningyo_Card",
+"Wicked_Nymph_Card",
+"Parasite_Card",
+"Harpy_Card",
+"Blood_Butterfly_Card"
+],
+"script": "bonus bMaxHP,500;\nbonus bDef,5;\nbonus bMdef,5;\nbonus2 bSkillAtk,\"MG_COLDBOLT\",10;\nbonus2 bSkillAtk,\"MG_FIREBOLT\",10;\nbonus2 bSkillAtk,\"MG_LIGHTNINGBOLT\",10;\nif (BaseClass == Job_Mage) {\n   bonus bMatkRate,3;\n   bonus bCastrate,-15;\n}"
+},
+{
+"items": [
+"Lude_Card",
+"Quve_Card"
+],
+"script": "bonus bMaxHP,300;\nbonus bMaxSP,60;"
+},
+{
+"items": [
+"Miyabi_Ningyo_Card",
+"Wicked_Nymph_Card",
+"Harpy_Card",
+"Blood_Butterfly_Card",
+"Novus__Card"
+],
+"script": "bonus bInt,3;\nbonus2 bSkillAtk,\"WZ_HEAVENDRIVE\",10;\nbonus2 bSkillAtk,\"MG_THUNDERSTORM\",10;\nif (BaseJob == Job_Sage) {\n   bonus bMagicDamageReturn,20;\n   bonus2 bAddMonsterDropItem,716,100;\n   bonus2 bAddMonsterDropItem,715,100;\n   bonus bCastrate,-20;\n}"
+},
+{
+"items": [
+"Succubus_Card",
+"Incubus_Card"
+],
+"script": "bonus bHPrecovRate,30;\nbonus bSPrecovRate,30;\nbonus bVit,4;\nbonus bInt,4;"
+},
+{
+"items": [
+"Solider_Card",
+"Assulter_Card",
+"Permeter_Card",
+"Freezer_Card",
+"Heater_Card"
+],
+"script": "bonus bStr,10;\nbonus bMaxHPrate,20;\nbonus bHPrecovRate,50;\nbonus3 bAutoSpell,\"BS_WEAPONPERFECT\",1,3;\nbonus2 bAddMonsterDropItem,501,500;\nif (BaseClass == Job_Swordman)\n   bonus2 bAddItemGroupHealRate,IG_Potion,50;"
+},
+{
+"items": [
+"C_Tower_Manager_Card",
+"Alarm_Card",
+"Clock_Card",
+"Punk_Card"
+],
+"script": "bonus bDef,3;\nbonus bMdef,3;"
+},
+{
+"items": [
+"Owl_Duke_Card",
+"Owl_Baron_Card"
+],
+"script": "bonus3 bAutoSpell,\"MG_LIGHTNINGBOLT\",5,20;"
+},
+{
+"items": [
+"Injustice_Card",
+"Zherlthsh_Card"
+],
+"script": "bonus bBaseAtk,20;\nbonus bLuk,3;"
+},
+{
+"items": [
+"Permeter_Card",
+"Freezer_Card",
+"Heater_Card",
+"Archdam_Card"
+],
+"script": "bonus bInt,1;\nbonus bStr,1;\nbonus bDef,2;\nbonus bSPrecovRate,10;\nbonus2 bSkillAtk,\"PA_SHIELDCHAIN\",10;\nbonus2 bSkillAtk,\"PA_SACRIFICE\",10;\nbonus bCastrate,-10;\nif (BaseJob == Job_Crusader)\n   bonus bDefEle,Ele_Holy;"
+},
+{
+"items": [
+"Garm_Baby_Card",
+"Garm_Card"
+],
+"script": "bonus3 bAutoSpell,\"MG_FROSTDIVER\",3,250;"
+},
+{
+"items": [
+"Zombie_Slaughter_Card",
+"Ragged_Zombie_Card"
+],
+"script": "bonus2 bSPGainRace,RC_DemiHuman,2;\nbonus2 bSPGainRace,RC_Player_Human,2;"
+},
+{
+"items": [
+"Blush",
+"Necktie"
+],
+"script": "bonus bAspdRate,3;\nbonus bCastrate,3;"
+},
+{
+"items": [
+"Ear_Of_Devil's_Wing",
+"Darkness_Helm_J"
+],
+"script": "bonus bStr,1;\nbonus bAtkRate,5;"
+},
+{
+"items": [
+"Ear_Of_Angel's_Wing",
+"Darkness_Helm_J"
+],
+"script": "bonus bStr,1;\nbonus bAspdRate,2;"
+},
+{
+"items": [
+"Alarm_Mask",
+"Wit_Pumpkin_Hat"
+],
+"script": "bonus2 bAddMonsterDropItem,12192,1;\nbonus2 bAddMonsterDropItem,538,1;\nbonus2 bAddItemHealRate,12192,100;\nbonus2 bAddItemHealRate,538,100;"
+},
+{
+"items": [
+"Hahoe_Mask",
+"Wit_Pumpkin_Hat"
+],
+"script": "bonus bAspdRate,5;\nautobonus \"{ bonus bAtk,50; }\",5,10000,0,\"{ specialeffect2 EF_POTION_BERSERK; }\";"
+},
+{
+"items": [
+"Pecopeco_Wing_Ears",
+"Darkness_Helm_J"
+],
+"script": "bonus bAgi,1;\nbonus bFlee,3;"
+},
+{
+"items": [
+"Black_Glasses",
+"Darkness_Helm_J"
+],
+"script": "bonus bInt,1;\nbonus bMatkRate,2;"
+},
+{
+"items": [
+"Twilight_Desert",
+"Sandstorm"
+],
+"script": "bonus bMaxSP,20;\nbonus bMaxHPRate,5;\nbonus bHit,10;\nbonus2 bAddSize,Size_Large,30;\nautobonus \"{ bonus bAspdRate,100; }\",1,7000,BF_WEAPON,\"{ specialeffect2 EF_POTION_BERSERK; }\";"
+}
+]

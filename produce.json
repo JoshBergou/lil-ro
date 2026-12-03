@@ -1,0 +1,3431 @@
+{
+ "pharmacy": [
+  {
+   "gives": "Red_Potion",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Red_Herb",
+     1
+    ],
+    [
+     "Empty_Potion",
+     1
+    ]
+   ],
+   "keep": [
+    "Normal_Potion_Book"
+   ]
+  },
+  {
+   "gives": "Yellow_Potion",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Yellow_Herb",
+     1
+    ],
+    [
+     "Empty_Potion",
+     1
+    ]
+   ],
+   "keep": [
+    "Normal_Potion_Book"
+   ]
+  },
+  {
+   "gives": "White_Potion",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "White_Herb",
+     1
+    ],
+    [
+     "Empty_Potion",
+     1
+    ]
+   ],
+   "keep": [
+    "Normal_Potion_Book"
+   ]
+  },
+  {
+   "gives": "Blue_Potion",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Blue_Herb",
+     1
+    ],
+    [
+     "Scell",
+     1
+    ],
+    [
+     "Empty_Potion",
+     1
+    ]
+   ],
+   "keep": [
+    "Normal_Potion_Book"
+   ]
+  },
+  {
+   "gives": "Red_Slim_Potion",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Red_Potion",
+     1
+    ],
+    [
+     "Empty_Cylinder",
+     1
+    ],
+    [
+     "Cactus_Needle",
+     1
+    ]
+   ],
+   "keep": [
+    "Slim_Potion_Create_Book"
+   ]
+  },
+  {
+   "gives": "Yellow_Slim_Potion",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Yellow_Potion",
+     1
+    ],
+    [
+     "Empty_Cylinder",
+     1
+    ],
+    [
+     "Moustache_Of_Mole",
+     1
+    ]
+   ],
+   "keep": [
+    "Slim_Potion_Create_Book"
+   ]
+  },
+  {
+   "gives": "White_Slim_Potion",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "White_Potion",
+     1
+    ],
+    [
+     "Empty_Cylinder",
+     1
+    ],
+    [
+     "Starsand_Of_Witch",
+     1
+    ]
+   ],
+   "keep": [
+    "Slim_Potion_Create_Book"
+   ]
+  },
+  {
+   "gives": "Holy_Water",
+   "level": 0,
+   "skill": "AL_HOLYWATER",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Empty_Bottle",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Poison_Bottle",
+   "level": 0,
+   "skill": "ASC_CDP",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Posionous_Canine",
+     1
+    ],
+    [
+     "Cactus_Needle",
+     1
+    ],
+    [
+     "Bee_Sting",
+     1
+    ],
+    [
+     "Poison_Spore",
+     1
+    ],
+    [
+     "Karvodailnirol",
+     1
+    ],
+    [
+     "Berserk_Potion",
+     1
+    ],
+    [
+     "Empty_Bottle",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Fire_Bottle",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Alchol",
+     1
+    ],
+    [
+     "Transparent_Cloth",
+     1
+    ],
+    [
+     "Empty_Bottle",
+     1
+    ]
+   ],
+   "keep": [
+    "FireBottle_Create_Book"
+   ]
+  },
+  {
+   "gives": "Acid_Bottle",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Empty_Bottle",
+     1
+    ],
+    [
+     "Immortal_Heart",
+     1
+    ]
+   ],
+   "keep": [
+    "Acid_Create_Book"
+   ]
+  },
+  {
+   "gives": "MenEater_Plant_Bottle",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Empty_Bottle",
+     1
+    ],
+    [
+     "Blossom_Of_Maneater",
+     2
+    ]
+   ],
+   "keep": [
+    "Plant_Create_Book"
+   ]
+  },
+  {
+   "gives": "Mini_Bottle",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Empty_Bottle",
+     1
+    ],
+    [
+     "Tendon",
+     1
+    ],
+    [
+     "Detonator",
+     1
+    ]
+   ],
+   "keep": [
+    "Mine_Create_Book"
+   ]
+  },
+  {
+   "gives": "Coating_Bottle",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Alchol",
+     1
+    ],
+    [
+     "Heart_Of_Mermaid",
+     1
+    ],
+    [
+     "Tooth_Of_",
+     1
+    ],
+    [
+     "Empty_Bottle",
+     1
+    ]
+   ],
+   "keep": [
+    "Coating_Create_Book"
+   ]
+  },
+  {
+   "gives": "Resist_Fire",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Lizard_Scruff",
+     2
+    ],
+    [
+     "Red_Gemstone",
+     1
+    ],
+    [
+     "Empty_Potion",
+     1
+    ]
+   ],
+   "keep": [
+    "Elemental_Potion_Book"
+   ]
+  },
+  {
+   "gives": "Resist_Water",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Heart_Of_Mermaid",
+     3
+    ],
+    [
+     "Blue_Gemstone",
+     1
+    ],
+    [
+     "Empty_Potion",
+     1
+    ]
+   ],
+   "keep": [
+    "Elemental_Potion_Book"
+   ]
+  },
+  {
+   "gives": "Resist_Earth",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Large_Jellopy",
+     2
+    ],
+    [
+     "Yellow_Gemstone",
+     1
+    ],
+    [
+     "Empty_Potion",
+     1
+    ]
+   ],
+   "keep": [
+    "Elemental_Potion_Book"
+   ]
+  },
+  {
+   "gives": "Resist_Wind",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Moth_Dust",
+     3
+    ],
+    [
+     "Blue_Gemstone",
+     1
+    ],
+    [
+     "Empty_Potion",
+     1
+    ]
+   ],
+   "keep": [
+    "Elemental_Potion_Book"
+   ]
+  },
+  {
+   "gives": "Anodyne",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Ment",
+     1
+    ],
+    [
+     "Alchol",
+     1
+    ],
+    [
+     "Empty_Bottle",
+     1
+    ]
+   ],
+   "keep": [
+    "Normal_Potion_Book"
+   ]
+  },
+  {
+   "gives": "Aloebera",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Aloe",
+     1
+    ],
+    [
+     "Honey",
+     1
+    ],
+    [
+     "Empty_Bottle",
+     1
+    ]
+   ],
+   "keep": [
+    "Normal_Potion_Book"
+   ]
+  },
+  {
+   "gives": "Alchol",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Empty_Bottle",
+     1
+    ],
+    [
+     "Poison_Spore",
+     5
+    ],
+    [
+     "Stem",
+     5
+    ],
+    [
+     "Empty_Cylinder",
+     1
+    ]
+   ],
+   "keep": [
+    "Alcol_Create_Book"
+   ]
+  },
+  {
+   "gives": "Germination_Breed",
+   "level": 0,
+   "skill": "AM_PHARMACY",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Seed_Of_Life",
+     1
+    ],
+    [
+     "Yggdrasilberry_Dew",
+     1
+    ],
+    [
+     "Life_Force_Pot",
+     1
+    ]
+   ],
+   "keep": [
+    "Normal_Potion_Book"
+   ]
+  }
+ ],
+ "cooking": [
+  {
+   "gives": "Str_Dish01",
+   "level": 1,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Grasshopper's_Leg",
+     5
+    ],
+    [
+     "Old_Frying_Pan",
+     1
+    ],
+    [
+     "Cooking_Oil",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook01"
+   ]
+  },
+  {
+   "gives": "Int_Dish01",
+   "level": 1,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Grape",
+     3
+    ],
+    [
+     "Red_Potion",
+     2
+    ]
+   ],
+   "keep": [
+    "Cookbook01"
+   ]
+  },
+  {
+   "gives": "Vit_Dish01",
+   "level": 1,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Nipper",
+     10
+    ],
+    [
+     "Green_Herb",
+     10
+    ],
+    [
+     "Yellow_Potion",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook01"
+   ]
+  },
+  {
+   "gives": "Agi_Dish01",
+   "level": 1,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Grain",
+     1
+    ],
+    [
+     "Spawn",
+     10
+    ],
+    [
+     "Chinese_Ink",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook01"
+   ]
+  },
+  {
+   "gives": "Dex_Dish01",
+   "level": 1,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Honey",
+     1
+    ],
+    [
+     "Grape",
+     2
+    ],
+    [
+     "Red_Potion",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook01"
+   ]
+  },
+  {
+   "gives": "Luk_Dish01",
+   "level": 1,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Yoyo_Tail",
+     5
+    ],
+    [
+     "Old_Frying_Pan",
+     1
+    ],
+    [
+     "Cooking_Oil",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook01"
+   ]
+  },
+  {
+   "gives": "Str_Dish02",
+   "level": 2,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Sticky_Webfoot",
+     20
+    ],
+    [
+     "Green_Herb",
+     10
+    ],
+    [
+     "Yellow_Herb",
+     10
+    ],
+    [
+     "Plain_Sauce",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook02"
+   ]
+  },
+  {
+   "gives": "Vit_Dish02",
+   "level": 2,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Flesh_Of_Clam",
+     10
+    ],
+    [
+     "Gill",
+     5
+    ],
+    [
+     "Fin",
+     5
+    ],
+    [
+     "Delicious_Fish",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook02"
+   ]
+  },
+  {
+   "gives": "Int_Dish02",
+   "level": 2,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Blue_Herb",
+     5
+    ],
+    [
+     "Red_Herb",
+     10
+    ],
+    [
+     "Yellow_Herb",
+     10
+    ]
+   ],
+   "keep": [
+    "Cookbook02"
+   ]
+  },
+  {
+   "gives": "Agi_Dish02",
+   "level": 2,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Grain",
+     1
+    ],
+    [
+     "Plain_Sauce",
+     1
+    ],
+    [
+     "Pumpkin_Head",
+     5
+    ],
+    [
+     "Carrot",
+     3
+    ]
+   ],
+   "keep": [
+    "Cookbook02"
+   ]
+  },
+  {
+   "gives": "Dex_Dish02",
+   "level": 2,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Cacao",
+     10
+    ],
+    [
+     "Piece_Of_Cake",
+     1
+    ],
+    [
+     "Milk",
+     1
+    ],
+    [
+     "White_Platter",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook02"
+   ]
+  },
+  {
+   "gives": "Luk_Dish02",
+   "level": 2,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Apple_Juice",
+     3
+    ],
+    [
+     "Carrot_Juice",
+     2
+    ],
+    [
+     "Grape_Juice",
+     1
+    ],
+    [
+     "Orange_Juice",
+     2
+    ]
+   ],
+   "keep": [
+    "Cookbook02"
+   ]
+  },
+  {
+   "gives": "Dex_Dish03",
+   "level": 3,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Apple",
+     5
+    ],
+    [
+     "Banana",
+     5
+    ],
+    [
+     "Orange",
+     5
+    ],
+    [
+     "Strawberry",
+     5
+    ],
+    [
+     "Yellow_Spice",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook03"
+   ]
+  },
+  {
+   "gives": "Int_Dish03",
+   "level": 3,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Honey",
+     2
+    ],
+    [
+     "White_Herb",
+     10
+    ],
+    [
+     "Yellow_Spice",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook03"
+   ]
+  },
+  {
+   "gives": "Str_Dish03",
+   "level": 3,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Meat",
+     4
+    ],
+    [
+     "Old_Frying_Pan",
+     1
+    ],
+    [
+     "Green_Herb",
+     10
+    ],
+    [
+     "Chilli",
+     5
+    ],
+    [
+     "Hot_Sauce",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook03"
+   ]
+  },
+  {
+   "gives": "Vit_Dish03",
+   "level": 3,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Flesh_Of_Clam",
+     20
+    ],
+    [
+     "Conch",
+     10
+    ],
+    [
+     "Honey",
+     1
+    ],
+    [
+     "Sweet_Sauce",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook03"
+   ]
+  },
+  {
+   "gives": "Agi_Dish03",
+   "level": 3,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Tentacle",
+     10
+    ],
+    [
+     "Cheese",
+     10
+    ],
+    [
+     "Nice_Sweet_Potato",
+     5
+    ],
+    [
+     "Sweet_Sauce",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook03"
+   ]
+  },
+  {
+   "gives": "Luk_Dish03",
+   "level": 3,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Sweet_Potato",
+     10
+    ],
+    [
+     "Nice_Sweet_Potato",
+     10
+    ],
+    [
+     "Baked_Yam",
+     1
+    ],
+    [
+     "Sweet_Sauce",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook03"
+   ]
+  },
+  {
+   "gives": "Int_Dish04",
+   "level": 4,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Strawberry",
+     10
+    ],
+    [
+     "Lemon",
+     4
+    ],
+    [
+     "Orange",
+     10
+    ],
+    [
+     "Alchol",
+     2
+    ],
+    [
+     "Grape",
+     5
+    ]
+   ],
+   "keep": [
+    "Cookbook04"
+   ]
+  },
+  {
+   "gives": "Vit_Dish04",
+   "level": 4,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Tentacle",
+     30
+    ],
+    [
+     "White_Herb",
+     10
+    ],
+    [
+     "Soft_Leaf",
+     10
+    ],
+    [
+     "Old_Frying_Pan",
+     1
+    ],
+    [
+     "Chinese_Ink",
+     20
+    ]
+   ],
+   "keep": [
+    "Cookbook04"
+   ]
+  },
+  {
+   "gives": "Str_Dish04",
+   "level": 4,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Meat",
+     5
+    ],
+    [
+     "Red_Herb",
+     3
+    ],
+    [
+     "Yellow_Herb",
+     2
+    ],
+    [
+     "Green_Herb",
+     3
+    ],
+    [
+     "Sweet_Sauce",
+     1
+    ],
+    [
+     "Lemon",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook04"
+   ]
+  },
+  {
+   "gives": "Dex_Dish04",
+   "level": 4,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Bread",
+     5
+    ],
+    [
+     "Milk",
+     15
+    ],
+    [
+     "Cheese",
+     10
+    ],
+    [
+     "Yellow_Herb",
+     10
+    ],
+    [
+     "Meat",
+     1
+    ],
+    [
+     "Sweet_Sauce",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook04"
+   ]
+  },
+  {
+   "gives": "Agi_Dish04",
+   "level": 4,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Grain",
+     3
+    ],
+    [
+     "Hot_Sauce",
+     1
+    ],
+    [
+     "Ice_Piece",
+     10
+    ],
+    [
+     "Carrot",
+     10
+    ],
+    [
+     "Pumpkin_Head",
+     10
+    ]
+   ],
+   "keep": [
+    "Cookbook04"
+   ]
+  },
+  {
+   "gives": "Luk_Dish04",
+   "level": 4,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Lip_Of_Ancient_Fish",
+     10
+    ],
+    [
+     "Raccoon_Leaf",
+     10
+    ],
+    [
+     "White_Herb",
+     10
+    ],
+    [
+     "Delicious_Fish",
+     5
+    ],
+    [
+     "Sweet_Sauce",
+     2
+    ]
+   ],
+   "keep": [
+    "Cookbook04"
+   ]
+  },
+  {
+   "gives": "Int_Dish05",
+   "level": 5,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Fruit_Of_Mastela",
+     4
+    ],
+    [
+     "Blue_Potion",
+     1
+    ],
+    [
+     "Alchol",
+     2
+    ],
+    [
+     "Lemon",
+     2
+    ],
+    [
+     "Yellow_Spice",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook05"
+   ]
+  },
+  {
+   "gives": "Str_Dish05",
+   "level": 5,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Sweet_Potato",
+     10
+    ],
+    [
+     "Honey",
+     2
+    ],
+    [
+     "Cooking_Oil",
+     1
+    ],
+    [
+     "Carrot",
+     3
+    ],
+    [
+     "Grain",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook05"
+   ]
+  },
+  {
+   "gives": "Dex_Dish05",
+   "level": 5,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Leaflet_Of_Hinal",
+     2
+    ],
+    [
+     "Leaflet_Of_Aloe",
+     3
+    ],
+    [
+     "Sharp_Leaf",
+     10
+    ],
+    [
+     "Great_Leaf",
+     6
+    ],
+    [
+     "Sweet_Sauce",
+     1
+    ],
+    [
+     "Yellow_Spice",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook05"
+   ]
+  },
+  {
+   "gives": "Agi_Dish05",
+   "level": 5,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Wing_Of_Red_Bat",
+     20
+    ],
+    [
+     "Pumpkin_Head",
+     20
+    ],
+    [
+     "Pot",
+     1
+    ],
+    [
+     "Leaflet_Of_Hinal",
+     10
+    ],
+    [
+     "Red_Herb",
+     10
+    ]
+   ],
+   "keep": [
+    "Cookbook05"
+   ]
+  },
+  {
+   "gives": "Vit_Dish05",
+   "level": 5,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Bun",
+     20
+    ],
+    [
+     "Yellow_Herb",
+     10
+    ],
+    [
+     "Hot_Sauce",
+     1
+    ],
+    [
+     "Red_Spice",
+     1
+    ],
+    [
+     "Green_Herb",
+     20
+    ]
+   ],
+   "keep": [
+    "Cookbook05"
+   ]
+  },
+  {
+   "gives": "Luk_Dish05",
+   "level": 5,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Scorpion's_Tail",
+     20
+    ],
+    [
+     "Short_Leg",
+     10
+    ],
+    [
+     "Great_Leaf",
+     10
+    ],
+    [
+     "Old_Frying_Pan",
+     2
+    ],
+    [
+     "Cooking_Oil",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook05"
+   ]
+  },
+  {
+   "gives": "Str_Dish06",
+   "level": 6,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Meat",
+     10
+    ],
+    [
+     "Honey",
+     2
+    ],
+    [
+     "Yellow_Herb",
+     1
+    ],
+    [
+     "Fruit_Of_Mastela",
+     1
+    ],
+    [
+     "Shining_Scales",
+     20
+    ]
+   ],
+   "keep": [
+    "Cookbook06"
+   ]
+  },
+  {
+   "gives": "Int_Dish06",
+   "level": 6,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Mushroom",
+     3
+    ],
+    [
+     "Grape_Juice",
+     3
+    ],
+    [
+     "Mushroom_Spore",
+     20
+    ],
+    [
+     "Alchol",
+     1
+    ],
+    [
+     "Red_Spice",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook06"
+   ]
+  },
+  {
+   "gives": "Dex_Dish06",
+   "level": 6,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Hard_Peach",
+     20
+    ],
+    [
+     "Piece_Of_Cake",
+     10
+    ],
+    [
+     "Cheese",
+     10
+    ],
+    [
+     "Milk",
+     10
+    ],
+    [
+     "Orange_Juice",
+     5
+    ],
+    [
+     "Sweet_Sauce",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook06"
+   ]
+  },
+  {
+   "gives": "Agi_Dish06",
+   "level": 6,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Chilli",
+     20
+    ],
+    [
+     "Prawn",
+     20
+    ],
+    [
+     "Sweet_Sauce",
+     1
+    ],
+    [
+     "Lemon",
+     20
+    ]
+   ],
+   "keep": [
+    "Cookbook06"
+   ]
+  },
+  {
+   "gives": "Vit_Dish06",
+   "level": 6,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Browny_Root",
+     20
+    ],
+    [
+     "Root_Of_Maneater",
+     10
+    ],
+    [
+     "Mushroom_Spore",
+     20
+    ],
+    [
+     "Mushroom",
+     1
+    ],
+    [
+     "Honey",
+     2
+    ]
+   ],
+   "keep": [
+    "Cookbook06"
+   ]
+  },
+  {
+   "gives": "Luk_Dish06",
+   "level": 6,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Reptile_Tongue",
+     5
+    ],
+    [
+     "Thin_N'_Long_Tongue",
+     5
+    ],
+    [
+     "Clover",
+     10
+    ],
+    [
+     "Starsand_Of_Witch",
+     10
+    ],
+    [
+     "Aloe",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook06"
+   ]
+  },
+  {
+   "gives": "Str_Dish07",
+   "level": 7,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Meat",
+     10
+    ],
+    [
+     "Live_Coal",
+     1
+    ],
+    [
+     "Coal",
+     2
+    ],
+    [
+     "Hot_Sauce",
+     1
+    ],
+    [
+     "Wooden_Block",
+     15
+    ],
+    [
+     "White_Herb",
+     10
+    ]
+   ],
+   "keep": [
+    "Cookbook07"
+   ]
+  },
+  {
+   "gives": "Int_Dish07",
+   "level": 7,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Royal_Jelly",
+     4
+    ],
+    [
+     "Honey",
+     2
+    ],
+    [
+     "White_Herb",
+     5
+    ],
+    [
+     "Leaflet_Of_Hinal",
+     10
+    ],
+    [
+     "Yellow_Spice",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook07"
+   ]
+  },
+  {
+   "gives": "Dex_Dish07",
+   "level": 7,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Bread",
+     10
+    ],
+    [
+     "Fruit_Of_Mastela",
+     5
+    ],
+    [
+     "Sweet_Sauce",
+     1
+    ],
+    [
+     "Ment",
+     5
+    ],
+    [
+     "Amulet",
+     5
+    ],
+    [
+     "Unripe_Apple",
+     2
+    ]
+   ],
+   "keep": [
+    "Cookbook07"
+   ]
+  },
+  {
+   "gives": "Agi_Dish07",
+   "level": 7,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Anolian_Skin",
+     10
+    ],
+    [
+     "Pumpkin_Head",
+     10
+    ],
+    [
+     "Carrot",
+     10
+    ],
+    [
+     "Leaflet_Of_Aloe",
+     10
+    ],
+    [
+     "Yellow_Herb",
+     10
+    ],
+    [
+     "Yellow_Spice",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook07"
+   ]
+  },
+  {
+   "gives": "Vit_Dish07",
+   "level": 7,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Fish_Tail",
+     10
+    ],
+    [
+     "Leaflet_Of_Aloe",
+     5
+    ],
+    [
+     "Wild_Boar's_Mane",
+     10
+    ],
+    [
+     "Delicious_Fish",
+     2
+    ],
+    [
+     "Pet_Food",
+     10
+    ],
+    [
+     "Sweet_Sauce",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook07"
+   ]
+  },
+  {
+   "gives": "Luk_Dish07",
+   "level": 7,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Scales_Shell",
+     10
+    ],
+    [
+     "Gill",
+     5
+    ],
+    [
+     "Soft_Leaf",
+     10
+    ],
+    [
+     "Meat",
+     5
+    ],
+    [
+     "Mushroom",
+     10
+    ],
+    [
+     "Flesh_Of_Clam",
+     10
+    ]
+   ],
+   "keep": [
+    "Cookbook07"
+   ]
+  },
+  {
+   "gives": "Str_Dish08",
+   "level": 8,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Bear's_Foot",
+     20
+    ],
+    [
+     "Carrot",
+     10
+    ],
+    [
+     "Pumpkin_Head",
+     10
+    ],
+    [
+     "Leaflet_Of_Aloe",
+     2
+    ],
+    [
+     "Leaflet_Of_Hinal",
+     1
+    ],
+    [
+     "Plain_Sauce",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook08"
+   ]
+  },
+  {
+   "gives": "Int_Dish08",
+   "level": 8,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Prickly_Fruit",
+     4
+    ],
+    [
+     "Leaflet_Of_Hinal",
+     10
+    ],
+    [
+     "Leaf_Of_Yggdrasil",
+     3
+    ],
+    [
+     "Leaflet_Of_Aloe",
+     10
+    ],
+    [
+     "Royal_Jelly",
+     6
+    ],
+    [
+     "Yellow_Spice",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook08"
+   ]
+  },
+  {
+   "gives": "Dex_Dish08",
+   "level": 8,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Bread",
+     10
+    ],
+    [
+     "Royal_Jelly",
+     2
+    ],
+    [
+     "Meat",
+     5
+    ],
+    [
+     "Strawberry",
+     10
+    ],
+    [
+     "Hot_Sauce",
+     1
+    ],
+    [
+     "Cheese",
+     10
+    ],
+    [
+     "Sweet_Sauce",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook08"
+   ]
+  },
+  {
+   "gives": "Agi_Dish08",
+   "level": 8,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Aloebera",
+     1
+    ],
+    [
+     "Hot_Sauce",
+     1
+    ],
+    [
+     "Meat",
+     10
+    ],
+    [
+     "Leaflet_Of_Hinal",
+     10
+    ],
+    [
+     "Pumpkin_Head",
+     10
+    ],
+    [
+     "Carrot",
+     10
+    ]
+   ],
+   "keep": [
+    "Cookbook08"
+   ]
+  },
+  {
+   "gives": "Vit_Dish08",
+   "level": 8,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Leaf_Clothes",
+     20
+    ],
+    [
+     "Meat",
+     20
+    ],
+    [
+     "Rainbow_Carrot",
+     5
+    ],
+    [
+     "Pumpkin_Head",
+     10
+    ],
+    [
+     "Plain_Sauce",
+     1
+    ],
+    [
+     "Grain",
+     2
+    ]
+   ],
+   "keep": [
+    "Cookbook08"
+   ]
+  },
+  {
+   "gives": "Luk_Dish08",
+   "level": 8,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Strawberry",
+     10
+    ],
+    [
+     "Grain",
+     5
+    ],
+    [
+     "Leaf_Clothes",
+     10
+    ],
+    [
+     "Yellow_Spice",
+     1
+    ],
+    [
+     "Red_Spice",
+     2
+    ],
+    [
+     "Plain_Sauce",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook08"
+   ]
+  },
+  {
+   "gives": "Str_Dish09",
+   "level": 9,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Tendon",
+     40
+    ],
+    [
+     "Pot",
+     1
+    ],
+    [
+     "Cheese",
+     10
+    ],
+    [
+     "Hot_Sauce",
+     1
+    ],
+    [
+     "Coal",
+     2
+    ],
+    [
+     "Green_Herb",
+     30
+    ],
+    [
+     "Chinese_Ink",
+     10
+    ]
+   ],
+   "keep": [
+    "Cookbook09"
+   ]
+  },
+  {
+   "gives": "Int_Dish09",
+   "level": 9,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Leaf_Of_Yggdrasil",
+     10
+    ],
+    [
+     "Orange",
+     10
+    ],
+    [
+     "Alchol",
+     5
+    ],
+    [
+     "Royal_Jelly",
+     4
+    ],
+    [
+     "Blue_Potion",
+     2
+    ],
+    [
+     "Yellow_Spice",
+     1
+    ],
+    [
+     "Leaflet_Of_Aloe",
+     10
+    ]
+   ],
+   "keep": [
+    "Cookbook09"
+   ]
+  },
+  {
+   "gives": "Dex_Dish09",
+   "level": 9,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Unripe_Apple",
+     5
+    ],
+    [
+     "Orange",
+     10
+    ],
+    [
+     "Strawberry",
+     10
+    ],
+    [
+     "Red_Spice",
+     1
+    ],
+    [
+     "Tropical_Banana",
+     1
+    ],
+    [
+     "Grape_Juice",
+     5
+    ],
+    [
+     "Alchol",
+     2
+    ]
+   ],
+   "keep": [
+    "Cookbook09"
+   ]
+  },
+  {
+   "gives": "Agi_Dish09",
+   "level": 9,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Meat",
+     10
+    ],
+    [
+     "Royal_Jelly",
+     5
+    ],
+    [
+     "Shoot",
+     20
+    ],
+    [
+     "Plain_Sauce",
+     4
+    ],
+    [
+     "Yellow_Herb",
+     5
+    ],
+    [
+     "White_Herb",
+     10
+    ],
+    [
+     "Red_Herb",
+     5
+    ]
+   ],
+   "keep": [
+    "Cookbook09"
+   ]
+  },
+  {
+   "gives": "Vit_Dish09",
+   "level": 9,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Dragon's_Skin",
+     10
+    ],
+    [
+     "Dragon_Train",
+     20
+    ],
+    [
+     "Leaf_Of_Yggdrasil",
+     3
+    ],
+    [
+     "Royal_Jelly",
+     6
+    ],
+    [
+     "Hot_Sauce",
+     1
+    ],
+    [
+     "Red_Spice",
+     1
+    ],
+    [
+     "Fatty_Chubby_Earthworm",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook09"
+   ]
+  },
+  {
+   "gives": "Luk_Dish09",
+   "level": 9,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Animal_Blood",
+     1
+    ],
+    [
+     "Anodyne",
+     2
+    ],
+    [
+     "Aloebera",
+     2
+    ],
+    [
+     "Alchol",
+     2
+    ],
+    [
+     "Royal_Jelly",
+     6
+    ],
+    [
+     "Red_Spice",
+     1
+    ],
+    [
+     "Apple_Juice",
+     10
+    ]
+   ],
+   "keep": [
+    "Cookbook09"
+   ]
+  },
+  {
+   "gives": "Str_Dish10",
+   "level": 10,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Thin_N'_Long_Tongue",
+     20
+    ],
+    [
+     "Pot",
+     1
+    ],
+    [
+     "Alchol",
+     1
+    ],
+    [
+     "Aloebera",
+     2
+    ],
+    [
+     "Hot_Sauce",
+     1
+    ],
+    [
+     "Royal_Jelly",
+     5
+    ],
+    [
+     "Leaf_Of_Yggdrasil",
+     10
+    ],
+    [
+     "Blue_Potion",
+     2
+    ]
+   ],
+   "keep": [
+    "Cookbook10"
+   ]
+  },
+  {
+   "gives": "Int_Dish10",
+   "level": 10,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Root_Of_Maneater",
+     10
+    ],
+    [
+     "Singing_Plant",
+     1
+    ],
+    [
+     "Leaflet_Of_Aloe",
+     5
+    ],
+    [
+     "Royal_Jelly",
+     5
+    ],
+    [
+     "Lemon",
+     5
+    ],
+    [
+     "Prickly_Fruit",
+     5
+    ],
+    [
+     "Yggdrasilberry",
+     1
+    ],
+    [
+     "Blue_Herb",
+     10
+    ]
+   ],
+   "keep": [
+    "Cookbook10"
+   ]
+  },
+  {
+   "gives": "Dex_Dish10",
+   "level": 10,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Yggdrasilberry",
+     1
+    ],
+    [
+     "Ice_Piece",
+     10
+    ],
+    [
+     "Spawns",
+     10
+    ],
+    [
+     "Royal_Jelly",
+     4
+    ],
+    [
+     "Center_Potion",
+     3
+    ],
+    [
+     "Alchol",
+     5
+    ],
+    [
+     "Prickly_Fruit",
+     2
+    ],
+    [
+     "Illusion_Flower",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook10"
+   ]
+  },
+  {
+   "gives": "Agi_Dish10",
+   "level": 10,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Scorpion's_Tail",
+     20
+    ],
+    [
+     "Scropion's_Nipper",
+     20
+    ],
+    [
+     "Aloebera",
+     2
+    ],
+    [
+     "Leaf_Of_Yggdrasil",
+     3
+    ],
+    [
+     "Bitter_Herb",
+     3
+    ],
+    [
+     "Royal_Jelly",
+     10
+    ],
+    [
+     "Hot_Sauce",
+     1
+    ],
+    [
+     "Pot",
+     1
+    ]
+   ],
+   "keep": [
+    "Cookbook10"
+   ]
+  },
+  {
+   "gives": "Vit_Dish10",
+   "level": 10,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Immortal_Heart",
+     20
+    ],
+    [
+     "Mementos",
+     10
+    ],
+    [
+     "Seed_Of_Yggdrasil",
+     1
+    ],
+    [
+     "Anodyne",
+     2
+    ],
+    [
+     "Heart_Of_Mermaid",
+     10
+    ],
+    [
+     "Hot_Sauce",
+     2
+    ],
+    [
+     "Amulet",
+     10
+    ],
+    [
+     "Bitter_Herb",
+     2
+    ]
+   ],
+   "keep": [
+    "Cookbook10"
+   ]
+  },
+  {
+   "gives": "Luk_Dish10",
+   "level": 10,
+   "skill": "",
+   "skill_lv": 0,
+   "uses": [
+    [
+     "Fox_Tail",
+     10
+    ],
+    [
+     "Four_Leaf_Clover",
+     2
+    ],
+    [
+     "Root_Of_Maneater",
+     10
+    ],
+    [
+     "Sharp_Leaf",
+     10
+    ],
+    [
+     "Leaf_Of_Yggdrasil",
+     4
+    ],
+    [
+     "Plain_Sauce",
+     1
+    ],
+    [
+     "Yellow_Spice",
+     1
+    ],
+    [
+     "Izidor",
+     2
+    ]
+   ],
+   "keep": [
+    "Cookbook10"
+   ]
+  }
+ ],
+ "converter": [
+  {
+   "gives": "Elemental_Fire",
+   "level": 0,
+   "skill": "SA_CREATECON",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Scroll",
+     1
+    ],
+    [
+     "Scorpion's_Tail",
+     3
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Elemental_Water",
+   "level": 0,
+   "skill": "SA_CREATECON",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Scroll",
+     1
+    ],
+    [
+     "Snail's_Shell",
+     3
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Elemental_Earth",
+   "level": 0,
+   "skill": "SA_CREATECON",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Scroll",
+     1
+    ],
+    [
+     "Horn",
+     3
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Elemental_Wind",
+   "level": 0,
+   "skill": "SA_CREATECON",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Scroll",
+     1
+    ],
+    [
+     "Colorful_Shell",
+     3
+    ]
+   ],
+   "keep": []
+  }
+ ],
+ "forge": [
+  {
+   "gives": "Sword",
+   "level": 1,
+   "skill": "BS_SWORD",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     2
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Falchion",
+   "level": 1,
+   "skill": "BS_SWORD",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     30
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Blade",
+   "level": 1,
+   "skill": "BS_SWORD",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     45
+    ],
+    [
+     "Tooth_Of_Bat",
+     25
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Lapier",
+   "level": 2,
+   "skill": "BS_SWORD",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     20
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Scimiter",
+   "level": 2,
+   "skill": "BS_SWORD",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     35
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Ring_Pommel_Saber",
+   "level": 2,
+   "skill": "BS_SWORD",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     40
+    ],
+    [
+     "Claw_Of_Wolves",
+     50
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Saber",
+   "level": 3,
+   "skill": "BS_SWORD",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Steel",
+     5
+    ],
+    [
+     "Oridecon",
+     8
+    ],
+    [
+     "White_Jewel",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Haedonggum",
+   "level": 3,
+   "skill": "BS_SWORD",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     8
+    ],
+    [
+     "Steel",
+     10
+    ],
+    [
+     "Golden_Jewel",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Tsurugi",
+   "level": 3,
+   "skill": "BS_SWORD",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     8
+    ],
+    [
+     "Steel",
+     15
+    ],
+    [
+     "Dark_Red_Jewel",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Flamberge",
+   "level": 3,
+   "skill": "BS_SWORD",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     16
+    ],
+    [
+     "Cardinal_Jewel_",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Knife",
+   "level": 1,
+   "skill": "BS_DAGGER",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     1
+    ],
+    [
+     "Jellopy",
+     10
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Cutter",
+   "level": 1,
+   "skill": "BS_DAGGER",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     25
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Main_Gauche",
+   "level": 1,
+   "skill": "BS_DAGGER",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     50
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Dirk",
+   "level": 2,
+   "skill": "BS_DAGGER",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     17
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Dagger",
+   "level": 2,
+   "skill": "BS_DAGGER",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     30
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Stiletto",
+   "level": 2,
+   "skill": "BS_DAGGER",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     40
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Gladius",
+   "level": 3,
+   "skill": "BS_DAGGER",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     4
+    ],
+    [
+     "Steel",
+     40
+    ],
+    [
+     "Blue_Jewel",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Damascus",
+   "level": 3,
+   "skill": "BS_DAGGER",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     4
+    ],
+    [
+     "Steel",
+     60
+    ],
+    [
+     "Bluish_Green_Jewel",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Katana",
+   "level": 1,
+   "skill": "BS_TWOHANDSWORD",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     35
+    ],
+    [
+     "Horrendous_Mouth",
+     15
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Slayer",
+   "level": 2,
+   "skill": "BS_TWOHANDSWORD",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     25
+    ],
+    [
+     "Decayed_Nail",
+     20
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Bastard_Sword",
+   "level": 2,
+   "skill": "BS_TWOHANDSWORD",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     45
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Two_Hand_Sword",
+   "level": 3,
+   "skill": "BS_TWOHANDSWORD",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     12
+    ],
+    [
+     "Steel",
+     10
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Broad_Sword",
+   "level": 3,
+   "skill": "BS_TWOHANDSWORD",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     12
+    ],
+    [
+     "Steel",
+     20
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Claymore",
+   "level": 3,
+   "skill": "BS_TWOHANDSWORD",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     16
+    ],
+    [
+     "Steel",
+     20
+    ],
+    [
+     "Crystal_Jewel___",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Axe",
+   "level": 1,
+   "skill": "BS_AXE",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     10
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Battle_Axe",
+   "level": 1,
+   "skill": "BS_AXE",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     110
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Hammer",
+   "level": 2,
+   "skill": "BS_AXE",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     30
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Buster",
+   "level": 3,
+   "skill": "BS_AXE",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     4
+    ],
+    [
+     "Steel",
+     20
+    ],
+    [
+     "Orcish_Cuspid",
+     30
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Two_Handed_Axe",
+   "level": 3,
+   "skill": "BS_AXE",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     8
+    ],
+    [
+     "Steel",
+     10
+    ],
+    [
+     "Violet_Jewel",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Club",
+   "level": 1,
+   "skill": "BS_MACE",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     3
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Mace",
+   "level": 1,
+   "skill": "BS_MACE",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     30
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Smasher",
+   "level": 2,
+   "skill": "BS_MACE",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     20
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Flail",
+   "level": 2,
+   "skill": "BS_MACE",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     33
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Chain",
+   "level": 2,
+   "skill": "BS_MACE",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     45
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Morning_Star",
+   "level": 3,
+   "skill": "BS_MACE",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Steel",
+     85
+    ],
+    [
+     "Crystal_Jewel",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Sword_Mace",
+   "level": 3,
+   "skill": "BS_MACE",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Steel",
+     100
+    ],
+    [
+     "Sharp_Scale",
+     20
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Stunner",
+   "level": 3,
+   "skill": "BS_MACE",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Steel",
+     120
+    ],
+    [
+     "Voucher_Of_Orcish_Hero",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Waghnakh",
+   "level": 1,
+   "skill": "BS_KNUCKLE",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     160
+    ],
+    [
+     "Scarlet_Jewel",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Knuckle_Duster",
+   "level": 2,
+   "skill": "BS_KNUCKLE",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     50
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Hora",
+   "level": 2,
+   "skill": "BS_KNUCKLE",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     65
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Fist",
+   "level": 3,
+   "skill": "BS_KNUCKLE",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     4
+    ],
+    [
+     "Cardinal_Jewel",
+     10
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Claw",
+   "level": 3,
+   "skill": "BS_KNUCKLE",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     8
+    ],
+    [
+     "Golden_Jewel",
+     10
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Finger",
+   "level": 3,
+   "skill": "BS_KNUCKLE",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     4
+    ],
+    [
+     "White_Jewel",
+     10
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Javelin",
+   "level": 1,
+   "skill": "BS_SPEAR",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     3
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Spear",
+   "level": 1,
+   "skill": "BS_SPEAR",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     35
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Pike",
+   "level": 1,
+   "skill": "BS_SPEAR",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     70
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Guisarme",
+   "level": 2,
+   "skill": "BS_SPEAR",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     25
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Glaive",
+   "level": 2,
+   "skill": "BS_SPEAR",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     40
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Partizan",
+   "level": 2,
+   "skill": "BS_SPEAR",
+   "skill_lv": 2,
+   "uses": [
+    [
+     "Steel",
+     55
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Trident",
+   "level": 3,
+   "skill": "BS_SPEAR",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     8
+    ],
+    [
+     "Steel",
+     10
+    ],
+    [
+     "Skyblue_Jewel",
+     5
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Halberd",
+   "level": 3,
+   "skill": "BS_SPEAR",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     12
+    ],
+    [
+     "Steel",
+     10
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Lance",
+   "level": 3,
+   "skill": "BS_SPEAR",
+   "skill_lv": 3,
+   "uses": [
+    [
+     "Oridecon",
+     12
+    ],
+    [
+     "Cardinal_Jewel",
+     3
+    ],
+    [
+     "Evil_Horn",
+     2
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Iron",
+   "level": 21,
+   "skill": "BS_IRON",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron_Ore",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Steel",
+   "level": 21,
+   "skill": "BS_STEEL",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Iron",
+     5
+    ],
+    [
+     "Coal",
+     1
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Star_Crumb",
+   "level": 21,
+   "skill": "BS_ENCHANTEDSTONE",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Sparkling_Dust",
+     10
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Flame_Heart",
+   "level": 21,
+   "skill": "BS_ENCHANTEDSTONE",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Boody_Red",
+     10
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Mistic_Frozen",
+   "level": 21,
+   "skill": "BS_ENCHANTEDSTONE",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Crystal_Blue",
+     10
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Rough_Wind",
+   "level": 21,
+   "skill": "BS_ENCHANTEDSTONE",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Wind_Of_Verdure",
+     10
+    ]
+   ],
+   "keep": []
+  },
+  {
+   "gives": "Great_Nature",
+   "level": 21,
+   "skill": "BS_ENCHANTEDSTONE",
+   "skill_lv": 1,
+   "uses": [
+    [
+     "Yellow_Live",
+     10
+    ]
+   ],
+   "keep": []
+  }
+ ]
+}

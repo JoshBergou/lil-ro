@@ -1,0 +1,742 @@
+{
+ "PORING": {
+  "tame": "Unripe_Apple",
+  "egg": "Poring_Egg",
+  "equip": "Backpack",
+  "food": "Apple_Juice",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 50,
+  "capture": 2000,
+  "loyal": {
+   "Luk": 2,
+   "Critical": 1
+  }
+ },
+ "DROPS": {
+  "tame": "Orange_Juice",
+  "egg": "Drops_Egg",
+  "equip": "Backpack",
+  "food": "Yellow_Herb",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 40,
+  "capture": 1500,
+  "loyal": {
+   "Hit": 3,
+   "Atk": 3
+  }
+ },
+ "POPORING": {
+  "tame": "Bitter_Herb",
+  "egg": "Poporing_Egg",
+  "equip": "Backpack",
+  "food": "Green_Herb",
+  "fullness": 5,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 1000,
+  "loyal": {
+   "Luk": 2
+  }
+ },
+ "LUNATIC": {
+  "tame": "Rainbow_Carrot",
+  "egg": "Lunatic_Egg",
+  "equip": "Silk_Ribbon",
+  "food": "Carrot_Juice",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 40,
+  "capture": 1500,
+  "loyal": {
+   "Critical": 2,
+   "Atk": 2
+  }
+ },
+ "PICKY": {
+  "tame": "Earthworm_The_Dude",
+  "egg": "Picky_Egg",
+  "equip": "Tiny_Egg_Shell",
+  "food": "Red_Herb",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 40,
+  "capture": 2000,
+  "loyal": {
+   "Str": 1,
+   "Atk": 5
+  }
+ },
+ "CHONCHON": {
+  "tame": "Rotten_Fish",
+  "egg": "Chonchon_Egg",
+  "equip": "Monster_Oxygen_Mask",
+  "food": "Pet_Food",
+  "fullness": 6,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 1500,
+  "loyal": {
+   "Agi": 1,
+   "Flee": 2
+  }
+ },
+ "STEEL_CHONCHON": {
+  "tame": "Lusty_Iron",
+  "egg": "Steel_Chonchon_Egg",
+  "equip": "Monster_Oxygen_Mask",
+  "food": "Iron_Ore",
+  "fullness": 5,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {
+   "Flee": 6,
+   "Agi": -1
+  }
+ },
+ "HUNTER_FLY": {
+  "tame": "Monster_Juice",
+  "egg": "Hunter_Fly_Egg",
+  "equip": "Monster_Oxygen_Mask",
+  "food": "Red_Gemstone",
+  "fullness": 5,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 500,
+  "loyal": {
+   "Flee": -5,
+   "Flee2": 2
+  }
+ },
+ "SAVAGE_BABE": {
+  "tame": "Sweet_Milk",
+  "egg": "Savage_Bebe_Egg",
+  "equip": "Green_Lace",
+  "food": "Pet_Food",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 40,
+  "capture": 1500,
+  "loyal": {
+   "Vit": 1,
+   "MaxHP": 50
+  }
+ },
+ "DESERT_WOLF_B": {
+  "tame": "Well_Dried_Bone",
+  "egg": "Baby_Desert_Wolf_Egg",
+  "equip": "Transparent_Headgear",
+  "food": "Pet_Food",
+  "fullness": 6,
+  "hungry_delay": 60,
+  "fed": 40,
+  "capture": 1000,
+  "loyal": {
+   "Int": 1,
+   "MaxSP": 50
+  }
+ },
+ "ROCKER": {
+  "tame": "Singing_Flower",
+  "egg": "Rocker_Egg",
+  "equip": "Rocker_Glasses",
+  "food": "Pet_Food",
+  "fullness": 1,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 1500,
+  "loyal": {
+   "HPrecovRate": 5,
+   "MaxHP": 25
+  }
+ },
+ "SPORE": {
+  "tame": "Dew_Laden_Moss",
+  "egg": "Spore_Egg",
+  "equip": "Bark_Shorts",
+  "food": "Pet_Food",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 1500,
+  "loyal": {
+   "Hit": 5,
+   "Atk": -2
+  }
+ },
+ "POISON_SPORE": {
+  "tame": "Deadly_Noxious_Herb",
+  "egg": "Poison_Spore_Egg",
+  "equip": "Bark_Shorts",
+  "food": "Pet_Food",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {
+   "Str": 1,
+   "Int": 1
+  }
+ },
+ "PECOPECO": {
+  "tame": "Fatty_Chubby_Earthworm",
+  "egg": "PecoPeco_Egg",
+  "equip": "Battered_Pot",
+  "food": "Pet_Food",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 1000,
+  "loyal": {
+   "MaxHP": 150,
+   "MaxSP": -10
+  }
+ },
+ "SMOKIE": {
+  "tame": "Baked_Yam",
+  "egg": "Smokie_Egg",
+  "equip": "Red_Muffler",
+  "food": "Pet_Food",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 1000,
+  "loyal": {
+   "Agi": 1,
+   "Flee2": 1
+  }
+ },
+ "YOYO": {
+  "tame": "Tropical_Banana",
+  "egg": "Yoyo_Egg",
+  "equip": "Monkey_Circlet",
+  "food": "Banana_Juice",
+  "fullness": 5,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {
+   "Critical": 3,
+   "Luk": -1
+  }
+ },
+ "ORK_WARRIOR": {
+  "tame": "Horror_Of_Tribe",
+  "egg": "Orc_Warrior_Egg",
+  "equip": "Wild_Flower",
+  "food": "Pet_Food",
+  "fullness": 5,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 500,
+  "loyal": {
+   "Atk": 10,
+   "Def": -3
+  }
+ },
+ "MUNAK": {
+  "tame": "No_Recipient",
+  "egg": "Munak_Egg",
+  "equip": "Punisher",
+  "food": "Pet_Food",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 500,
+  "loyal": {
+   "Int": 1,
+   "Def": 1
+  }
+ },
+ "DOKEBI": {
+  "tame": "Old_Broom",
+  "egg": "Dokkaebi_Egg",
+  "equip": "Wig",
+  "food": "Pet_Food",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 500,
+  "loyal": {
+   "MatkRate": 1,
+   "AtkRate": -1
+  }
+ },
+ "SOHEE": {
+  "tame": "Silver_Knife_Of_Chaste",
+  "egg": "Sohee_Egg",
+  "equip": "Golden_Bell",
+  "food": "Pet_Food",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 500,
+  "loyal": {
+   "Str": 1,
+   "Dex": 1
+  }
+ },
+ "ISIS": {
+  "tame": "Armlet_Of_Obedience",
+  "egg": "Isis_Egg",
+  "equip": "Queen's_Hair_Ornament",
+  "food": "Pet_Food",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 500,
+  "loyal": {
+   "MatkRate": -1,
+   "AtkRate": 1
+  }
+ },
+ "PETIT": {
+  "tame": "Shining_Stone",
+  "egg": "Green_Petite_Egg",
+  "equip": "Stellar_Hairpin",
+  "food": "Pet_Food",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 500,
+  "loyal": {
+   "Def": -2,
+   "Mdef": -2,
+   "AspdRate": 1
+  }
+ },
+ "DEVIRUCHI": {
+  "tame": "Contracts_In_Shadow",
+  "egg": "Deviruchi_Egg",
+  "equip": "Pacifier",
+  "food": "Shoot",
+  "fullness": 2,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 500,
+  "loyal": {
+   "MatkRate": 1,
+   "AtkRate": 1,
+   "MaxHPrate": -3,
+   "MaxSPrate": -3
+  }
+ },
+ "BAPHOMET_": {
+  "tame": "Book_Of_Devil",
+  "egg": "Bapho_Jr._Egg",
+  "equip": "Skull_Helm",
+  "food": "Honey",
+  "fullness": 2,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 200,
+  "loyal": {
+   "Def": 1,
+   "Mdef": 1
+  }
+ },
+ "BON_GUN": {
+  "tame": "Heart_Of_Her",
+  "egg": "Bongun_Egg",
+  "equip": "Sword_Of_Grave_Keeper",
+  "food": "Pet_Food",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 500,
+  "loyal": {
+   "Vit": 1
+  }
+ },
+ "ZHERLTHSH": {
+  "tame": "Prohibition_Red_Candle",
+  "egg": "Zherlthsh_Egg",
+  "equip": "",
+  "food": "Immortal_Heart",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 300,
+  "loyal": {}
+ },
+ "ALICE": {
+  "tame": "Sway_Apron",
+  "egg": "Alice_Egg",
+  "equip": "",
+  "food": "White_Potion",
+  "fullness": 2,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 800,
+  "loyal": {
+   "Mdef": 1
+  }
+ },
+ "EVENT_RICECAKE": {
+  "tame": "",
+  "egg": "Rice_Cake_Egg",
+  "equip": "",
+  "food": "Green_Herb",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 50,
+  "capture": 2000,
+  "loyal": {
+   "MaxHPrate": -1
+  }
+ },
+ "GOBLINE_XMAS": {
+  "tame": "Sweet_Candy_Striper",
+  "egg": "Santa_Goblin_Egg",
+  "equip": "",
+  "food": "Scell",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 50,
+  "capture": 2000,
+  "loyal": {
+   "MaxHP": 30
+  }
+ },
+ "CHUNG_E": {
+  "tame": "Tantanmen",
+  "egg": "Chung_E_Egg",
+  "equip": "",
+  "food": "Bun_",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 50,
+  "capture": 2000,
+  "loyal": {
+   "Def": 1
+  }
+ },
+ "ECLIPSE_P": {
+  "tame": "",
+  "egg": "Spring_Rabbit_Egg",
+  "equip": "",
+  "food": "Bok_Choy",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 50,
+  "capture": 2000,
+  "loyal": {}
+ },
+ "GOBLIN_1": {
+  "tame": "Knife_Goblin_Ring",
+  "egg": "Knife_Goblin_Egg",
+  "equip": "",
+  "food": "Green_Apple",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 50,
+  "capture": 800,
+  "loyal": {}
+ },
+ "GOBLIN_2": {
+  "tame": "Flail_Goblin_Ring",
+  "egg": "Flail_Goblin_Egg",
+  "equip": "",
+  "food": "Green_Apple",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 50,
+  "capture": 800,
+  "loyal": {}
+ },
+ "GOBLIN_4": {
+  "tame": "Hammer_Goblin_Ring",
+  "egg": "Hammer_Goblin_Egg",
+  "equip": "",
+  "food": "Green_Apple",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 50,
+  "capture": 800,
+  "loyal": {}
+ },
+ "DELETER_": {
+  "tame": "Holy_Marble",
+  "egg": "Red_Deleter_Egg",
+  "equip": "",
+  "food": "Whole_Barbecue",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 800,
+  "loyal": {}
+ },
+ "DIABOLIC": {
+  "tame": "Red_Burning_Stone",
+  "egg": "Diabolic_Egg",
+  "equip": "",
+  "food": "Meat_Veg_Skewer",
+  "fullness": 2,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 800,
+  "loyal": {}
+ },
+ "WANDER_MAN": {
+  "tame": "Skull_Of_Vagabond",
+  "egg": "Wanderer_Egg",
+  "equip": "",
+  "food": "Spirit_Liquor",
+  "fullness": 2,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 800,
+  "loyal": {
+   "Agi": 3,
+   "Dex": 1
+  }
+ },
+ "P_CHUNG_E": {
+  "tame": "",
+  "egg": "New_Year_Doll_Egg",
+  "equip": "",
+  "food": "Mojji",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 800,
+  "loyal": {}
+ },
+ "GOLEM": {
+  "tame": "Magical_Lithography",
+  "egg": "Golem_Egg",
+  "equip": "Windup_Spring",
+  "food": "Mystic_Stone",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {
+   "MaxHP": 100,
+   "Flee": -5
+  }
+ },
+ "MARIONETTE": {
+  "tame": "Delicious_Shaved_Ice",
+  "egg": "Marionette_Egg",
+  "equip": "Star_Hairband",
+  "food": "Small_Snow_Flower",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 1000,
+  "loyal": {
+   "SPrecovRate": 3
+  }
+ },
+ "MEDUSA": {
+  "tame": "Splendid_Mirror",
+  "egg": "Medusa_Egg",
+  "equip": "Queen's_Coronet",
+  "food": "Apple_Pudding",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 1000,
+  "loyal": {
+   "Vit": 1
+  }
+ },
+ "WHISPER": {
+  "tame": "Fit_Pipe",
+  "egg": "Whisper_Egg",
+  "equip": "Spirit_Chain_",
+  "food": "Damp_Darkness",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {
+   "Flee": 7,
+   "Def": -3
+  }
+ },
+ "GOBLIN_LEADER": {
+  "tame": "Staff_Of_Leader",
+  "egg": "Goblin_Leader_Egg",
+  "equip": "Nice_Badge",
+  "food": "Big_Cell",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 1000,
+  "loyal": {}
+ },
+ "SUCCUBUS": {
+  "tame": "Boy's_Naivety",
+  "egg": "Succubus_Egg",
+  "equip": "Black_Butterfly_Mask",
+  "food": "Vital_Flower_",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 300,
+  "loyal": {}
+ },
+ "INCUBUS": {
+  "tame": "Gril's_Naivety",
+  "egg": "Incubus_Egg",
+  "equip": "Ball_Mask",
+  "food": "Vital_Flower",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 300,
+  "loyal": {
+   "MaxSPRate": 3
+  }
+ },
+ "NIGHTMARE_TERROR": {
+  "tame": "Hell_Contract",
+  "egg": "Nightmare_Terror_Egg",
+  "equip": "Hell_Horn",
+  "food": "Fresh_Plant",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 300,
+  "loyal": {}
+ },
+ "SHINOBI": {
+  "tame": "Kuloren",
+  "egg": "Shinobi_Egg",
+  "equip": "Wine_On_Sleeve",
+  "food": "Grilled_Rice_Cake",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {
+   "Agi": 2
+  }
+ },
+ "MIYABI_NINGYO": {
+  "tame": "Gril_Doll",
+  "egg": "Miyabi_Ningyo_Egg",
+  "equip": "Summer_Fan",
+  "food": "Well_Ripened_Berry",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 15,
+  "capture": 1000,
+  "loyal": {
+   "Int": 1,
+   "Castrate": -3
+  }
+ },
+ "WICKED_NYMPH": {
+  "tame": "Charming_Lotus",
+  "egg": "Wicked_Nymph_Egg",
+  "equip": "Jade_Trinket",
+  "food": "Morning_Dew",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 15,
+  "capture": 1000,
+  "loyal": {
+   "MaxSP": 30,
+   "SPrecovRate": 5
+  }
+ },
+ "STONE_SHOOTER": {
+  "tame": "Oilpalm_Coconut",
+  "egg": "Stone_Shooter_Egg",
+  "equip": "Apro_Hair",
+  "food": "Plant_Neutrient",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {}
+ },
+ "DULLAHAN": {
+  "tame": "Luxury_Whisky_Bottle",
+  "egg": "Dullahan_Egg",
+  "equip": "Death_Coil",
+  "food": "Sunset_On_The_Rock",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 1000,
+  "loyal": {
+   "CritAtkRate": 5
+  }
+ },
+ "LOLI_RURI": {
+  "tame": "Very_Red_Juice",
+  "egg": "Loli_Ruri_Egg",
+  "equip": "Fashionable_Glasses",
+  "food": "Pumpkin_Pie_",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 15,
+  "capture": 1000,
+  "loyal": {
+   "MaxHPRate": 3
+  }
+ },
+ "CIVIL_SERVANT": {
+  "tame": "Fan_Of_Wind",
+  "egg": "Civil_Servant_Egg",
+  "equip": "Golden_Earing",
+  "food": "Flavored_Alcohol",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 1000,
+  "loyal": {
+   "MaxSP": 10
+  }
+ },
+ "LEAF_CAT": {
+  "tame": "Very_Soft_Plant",
+  "egg": "Leaf_Cat_Egg",
+  "equip": "Green_Lucky_Bag",
+  "food": "Fish_With_Blue_Back",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {}
+ },
+ "BACSOJIN_": {
+  "tame": "Shiny_Wing_Gown",
+  "egg": "Bacsojin_Egg",
+  "equip": "Round_Hair_Ornament",
+  "food": "Traditional_Cookie",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 300,
+  "loyal": {}
+ },
+ "IMP": {
+  "tame": "Flaming_Ice",
+  "egg": "Imp_Egg",
+  "equip": "Horn_Protector",
+  "food": "Flame_Gemstone",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 300,
+  "loyal": {}
+ },
+ "E_HYDRA": {
+  "tame": "Leaf_Cat_Ball",
+  "egg": "Mystic_Leaf_Cat_Ball",
+  "equip": "",
+  "food": "",
+  "fullness": 0,
+  "hungry_delay": 0,
+  "fed": 0,
+  "capture": 5000,
+  "loyal": {}
+ }
+}

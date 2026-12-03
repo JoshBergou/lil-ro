@@ -1,0 +1,141 @@
+{
+ "_doc": "The login screen's scenic cuts (owner 2026-10-22): each a still rendered in the game (autotest section logincuts -> assets/ui/login/<id>.png) from a camera `dist` m from the cell, `height` m up, looking from compass `yaw` (degrees) at the cell `look_up` m above the ground; mood sunset (warm) or moon (cool). The login slideshow pans and zooms slowly across them with the caption.",
+ "cuts": [
+  {
+   "id": "prontera_sunset",
+   "map": "prontera",
+   "cell": [
+    156,
+    191
+   ],
+   "yaw": 180,
+   "dist": 24,
+   "height": 11,
+   "look_up": 3,
+   "mood": "sunset",
+   "title": "Prontera",
+   "subtitle": "Capital of the Rune-Midgard Kingdom"
+  },
+  {
+   "id": "geffen_moon",
+   "map": "geffen",
+   "cell": [
+    120,
+    114
+   ],
+   "yaw": 200,
+   "dist": 30,
+   "height": 9,
+   "look_up": 10,
+   "mood": "moon",
+   "title": "Geffen",
+   "subtitle": "City of Magic"
+  },
+  {
+   "id": "payon_sunset",
+   "map": "payon",
+   "cell": [
+    162,
+    233
+   ],
+   "yaw": 200,
+   "dist": 10,
+   "height": 9,
+   "look_up": 10,
+   "mood": "sunset",
+   "title": "Payon",
+   "subtitle": "Village in the Mountains",
+   "_doc": "from inside the palace courtyard, past the roof in front, up at the palace and the sky (models have no world-layer collider for the clear-view check)"
+  },
+  {
+   "id": "alberta_sunset",
+   "map": "alberta",
+   "cell": [
+    192,
+    147
+   ],
+   "yaw": 210,
+   "dist": 34,
+   "height": 18,
+   "look_up": 2,
+   "mood": "sunset",
+   "title": "Alberta",
+   "subtitle": "Port City"
+  },
+  {
+   "id": "aldebaran_moon",
+   "map": "aldebaran",
+   "cell": [
+    140,
+    131
+   ],
+   "yaw": 180,
+   "dist": 28,
+   "height": 10,
+   "look_up": 10,
+   "mood": "moon",
+   "title": "Al De Baran",
+   "subtitle": "City of the Clock Tower"
+  },
+  {
+   "id": "izlude_sunset",
+   "map": "izlude",
+   "cell": [
+    128,
+    114
+   ],
+   "yaw": 100,
+   "dist": 28,
+   "height": 15,
+   "look_up": 3,
+   "mood": "sunset",
+   "title": "Izlude",
+   "subtitle": "Satellite City of Prontera"
+  },
+  {
+   "id": "yuno_moon",
+   "map": "yuno",
+   "cell": [
+    157,
+    180
+   ],
+   "yaw": 180,
+   "dist": 30,
+   "height": 14,
+   "look_up": 4,
+   "mood": "moon",
+   "title": "Juno",
+   "subtitle": "City of Sages"
+  },
+  {
+   "id": "morocc_sunset",
+   "map": "morocc",
+   "cell": [
+    156,
+    93
+   ],
+   "yaw": 200,
+   "dist": 26,
+   "height": 12,
+   "look_up": 3,
+   "mood": "sunset",
+   "title": "Morroc",
+   "subtitle": "City of the Desert"
+  }
+ ],
+ "cover": {
+  "id": "cover",
+  "map": "prontera",
+  "cell": [
+   156,
+   191
+  ],
+  "yaw": 180,
+  "dist": 30,
+  "height": 9,
+  "look_up": 9,
+  "mood": "anime",
+  "out": "../patcher/art/cover_source.png",
+  "_doc": "the patcher's cover (owner 2026-10-22: the anime RO style): an afternoon over Prontera; tools/art/make_title_art.py grades it and adds the logo"
+ }
+}

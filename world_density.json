@@ -1,0 +1,12 @@
+{
+ "_doc": "Tree thinning applied when a map is built (WorldMap._thin_trees). keep = share of the original map's trees kept; leveling maps are maps with monster spawns. Trees are never placed within clear_warp cells of a warp/entrance or clear_npc cells of an NPC. Patch with data/world_density.merge.json.",
+ "tree_keep": 0.2,
+ "tree_keep_leveling": 0.1,
+ "tree_keep_city": 0.2,
+ "filler_tree_keep": 0.2,
+ "filler_tree_keep_leveling": 0.1,
+ "filler_bush_instead": 0.35,
+ "clear_warp": 7,
+ "clear_npc": 3,
+ "maps": {}
+}

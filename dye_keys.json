@@ -1,0 +1,993 @@
+{
+"_doc": "tools/pipeline/dye_keys.py: per model, [main hue, 1 colourful / 0 grey] for the dye shader",
+"models": {
+"outfit_acolyte_f": [
+0.825,
+0
+],
+"outfit_acolyte_m": [
+0.125,
+0
+],
+"outfit_alchemist_f": [
+0.025,
+0
+],
+"outfit_alchemist_m": [
+0.125,
+0
+],
+"outfit_archer_f": [
+0.7361,
+1
+],
+"outfit_archer_m": [
+0.0694,
+1
+],
+"outfit_assassin_f": [
+0.175,
+0
+],
+"outfit_assassin_m": [
+0.125,
+0
+],
+"outfit_assassin_cross_f": [
+0.125,
+0
+],
+"outfit_assassin_cross_m": [
+0.025,
+0
+],
+"outfit_bard_m": [
+0.325,
+0
+],
+"outfit_blacksmith_f": [
+0.225,
+0
+],
+"outfit_blacksmith_m": [
+0.275,
+0
+],
+"outfit_champion_f": [
+0.075,
+0
+],
+"outfit_champion_m": [
+0.025,
+0
+],
+"outfit_clown_m": [
+0.0139,
+1
+],
+"outfit_creator_f": [
+0.125,
+0
+],
+"outfit_creator_m": [
+0.075,
+0
+],
+"outfit_crusader_f": [
+0.025,
+0
+],
+"outfit_crusader_m": [
+0.725,
+0
+],
+"outfit_dancer_f": [
+0.275,
+0
+],
+"outfit_druid_f": [
+0.225,
+0
+],
+"outfit_druid_m": [
+0.225,
+0
+],
+"outfit_gunslinger_f": [
+0.125,
+0
+],
+"outfit_gunslinger_m": [
+0.175,
+0
+],
+"outfit_gypsy_f": [
+0.0139,
+1
+],
+"outfit_high_priest_f": [
+0.0139,
+1
+],
+"outfit_high_priest_m": [
+0.0694,
+1
+],
+"outfit_high_wizard_f": [
+0.0694,
+1
+],
+"outfit_high_wizard_m": [
+0.0417,
+1
+],
+"outfit_hunter_f": [
+0.175,
+0
+],
+"outfit_hunter_m": [
+0.0694,
+1
+],
+"outfit_knight_f": [
+0.425,
+0
+],
+"outfit_knight_m": [
+0.275,
+0
+],
+"outfit_lord_knight_f": [
+0.125,
+0
+],
+"outfit_lord_knight_m": [
+0.575,
+0
+],
+"outfit_mage_f": [
+0.0417,
+1
+],
+"outfit_mage_m": [
+0.075,
+0
+],
+"outfit_merchant_f": [
+0.375,
+0
+],
+"outfit_merchant_m": [
+0.9583,
+1
+],
+"outfit_monk_f": [
+0.775,
+0
+],
+"outfit_monk_m": [
+0.175,
+0
+],
+"outfit_ninja_f": [
+0.175,
+0
+],
+"outfit_ninja_m": [
+0.125,
+0
+],
+"outfit_novice_f": [
+0.0139,
+1
+],
+"outfit_novice_m": [
+0.0694,
+1
+],
+"outfit_npc_guard_m": [
+0.175,
+0
+],
+"outfit_npc_kafra_f": [
+0.025,
+0
+],
+"outfit_paladin_f": [
+0.175,
+0
+],
+"outfit_paladin_m": [
+0.125,
+0
+],
+"outfit_priest_f": [
+0.175,
+0
+],
+"outfit_priest_m": [
+0.0694,
+1
+],
+"outfit_professor_f": [
+0.0139,
+1
+],
+"outfit_professor_m": [
+0.0139,
+1
+],
+"outfit_rogue_f": [
+0.125,
+0
+],
+"outfit_rogue_m": [
+0.025,
+0
+],
+"outfit_sage_f": [
+0.275,
+0
+],
+"outfit_sage_m": [
+0.0694,
+1
+],
+"outfit_sniper_f": [
+0.225,
+0
+],
+"outfit_sniper_m": [
+0.0694,
+1
+],
+"outfit_soul_linker_f": [
+0.0139,
+1
+],
+"outfit_soul_linker_m": [
+0.225,
+0
+],
+"outfit_stalker_f": [
+0.025,
+0
+],
+"outfit_stalker_m": [
+0.125,
+0
+],
+"outfit_star_gladiator_f": [
+0.125,
+0
+],
+"outfit_star_gladiator_m": [
+0.725,
+0
+],
+"outfit_summoner_f": [
+0.0417,
+1
+],
+"outfit_summoner_m": [
+0.125,
+0
+],
+"outfit_super_novice_f": [
+0.025,
+0
+],
+"outfit_super_novice_m": [
+0.125,
+1
+],
+"outfit_swordman_f": [
+0.0972,
+1
+],
+"outfit_swordman_m": [
+0.175,
+0
+],
+"outfit_taekwon_f": [
+0.9583,
+1
+],
+"outfit_taekwon_m": [
+0.825,
+0
+],
+"outfit_thief_f": [
+0.375,
+0
+],
+"outfit_thief_m": [
+0.125,
+0
+],
+"outfit_wereraptor_m": [
+0.7361,
+1
+],
+"outfit_werewolf_m": [
+0.5972,
+1
+],
+"outfit_whitesmith_f": [
+0.125,
+0
+],
+"outfit_whitesmith_m": [
+0.225,
+0
+],
+"outfit_wizard_f": [
+0.175,
+0
+],
+"outfit_wizard_m": [
+0.0694,
+1
+],
+"black_hyorinmaru_wings_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_acolyte_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_acolyte_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_alchemist_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_alchemist_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_archer_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_archer_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_assassin_cross_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_assassin_cross_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_assassin_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_assassin_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_bard_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_blacksmith_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_blacksmith_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_champion_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_champion_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_clown_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_creator_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_creator_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_crusader_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_crusader_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_dancer_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_druid_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_druid_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_gunslinger_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_gunslinger_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_gypsy_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_high_priest_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_high_priest_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_high_wizard_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_high_wizard_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_hunter_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_hunter_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_knight_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_knight_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_lord_knight_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_lord_knight_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_mage_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_mage_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_merchant_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_merchant_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_monk_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_monk_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_ninja_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_ninja_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_paladin_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_paladin_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_priest_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_priest_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_professor_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_professor_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_rogue_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_rogue_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_sage_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_sage_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_sniper_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_sniper_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_soul_linker_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_soul_linker_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_stalker_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_stalker_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_star_gladiator_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_star_gladiator_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_summoner_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_summoner_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_super_novice_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_super_novice_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_swordman_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_swordman_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_taekwon_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_taekwon_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_thief_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_thief_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_whitesmith_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_whitesmith_m": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_wizard_f": [
+0.125,
+0
+],
+"black_hyorinmaru_wings_outfit_wizard_m": [
+0.125,
+0
+],
+"black_valkyrie_helm_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_acolyte_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_acolyte_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_alchemist_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_alchemist_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_archer_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_archer_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_assassin_cross_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_assassin_cross_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_assassin_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_assassin_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_bard_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_blacksmith_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_blacksmith_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_champion_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_champion_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_clown_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_creator_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_creator_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_crusader_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_crusader_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_dancer_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_druid_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_druid_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_gunslinger_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_gunslinger_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_gypsy_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_high_priest_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_high_priest_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_high_wizard_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_high_wizard_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_hunter_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_hunter_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_knight_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_knight_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_lord_knight_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_lord_knight_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_mage_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_mage_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_merchant_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_merchant_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_monk_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_monk_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_ninja_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_ninja_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_paladin_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_paladin_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_priest_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_priest_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_professor_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_professor_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_rogue_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_rogue_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_sage_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_sage_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_sniper_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_sniper_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_soul_linker_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_soul_linker_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_stalker_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_stalker_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_star_gladiator_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_star_gladiator_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_summoner_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_summoner_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_super_novice_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_super_novice_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_swordman_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_swordman_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_taekwon_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_taekwon_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_thief_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_thief_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_whitesmith_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_whitesmith_m": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_wizard_f": [
+0.025,
+0
+],
+"black_valkyrie_helm_outfit_wizard_m": [
+0.025,
+0
+],
+"mount_bike": [
+0.125,
+0
+],
+"mount_celestial_horse": [
+0.025,
+0
+],
+"mount_cosmic_hippogryph": [
+0.025,
+0
+],
+"mount_cyber_cat": [
+0.6528,
+1
+],
+"mount_dino": [
+0.9861,
+1
+],
+"mount_dragon": [
+0.275,
+0
+],
+"mount_ether_goat": [
+0.125,
+0
+],
+"mount_gladiator_chicken": [
+0.0694,
+1
+],
+"mount_skateboard": [
+0.025,
+0
+]
+}
+}

@@ -1,0 +1,33 @@
+{
+ "hit": {
+  "Two_Handed_Sword_Attack": 0.447,
+  "Staff_Attack": 0.242,
+  "Sword_Attack": 0.426,
+  "Two_Handed_Staff_Attack": 0.333,
+  "Weaponless_Attack": 0.367,
+  "Two_Handed_Axe_Attack": 0.407,
+  "Whip_Attack": 0.348,
+  "Arrow_Shot": 0.95,
+  "Axe_Attack": 0.368,
+  "Bard_Weapon_Attack": 0.839,
+  "Basic_Attack": 0.4,
+  "Book_Attack": 0.389,
+  "Dual_Dagger_Attack": 0.495,
+  "Huuma_Attack": 0.447,
+  "Katar_Attack": 0.826,
+  "Kick_Attack": 0.167,
+  "Knife_Attack": 0.578,
+  "Mace_Attack": 0.204,
+  "Magic_Attack": 0.319,
+  "Melee_And_Shield_Attack": 0.5,
+  "Monk_Weapon_Attack": 0.308,
+  "Spear_Attack": 0.276
+ },
+ "Walk": 1.4281,
+ "Two_Handed_Axe_Attack": 0.6551,
+ "Double_Jump": 4.0176,
+ "Dual_Dagger_Attack": 0.587,
+ "Jump": 4.2984,
+ "Mace_Attack": 0.1517,
+ "Run": 4.371
+}

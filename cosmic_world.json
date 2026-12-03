@@ -1,0 +1,1755 @@
+{
+ "city": "cosmopolis",
+ "zones": [
+  {
+   "id": "fields",
+   "name": "Echo of the Prontera Fields",
+   "maps": [
+    "cx_prt_fild01"
+   ],
+   "entry": [
+    "cx_prt_fild01",
+    377,
+    243
+   ],
+   "exit": [
+    "cx_prt_fild01",
+    374,
+    243
+   ],
+   "anchor": [
+    "cx_prt_fild01",
+    196,
+    256
+   ],
+   "warden": "WARDEN_DEVILING",
+   "warden_name": "Deviling, Fissure Warden"
+  },
+  {
+   "id": "payon",
+   "name": "Echo of the Payon Cave",
+   "maps": [
+    "cx_pay_dun00",
+    "cx_pay_dun01",
+    "cx_pay_dun02",
+    "cx_pay_dun03",
+    "cx_pay_dun04"
+   ],
+   "entry": [
+    "cx_pay_dun00",
+    21,
+    183
+   ],
+   "exit": [
+    "cx_pay_dun00",
+    20,
+    181
+   ],
+   "anchor": [
+    "cx_pay_dun04",
+    119,
+    95
+   ],
+   "warden": "WARDEN_MOONLIGHT",
+   "warden_name": "Moonlight Flower, Fissure Warden",
+   "holds": "COSMIC_MOONLIGHT"
+  },
+  {
+   "id": "orcs",
+   "name": "Echo of the Orc Dungeon",
+   "maps": [
+    "cx_orcsdun01",
+    "cx_orcsdun02"
+   ],
+   "entry": [
+    "cx_orcsdun01",
+    32,
+    170
+   ],
+   "exit": [
+    "cx_orcsdun01",
+    33,
+    168
+   ],
+   "anchor": [
+    "cx_orcsdun02",
+    149,
+    61
+   ],
+   "warden": "WARDEN_ORC_LORD",
+   "warden_name": "Orc Lord, Fissure Warden"
+  },
+  {
+   "id": "glast",
+   "name": "Echo of Glast Heim",
+   "maps": [
+    "cx_gl_cas01",
+    "cx_gl_cas02"
+   ],
+   "entry": [
+    "cx_gl_cas01",
+    199,
+    29
+   ],
+   "exit": [
+    "cx_gl_cas01",
+    202,
+    29
+   ],
+   "anchor": [
+    "cx_gl_cas02",
+    42,
+    42
+   ],
+   "warden": "WARDEN_DARK_LORD",
+   "warden_name": "Dark Lord, Fissure Warden"
+  },
+  {
+   "id": "clock",
+   "name": "Echo of the Clock Tower",
+   "maps": [
+    "cx_c_tower1",
+    "cx_c_tower2",
+    "cx_c_tower3"
+   ],
+   "entry": [
+    "cx_c_tower1",
+    125,
+    22
+   ],
+   "exit": [
+    "cx_c_tower1",
+    128,
+    22
+   ],
+   "anchor": [
+    "cx_c_tower3",
+    144,
+    249
+   ],
+   "warden": "WARDEN_C_TOWER_MANAGER",
+   "warden_name": "Clock Tower Manager, Fissure Warden"
+  }
+ ],
+ "tower": {
+  "name": "Cosmic Thanatos Tower",
+  "entry": [
+   "cx_tha_t01",
+   149,
+   38
+  ],
+  "exit": [
+   "cx_tha_t01",
+   152,
+   38
+  ],
+  "stairs": [
+   {
+    "map": "cx_tha_t02",
+    "at": [
+     226,
+     155
+    ],
+    "to": [
+     "cx_tha_t03",
+     219,
+     159
+    ]
+   },
+   {
+    "map": "cx_tha_t06",
+    "at": [
+     122,
+     76
+    ],
+    "to": [
+     "cx_thana_step",
+     69,
+     287
+    ]
+   }
+  ],
+  "heart": [
+   "cx_tha_t12",
+   129,
+   51
+  ],
+  "boss": "COSMIC_THANATOS",
+  "boss_name": "Thanatos, Fissure Incarnate",
+  "door": [
+   "cx_hu_fild01",
+   141,
+   158
+  ]
+ },
+ "maps": {
+  "cx_prt_fild01": "prt_fild01",
+  "cx_pay_dun00": "pay_dun00",
+  "cx_pay_dun01": "pay_dun01",
+  "cx_pay_dun02": "pay_dun02",
+  "cx_pay_dun03": "pay_dun03",
+  "cx_pay_dun04": "pay_dun04",
+  "cx_orcsdun01": "orcsdun01",
+  "cx_orcsdun02": "orcsdun02",
+  "cx_gl_cas01": "gl_cas01",
+  "cx_gl_cas02": "gl_cas02",
+  "cx_c_tower1": "c_tower1",
+  "cx_c_tower2": "c_tower2",
+  "cx_c_tower3": "c_tower3",
+  "cx_abbey01": "abbey01",
+  "cx_abbey02": "abbey02",
+  "cx_abbey03": "abbey03",
+  "cx_abyss_01": "abyss_01",
+  "cx_abyss_02": "abyss_02",
+  "cx_abyss_03": "abyss_03",
+  "cx_alde_dun01": "alde_dun01",
+  "cx_alde_dun02": "alde_dun02",
+  "cx_alde_dun03": "alde_dun03",
+  "cx_alde_dun04": "alde_dun04",
+  "cx_ama_dun01": "ama_dun01",
+  "cx_ama_dun02": "ama_dun02",
+  "cx_ama_dun03": "ama_dun03",
+  "cx_ama_fild01": "ama_fild01",
+  "cx_anthell01": "anthell01",
+  "cx_anthell02": "anthell02",
+  "cx_arug_dun01": "arug_dun01",
+  "cx_ayo_dun01": "ayo_dun01",
+  "cx_ayo_dun02": "ayo_dun02",
+  "cx_ayo_fild01": "ayo_fild01",
+  "cx_ayo_fild02": "ayo_fild02",
+  "cx_beach_dun": "beach_dun",
+  "cx_beach_dun2": "beach_dun2",
+  "cx_beach_dun3": "beach_dun3",
+  "cx_c_tower4": "c_tower4",
+  "cx_cmd_fild01": "cmd_fild01",
+  "cx_cmd_fild02": "cmd_fild02",
+  "cx_cmd_fild03": "cmd_fild03",
+  "cx_cmd_fild04": "cmd_fild04",
+  "cx_cmd_fild05": "cmd_fild05",
+  "cx_cmd_fild06": "cmd_fild06",
+  "cx_cmd_fild07": "cmd_fild07",
+  "cx_cmd_fild08": "cmd_fild08",
+  "cx_cmd_fild09": "cmd_fild09",
+  "cx_ein_dun01": "ein_dun01",
+  "cx_ein_dun02": "ein_dun02",
+  "cx_ein_fild01": "ein_fild01",
+  "cx_ein_fild02": "ein_fild02",
+  "cx_ein_fild03": "ein_fild03",
+  "cx_ein_fild04": "ein_fild04",
+  "cx_ein_fild05": "ein_fild05",
+  "cx_ein_fild06": "ein_fild06",
+  "cx_ein_fild07": "ein_fild07",
+  "cx_ein_fild08": "ein_fild08",
+  "cx_ein_fild09": "ein_fild09",
+  "cx_ein_fild10": "ein_fild10",
+  "cx_gef_dun00": "gef_dun00",
+  "cx_gef_dun01": "gef_dun01",
+  "cx_gef_dun02": "gef_dun02",
+  "cx_gef_dun03": "gef_dun03",
+  "cx_gef_fild00": "gef_fild00",
+  "cx_gef_fild01": "gef_fild01",
+  "cx_gef_fild02": "gef_fild02",
+  "cx_gef_fild03": "gef_fild03",
+  "cx_gef_fild04": "gef_fild04",
+  "cx_gef_fild05": "gef_fild05",
+  "cx_gef_fild06": "gef_fild06",
+  "cx_gef_fild07": "gef_fild07",
+  "cx_gef_fild08": "gef_fild08",
+  "cx_gef_fild09": "gef_fild09",
+  "cx_gef_fild10": "gef_fild10",
+  "cx_gef_fild11": "gef_fild11",
+  "cx_gef_fild12": "gef_fild12",
+  "cx_gef_fild13": "gef_fild13",
+  "cx_gef_fild14": "gef_fild14",
+  "cx_gefenia01": "gefenia01",
+  "cx_gefenia02": "gefenia02",
+  "cx_gefenia03": "gefenia03",
+  "cx_gefenia04": "gefenia04",
+  "cx_gl_church": "gl_church",
+  "cx_gl_chyard": "gl_chyard",
+  "cx_gl_dun01": "gl_dun01",
+  "cx_gl_dun02": "gl_dun02",
+  "cx_gl_in01": "gl_in01",
+  "cx_gl_knt01": "gl_knt01",
+  "cx_gl_knt02": "gl_knt02",
+  "cx_gl_prison": "gl_prison",
+  "cx_gl_prison1": "gl_prison1",
+  "cx_gl_sew01": "gl_sew01",
+  "cx_gl_sew02": "gl_sew02",
+  "cx_gl_sew03": "gl_sew03",
+  "cx_gl_sew04": "gl_sew04",
+  "cx_gl_step": "gl_step",
+  "cx_glast_01": "glast_01",
+  "cx_gon_dun01": "gon_dun01",
+  "cx_gon_dun02": "gon_dun02",
+  "cx_gon_dun03": "gon_dun03",
+  "cx_gon_fild01": "gon_fild01",
+  "cx_hu_fild01": "hu_fild01",
+  "cx_hu_fild02": "hu_fild02",
+  "cx_hu_fild03": "hu_fild03",
+  "cx_hu_fild04": "hu_fild04",
+  "cx_hu_fild05": "hu_fild05",
+  "cx_hu_fild06": "hu_fild06",
+  "cx_hu_fild07": "hu_fild07",
+  "cx_ice_dun01": "ice_dun01",
+  "cx_ice_dun02": "ice_dun02",
+  "cx_ice_dun03": "ice_dun03",
+  "cx_in_sphinx1": "in_sphinx1",
+  "cx_in_sphinx2": "in_sphinx2",
+  "cx_in_sphinx3": "in_sphinx3",
+  "cx_in_sphinx4": "in_sphinx4",
+  "cx_in_sphinx5": "in_sphinx5",
+  "cx_iz_dun00": "iz_dun00",
+  "cx_iz_dun00t": "iz_dun00t",
+  "cx_iz_dun01": "iz_dun01",
+  "cx_iz_dun01t": "iz_dun01t",
+  "cx_iz_dun02": "iz_dun02",
+  "cx_iz_dun02t": "iz_dun02t",
+  "cx_iz_dun03": "iz_dun03",
+  "cx_iz_dun03t": "iz_dun03t",
+  "cx_iz_dun04": "iz_dun04",
+  "cx_iz_dun04t": "iz_dun04t",
+  "cx_jupe_core": "jupe_core",
+  "cx_juperos_01": "juperos_01",
+  "cx_juperos_02": "juperos_02",
+  "cx_kh_dun01": "kh_dun01",
+  "cx_kh_dun02": "kh_dun02",
+  "cx_kh_kiehl01": "kh_kiehl01",
+  "cx_lasa_dun01": "lasa_dun01",
+  "cx_lasa_dun02": "lasa_dun02",
+  "cx_lasa_dun03": "lasa_dun03",
+  "cx_lasa_dun_q": "lasa_dun_q",
+  "cx_lasa_fild01": "lasa_fild01",
+  "cx_lasa_fild02": "lasa_fild02",
+  "cx_lhz_dun01": "lhz_dun01",
+  "cx_lhz_dun02": "lhz_dun02",
+  "cx_lhz_dun03": "lhz_dun03",
+  "cx_lhz_fild01": "lhz_fild01",
+  "cx_lhz_fild02": "lhz_fild02",
+  "cx_lhz_fild03": "lhz_fild03",
+  "cx_lou_dun01": "lou_dun01",
+  "cx_lou_dun02": "lou_dun02",
+  "cx_lou_dun03": "lou_dun03",
+  "cx_lou_fild01": "lou_fild01",
+  "cx_mag_dun01": "mag_dun01",
+  "cx_mag_dun02": "mag_dun02",
+  "cx_man_fild01": "man_fild01",
+  "cx_man_fild02": "man_fild02",
+  "cx_man_fild03": "man_fild03",
+  "cx_mjo_dun01": "mjo_dun01",
+  "cx_mjo_dun02": "mjo_dun02",
+  "cx_mjo_dun03": "mjo_dun03",
+  "cx_mjolnir_01": "mjolnir_01",
+  "cx_mjolnir_02": "mjolnir_02",
+  "cx_mjolnir_03": "mjolnir_03",
+  "cx_mjolnir_04": "mjolnir_04",
+  "cx_mjolnir_05": "mjolnir_05",
+  "cx_mjolnir_06": "mjolnir_06",
+  "cx_mjolnir_07": "mjolnir_07",
+  "cx_mjolnir_08": "mjolnir_08",
+  "cx_mjolnir_09": "mjolnir_09",
+  "cx_mjolnir_10": "mjolnir_10",
+  "cx_mjolnir_11": "mjolnir_11",
+  "cx_mjolnir_12": "mjolnir_12",
+  "cx_moc_fild01": "moc_fild01",
+  "cx_moc_fild02": "moc_fild02",
+  "cx_moc_fild03": "moc_fild03",
+  "cx_moc_fild07": "moc_fild07",
+  "cx_moc_fild11": "moc_fild11",
+  "cx_moc_fild12": "moc_fild12",
+  "cx_moc_fild13": "moc_fild13",
+  "cx_moc_fild16": "moc_fild16",
+  "cx_moc_fild17": "moc_fild17",
+  "cx_moc_fild18": "moc_fild18",
+  "cx_moc_fild20": "moc_fild20",
+  "cx_moc_fild21": "moc_fild21",
+  "cx_moc_fild22": "moc_fild22",
+  "cx_moc_pryd01": "moc_pryd01",
+  "cx_moc_pryd02": "moc_pryd02",
+  "cx_moc_pryd03": "moc_pryd03",
+  "cx_moc_pryd04": "moc_pryd04",
+  "cx_moc_pryd05": "moc_pryd05",
+  "cx_moc_pryd06": "moc_pryd06",
+  "cx_mosk_dun01": "mosk_dun01",
+  "cx_mosk_dun02": "mosk_dun02",
+  "cx_mosk_dun03": "mosk_dun03",
+  "cx_mosk_fild02": "mosk_fild02",
+  "cx_mosk_que": "mosk_que",
+  "cx_nameless_n": "nameless_n",
+  "cx_nif_fild01": "nif_fild01",
+  "cx_nif_fild02": "nif_fild02",
+  "cx_nyd_dun01": "nyd_dun01",
+  "cx_odin_tem01": "odin_tem01",
+  "cx_odin_tem02": "odin_tem02",
+  "cx_odin_tem03": "odin_tem03",
+  "cx_pay_fild01": "pay_fild01",
+  "cx_pay_fild02": "pay_fild02",
+  "cx_pay_fild03": "pay_fild03",
+  "cx_pay_fild04": "pay_fild04",
+  "cx_pay_fild05": "pay_fild05",
+  "cx_pay_fild06": "pay_fild06",
+  "cx_pay_fild07": "pay_fild07",
+  "cx_pay_fild08": "pay_fild08",
+  "cx_pay_fild09": "pay_fild09",
+  "cx_pay_fild10": "pay_fild10",
+  "cx_pay_fild11": "pay_fild11",
+  "cx_prt_fild00": "prt_fild00",
+  "cx_prt_fild02": "prt_fild02",
+  "cx_prt_fild03": "prt_fild03",
+  "cx_prt_fild04": "prt_fild04",
+  "cx_prt_fild05": "prt_fild05",
+  "cx_prt_fild06": "prt_fild06",
+  "cx_prt_fild07": "prt_fild07",
+  "cx_prt_fild08": "prt_fild08",
+  "cx_prt_fild09": "prt_fild09",
+  "cx_prt_fild10": "prt_fild10",
+  "cx_prt_fild11": "prt_fild11",
+  "cx_prt_maze01": "prt_maze01",
+  "cx_prt_maze02": "prt_maze02",
+  "cx_prt_maze03": "prt_maze03",
+  "cx_prt_sewb1": "prt_sewb1",
+  "cx_prt_sewb2": "prt_sewb2",
+  "cx_prt_sewb3": "prt_sewb3",
+  "cx_prt_sewb4": "prt_sewb4",
+  "cx_ra_fild01": "ra_fild01",
+  "cx_ra_fild02": "ra_fild02",
+  "cx_ra_fild03": "ra_fild03",
+  "cx_ra_fild04": "ra_fild04",
+  "cx_ra_fild05": "ra_fild05",
+  "cx_ra_fild06": "ra_fild06",
+  "cx_ra_fild07": "ra_fild07",
+  "cx_ra_fild08": "ra_fild08",
+  "cx_ra_fild09": "ra_fild09",
+  "cx_ra_fild10": "ra_fild10",
+  "cx_ra_fild11": "ra_fild11",
+  "cx_ra_fild12": "ra_fild12",
+  "cx_ra_fild13": "ra_fild13",
+  "cx_ra_san01": "ra_san01",
+  "cx_ra_san02": "ra_san02",
+  "cx_ra_san03": "ra_san03",
+  "cx_ra_san04": "ra_san04",
+  "cx_ra_san05": "ra_san05",
+  "cx_schg_dun01": "schg_dun01",
+  "cx_spl_fild01": "spl_fild01",
+  "cx_spl_fild02": "spl_fild02",
+  "cx_spl_fild03": "spl_fild03",
+  "cx_thor_v01": "thor_v01",
+  "cx_thor_v02": "thor_v02",
+  "cx_thor_v03": "thor_v03",
+  "cx_treasure01": "treasure01",
+  "cx_treasure02": "treasure02",
+  "cx_tur_dun01": "tur_dun01",
+  "cx_tur_dun02": "tur_dun02",
+  "cx_tur_dun03": "tur_dun03",
+  "cx_tur_dun04": "tur_dun04",
+  "cx_tur_dun05": "tur_dun05",
+  "cx_um_dun01": "um_dun01",
+  "cx_um_dun02": "um_dun02",
+  "cx_um_fild01": "um_fild01",
+  "cx_um_fild02": "um_fild02",
+  "cx_um_fild03": "um_fild03",
+  "cx_um_fild04": "um_fild04",
+  "cx_ve_fild01": "ve_fild01",
+  "cx_ve_fild02": "ve_fild02",
+  "cx_ve_fild03": "ve_fild03",
+  "cx_ve_fild04": "ve_fild04",
+  "cx_ve_fild05": "ve_fild05",
+  "cx_ve_fild06": "ve_fild06",
+  "cx_ve_fild07": "ve_fild07",
+  "cx_xmas_dun01": "xmas_dun01",
+  "cx_xmas_dun02": "xmas_dun02",
+  "cx_xmas_fild01": "xmas_fild01",
+  "cx_yggdrasil01": "yggdrasil01",
+  "cx_yuno_fild01": "yuno_fild01",
+  "cx_yuno_fild02": "yuno_fild02",
+  "cx_yuno_fild03": "yuno_fild03",
+  "cx_yuno_fild04": "yuno_fild04",
+  "cx_yuno_fild05": "yuno_fild05",
+  "cx_yuno_fild06": "yuno_fild06",
+  "cx_yuno_fild07": "yuno_fild07",
+  "cx_yuno_fild08": "yuno_fild08",
+  "cx_yuno_fild09": "yuno_fild09",
+  "cx_yuno_fild10": "yuno_fild10",
+  "cx_yuno_fild11": "yuno_fild11",
+  "cx_yuno_fild12": "yuno_fild12",
+  "cx_tha_t01": "tha_t01",
+  "cx_tha_t02": "tha_t02",
+  "cx_tha_t03": "tha_t03",
+  "cx_tha_t04": "tha_t04",
+  "cx_tha_t05": "tha_t05",
+  "cx_tha_t06": "tha_t06",
+  "cx_tha_t07": "tha_t07",
+  "cx_tha_t08": "tha_t08",
+  "cx_tha_t09": "tha_t09",
+  "cx_tha_t10": "tha_t10",
+  "cx_tha_t11": "tha_t11",
+  "cx_tha_t12": "tha_t12",
+  "cx_thana_step": "thana_step",
+  "cosmopolis": "prontera",
+  "cx_1@tower": "1@tower",
+  "cx_2@tower": "2@tower",
+  "cx_3@tower": "3@tower",
+  "cx_4@tower": "4@tower",
+  "cx_5@tower": "5@tower",
+  "cx_6@tower": "6@tower"
+ },
+ "roam": [
+  "cx_abbey01",
+  "cx_abbey02",
+  "cx_abbey03",
+  "cx_abyss_01",
+  "cx_abyss_02",
+  "cx_abyss_03",
+  "cx_alde_dun01",
+  "cx_alde_dun02",
+  "cx_alde_dun03",
+  "cx_alde_dun04",
+  "cx_ama_dun01",
+  "cx_ama_dun02",
+  "cx_ama_dun03",
+  "cx_ama_fild01",
+  "cx_anthell01",
+  "cx_anthell02",
+  "cx_arug_dun01",
+  "cx_ayo_dun01",
+  "cx_ayo_dun02",
+  "cx_ayo_fild01",
+  "cx_ayo_fild02",
+  "cx_beach_dun",
+  "cx_beach_dun2",
+  "cx_beach_dun3",
+  "cx_c_tower1",
+  "cx_c_tower2",
+  "cx_c_tower3",
+  "cx_c_tower4",
+  "cx_cmd_fild01",
+  "cx_cmd_fild02",
+  "cx_cmd_fild03",
+  "cx_cmd_fild04",
+  "cx_cmd_fild05",
+  "cx_cmd_fild06",
+  "cx_cmd_fild07",
+  "cx_cmd_fild08",
+  "cx_cmd_fild09",
+  "cx_ein_dun01",
+  "cx_ein_dun02",
+  "cx_ein_fild01",
+  "cx_ein_fild02",
+  "cx_ein_fild03",
+  "cx_ein_fild04",
+  "cx_ein_fild05",
+  "cx_ein_fild06",
+  "cx_ein_fild07",
+  "cx_ein_fild08",
+  "cx_ein_fild09",
+  "cx_ein_fild10",
+  "cx_gef_dun00",
+  "cx_gef_dun01",
+  "cx_gef_dun02",
+  "cx_gef_dun03",
+  "cx_gef_fild00",
+  "cx_gef_fild01",
+  "cx_gef_fild02",
+  "cx_gef_fild03",
+  "cx_gef_fild04",
+  "cx_gef_fild05",
+  "cx_gef_fild06",
+  "cx_gef_fild07",
+  "cx_gef_fild08",
+  "cx_gef_fild09",
+  "cx_gef_fild10",
+  "cx_gef_fild11",
+  "cx_gef_fild12",
+  "cx_gef_fild13",
+  "cx_gef_fild14",
+  "cx_gefenia01",
+  "cx_gefenia02",
+  "cx_gefenia03",
+  "cx_gefenia04",
+  "cx_gl_church",
+  "cx_gl_chyard",
+  "cx_gl_dun01",
+  "cx_gl_dun02",
+  "cx_gl_in01",
+  "cx_gl_knt01",
+  "cx_gl_knt02",
+  "cx_gl_prison",
+  "cx_gl_prison1",
+  "cx_gl_sew01",
+  "cx_gl_sew02",
+  "cx_gl_sew03",
+  "cx_gl_sew04",
+  "cx_gl_step",
+  "cx_glast_01",
+  "cx_gon_dun01",
+  "cx_gon_dun02",
+  "cx_gon_dun03",
+  "cx_gon_fild01",
+  "cx_hu_fild01",
+  "cx_hu_fild02",
+  "cx_hu_fild03",
+  "cx_hu_fild04",
+  "cx_hu_fild05",
+  "cx_hu_fild06",
+  "cx_hu_fild07",
+  "cx_ice_dun01",
+  "cx_ice_dun02",
+  "cx_ice_dun03",
+  "cx_in_sphinx1",
+  "cx_in_sphinx2",
+  "cx_in_sphinx3",
+  "cx_in_sphinx4",
+  "cx_in_sphinx5",
+  "cx_iz_dun00",
+  "cx_iz_dun00t",
+  "cx_iz_dun01",
+  "cx_iz_dun01t",
+  "cx_iz_dun02",
+  "cx_iz_dun02t",
+  "cx_iz_dun03",
+  "cx_iz_dun03t",
+  "cx_iz_dun04",
+  "cx_iz_dun04t",
+  "cx_jupe_core",
+  "cx_juperos_01",
+  "cx_juperos_02",
+  "cx_kh_dun01",
+  "cx_kh_dun02",
+  "cx_kh_kiehl01",
+  "cx_lasa_dun01",
+  "cx_lasa_dun02",
+  "cx_lasa_dun03",
+  "cx_lasa_dun_q",
+  "cx_lasa_fild01",
+  "cx_lasa_fild02",
+  "cx_lhz_dun01",
+  "cx_lhz_dun02",
+  "cx_lhz_dun03",
+  "cx_lhz_fild01",
+  "cx_lhz_fild02",
+  "cx_lhz_fild03",
+  "cx_lou_dun01",
+  "cx_lou_dun02",
+  "cx_lou_dun03",
+  "cx_lou_fild01",
+  "cx_mag_dun01",
+  "cx_mag_dun02",
+  "cx_man_fild01",
+  "cx_man_fild02",
+  "cx_man_fild03",
+  "cx_mjo_dun01",
+  "cx_mjo_dun02",
+  "cx_mjo_dun03",
+  "cx_mjolnir_01",
+  "cx_mjolnir_02",
+  "cx_mjolnir_03",
+  "cx_mjolnir_04",
+  "cx_mjolnir_05",
+  "cx_mjolnir_06",
+  "cx_mjolnir_07",
+  "cx_mjolnir_08",
+  "cx_mjolnir_09",
+  "cx_mjolnir_10",
+  "cx_mjolnir_11",
+  "cx_mjolnir_12",
+  "cx_moc_fild01",
+  "cx_moc_fild02",
+  "cx_moc_fild03",
+  "cx_moc_fild07",
+  "cx_moc_fild11",
+  "cx_moc_fild12",
+  "cx_moc_fild13",
+  "cx_moc_fild16",
+  "cx_moc_fild17",
+  "cx_moc_fild18",
+  "cx_moc_fild20",
+  "cx_moc_fild21",
+  "cx_moc_fild22",
+  "cx_moc_pryd01",
+  "cx_moc_pryd02",
+  "cx_moc_pryd03",
+  "cx_moc_pryd04",
+  "cx_moc_pryd05",
+  "cx_moc_pryd06",
+  "cx_mosk_dun01",
+  "cx_mosk_dun02",
+  "cx_mosk_dun03",
+  "cx_mosk_fild02",
+  "cx_mosk_que",
+  "cx_nameless_n",
+  "cx_nif_fild01",
+  "cx_nif_fild02",
+  "cx_nyd_dun01",
+  "cx_odin_tem01",
+  "cx_odin_tem02",
+  "cx_odin_tem03",
+  "cx_orcsdun01",
+  "cx_orcsdun02",
+  "cx_pay_dun00",
+  "cx_pay_dun01",
+  "cx_pay_dun02",
+  "cx_pay_dun03",
+  "cx_pay_dun04",
+  "cx_pay_fild01",
+  "cx_pay_fild02",
+  "cx_pay_fild03",
+  "cx_pay_fild04",
+  "cx_pay_fild05",
+  "cx_pay_fild06",
+  "cx_pay_fild07",
+  "cx_pay_fild08",
+  "cx_pay_fild09",
+  "cx_pay_fild10",
+  "cx_pay_fild11",
+  "cx_prt_fild00",
+  "cx_prt_fild01",
+  "cx_prt_fild02",
+  "cx_prt_fild03",
+  "cx_prt_fild04",
+  "cx_prt_fild05",
+  "cx_prt_fild06",
+  "cx_prt_fild07",
+  "cx_prt_fild08",
+  "cx_prt_fild09",
+  "cx_prt_fild10",
+  "cx_prt_fild11",
+  "cx_prt_maze01",
+  "cx_prt_maze02",
+  "cx_prt_maze03",
+  "cx_prt_sewb1",
+  "cx_prt_sewb2",
+  "cx_prt_sewb3",
+  "cx_prt_sewb4",
+  "cx_ra_fild01",
+  "cx_ra_fild02",
+  "cx_ra_fild03",
+  "cx_ra_fild04",
+  "cx_ra_fild05",
+  "cx_ra_fild06",
+  "cx_ra_fild07",
+  "cx_ra_fild08",
+  "cx_ra_fild09",
+  "cx_ra_fild10",
+  "cx_ra_fild11",
+  "cx_ra_fild12",
+  "cx_ra_fild13",
+  "cx_ra_san01",
+  "cx_ra_san02",
+  "cx_ra_san03",
+  "cx_ra_san04",
+  "cx_ra_san05",
+  "cx_schg_dun01",
+  "cx_spl_fild01",
+  "cx_spl_fild02",
+  "cx_spl_fild03",
+  "cx_thor_v01",
+  "cx_thor_v02",
+  "cx_thor_v03",
+  "cx_treasure01",
+  "cx_treasure02",
+  "cx_tur_dun01",
+  "cx_tur_dun02",
+  "cx_tur_dun03",
+  "cx_tur_dun04",
+  "cx_tur_dun05",
+  "cx_um_dun01",
+  "cx_um_dun02",
+  "cx_um_fild01",
+  "cx_um_fild02",
+  "cx_um_fild03",
+  "cx_um_fild04",
+  "cx_ve_fild01",
+  "cx_ve_fild02",
+  "cx_ve_fild03",
+  "cx_ve_fild04",
+  "cx_ve_fild05",
+  "cx_ve_fild06",
+  "cx_ve_fild07",
+  "cx_xmas_dun01",
+  "cx_xmas_dun02",
+  "cx_xmas_fild01",
+  "cx_yggdrasil01",
+  "cx_yuno_fild01",
+  "cx_yuno_fild02",
+  "cx_yuno_fild03",
+  "cx_yuno_fild04",
+  "cx_yuno_fild05",
+  "cx_yuno_fild06",
+  "cx_yuno_fild07",
+  "cx_yuno_fild08",
+  "cx_yuno_fild09",
+  "cx_yuno_fild10",
+  "cx_yuno_fild11",
+  "cx_yuno_fild12"
+ ],
+ "rune": {
+  "soul": [
+   "tha_t12",
+   98,
+   20
+  ],
+  "altar": [
+   "tha_t06",
+   122,
+   76
+  ],
+  "step": [
+   "thana_step",
+   69,
+   287
+  ],
+  "rift": [
+   "prontera",
+   171,
+   179
+  ]
+ },
+ "city_spots": {
+  "soul": [
+   156,
+   210
+  ],
+  "gate": [
+   152,
+   215
+  ],
+  "exchange": [
+   166,
+   192
+  ],
+  "mirror": [
+   160,
+   215
+  ],
+  "archivist": [
+   143,
+   203
+  ],
+  "arrive": [
+   156,
+   187
+  ],
+  "soul_ring": [
+   156,
+   191
+  ],
+  "gatekeeper": [
+   156,
+   217
+  ]
+ },
+ "crossings": {
+  "in_orcs01": [
+   [
+    "cx_gef_fild10",
+    223,
+    203
+   ],
+   [
+    "cx_orcsdun02",
+    180,
+    17
+   ],
+   [
+    "cx_orcsdun01",
+    32,
+    170
+   ]
+  ],
+  "aldebaran": [
+   [
+    "cx_mjolnir_12",
+    199,
+    375
+   ],
+   [
+    "cx_yuno_fild01",
+    208,
+    19
+   ],
+   [
+    "cx_xmas_fild01",
+    80,
+    248
+   ],
+   [
+    "cx_xmas_dun01",
+    205,
+    16
+   ],
+   [
+    "cx_c_tower1",
+    199,
+    159
+   ]
+  ],
+  "amatsu": [
+   [
+    "cx_ama_dun01",
+    232,
+    144
+   ],
+   [
+    "cx_ama_dun02",
+    33,
+    40
+   ],
+   [
+    "cx_ama_dun03",
+    120,
+    12
+   ]
+  ],
+  "ayothaya": [
+   [
+    "cx_ayo_dun01",
+    275,
+    18
+   ],
+   [
+    "cx_ayo_dun02",
+    21,
+    22
+   ],
+   [
+    "cx_ayo_fild02",
+    279,
+    150
+   ]
+  ],
+  "comodo": [
+   [
+    "cx_beach_dun2",
+    154,
+    25
+   ],
+   [
+    "cx_beach_dun3",
+    23,
+    260
+   ],
+   [
+    "cx_beach_dun",
+    266,
+    67
+   ]
+  ],
+  "in_rogue": [
+   [
+    "cx_cmd_fild09",
+    106,
+    191
+   ],
+   [
+    "cx_cmd_fild04",
+    302,
+    177
+   ]
+  ],
+  "einbech": [
+   [
+    "cx_ein_fild09",
+    74,
+    350
+   ],
+   [
+    "cx_ein_dun01",
+    22,
+    14
+   ]
+  ],
+  "einbroch": [
+   [
+    "cx_ein_fild08",
+    164,
+    377
+   ],
+   [
+    "cx_yuno_fild04",
+    231,
+    284
+   ],
+   [
+    "cx_lhz_fild01",
+    210,
+    23
+   ],
+   [
+    "cx_hu_fild06",
+    200,
+    367
+   ],
+   [
+    "cx_odin_tem01",
+    373,
+    182
+   ],
+   [
+    "cx_prt_fild08",
+    367,
+    212
+   ],
+   [
+    "cx_iz_dun00",
+    168,
+    168
+   ],
+   [
+    "cx_spl_fild02",
+    8,
+    241
+   ],
+   [
+    "cx_man_fild02",
+    138,
+    43
+   ],
+   [
+    "cx_arug_dun01",
+    199,
+    192
+   ],
+   [
+    "cx_jupe_core",
+    150,
+    150
+   ],
+   [
+    "cx_juperos_02",
+    150,
+    150
+   ],
+   [
+    "cx_kh_dun02",
+    120,
+    120
+   ],
+   [
+    "cx_kh_kiehl01",
+    100,
+    100
+   ],
+   [
+    "cx_lhz_dun01",
+    281,
+    154
+   ],
+   [
+    "cx_lhz_dun02",
+    282,
+    153
+   ],
+   [
+    "cx_lhz_dun03",
+    139,
+    134
+   ],
+   [
+    "cx_nyd_dun01",
+    249,
+    143
+   ],
+   [
+    "cx_ein_fild04",
+    184,
+    31
+   ]
+  ],
+  "geffen": [
+   [
+    "cx_gef_fild04",
+    187,
+    42
+   ],
+   [
+    "cx_gef_fild07",
+    336,
+    187
+   ],
+   [
+    "cx_gef_dun00",
+    104,
+    99
+   ],
+   [
+    "cx_gefenia01",
+    199,
+    266
+   ],
+   [
+    "cx_gefenia02",
+    203,
+    34
+   ],
+   [
+    "cx_gefenia03",
+    266,
+    168
+   ],
+   [
+    "cx_gefenia04",
+    33,
+    270
+   ],
+   [
+    "cx_gef_fild00",
+    46,
+    199
+   ]
+  ],
+  "gonryun": [
+   [
+    "cx_gon_fild01",
+    191,
+    261
+   ],
+   [
+    "cx_gon_dun01",
+    153,
+    48
+   ]
+  ],
+  "hugel": [
+   [
+    "cx_yuno_fild04",
+    231,
+    284
+   ],
+   [
+    "cx_ein_fild04",
+    184,
+    31
+   ],
+   [
+    "cx_ein_fild08",
+    164,
+    377
+   ],
+   [
+    "cx_lhz_fild01",
+    210,
+    23
+   ],
+   [
+    "cx_prt_fild08",
+    367,
+    212
+   ],
+   [
+    "cx_iz_dun00",
+    168,
+    168
+   ],
+   [
+    "cx_spl_fild02",
+    8,
+    241
+   ],
+   [
+    "cx_man_fild02",
+    138,
+    43
+   ],
+   [
+    "cx_odin_tem01",
+    373,
+    182
+   ],
+   [
+    "cx_arug_dun01",
+    199,
+    192
+   ],
+   [
+    "cx_jupe_core",
+    150,
+    150
+   ],
+   [
+    "cx_juperos_02",
+    150,
+    150
+   ],
+   [
+    "cx_kh_dun02",
+    120,
+    120
+   ],
+   [
+    "cx_kh_kiehl01",
+    100,
+    100
+   ],
+   [
+    "cx_lhz_dun01",
+    281,
+    154
+   ],
+   [
+    "cx_lhz_dun02",
+    282,
+    153
+   ],
+   [
+    "cx_lhz_dun03",
+    139,
+    134
+   ],
+   [
+    "cx_nyd_dun01",
+    249,
+    143
+   ]
+  ],
+  "lasagna": [
+   [
+    "cx_lasa_fild02",
+    20,
+    98
+   ],
+   [
+    "cx_lasa_fild01",
+    131,
+    378
+   ]
+  ],
+  "lighthalzen": [
+   [
+    "cx_yuno_fild04",
+    231,
+    284
+   ],
+   [
+    "cx_ein_fild04",
+    184,
+    31
+   ],
+   [
+    "cx_ein_fild08",
+    164,
+    377
+   ],
+   [
+    "cx_hu_fild06",
+    200,
+    367
+   ],
+   [
+    "cx_odin_tem01",
+    373,
+    182
+   ],
+   [
+    "cx_prt_fild08",
+    367,
+    212
+   ],
+   [
+    "cx_iz_dun00",
+    168,
+    168
+   ],
+   [
+    "cx_spl_fild02",
+    8,
+    241
+   ],
+   [
+    "cx_man_fild02",
+    138,
+    43
+   ],
+   [
+    "cx_arug_dun01",
+    199,
+    192
+   ],
+   [
+    "cx_jupe_core",
+    150,
+    150
+   ],
+   [
+    "cx_juperos_02",
+    150,
+    150
+   ],
+   [
+    "cx_kh_dun02",
+    120,
+    120
+   ],
+   [
+    "cx_kh_kiehl01",
+    100,
+    100
+   ],
+   [
+    "cx_lhz_dun01",
+    281,
+    154
+   ],
+   [
+    "cx_lhz_dun02",
+    282,
+    153
+   ],
+   [
+    "cx_lhz_dun03",
+    139,
+    134
+   ],
+   [
+    "cx_nyd_dun01",
+    249,
+    143
+   ]
+  ],
+  "louyang": [
+   [
+    "cx_lou_fild01",
+    233,
+    353
+   ],
+   [
+    "cx_lou_dun01",
+    218,
+    195
+   ]
+  ],
+  "mid_camp": [
+   [
+    "cx_spl_fild02",
+    8,
+    241
+   ],
+   [
+    "cx_man_fild02",
+    138,
+    43
+   ],
+   [
+    "cx_nyd_dun01",
+    249,
+    143
+   ]
+  ],
+  "manuk": [],
+  "morocc": [
+   [
+    "cx_moc_fild12",
+    159,
+    378
+   ],
+   [
+    "cx_moc_fild20",
+    36,
+    177
+   ],
+   [
+    "cx_moc_pryd01",
+    192,
+    9
+   ],
+   [
+    "cx_in_sphinx1",
+    288,
+    9
+   ],
+   [
+    "cx_moc_fild07",
+    198,
+    25
+   ]
+  ],
+  "niflheim": [],
+  "payon": [
+   [
+    "cx_pay_fild08",
+    20,
+    74
+   ],
+   [
+    "cx_pay_dun00",
+    21,
+    183
+   ],
+   [
+    "cx_pay_fild01",
+    333,
+    356
+   ]
+  ],
+  "alberta": [
+   [
+    "cx_ama_fild01",
+    75,
+    33
+   ],
+   [
+    "cx_ayo_fild01",
+    37,
+    241
+   ],
+   [
+    "cx_gon_fild01",
+    191,
+    261
+   ],
+   [
+    "cx_gon_dun01",
+    153,
+    48
+   ],
+   [
+    "cx_lou_fild01",
+    233,
+    353
+   ],
+   [
+    "cx_lou_dun01",
+    218,
+    195
+   ],
+   [
+    "cx_mosk_dun02",
+    53,
+    217
+   ],
+   [
+    "cx_lasa_fild01",
+    131,
+    378
+   ],
+   [
+    "cx_lasa_fild02",
+    20,
+    98
+   ],
+   [
+    "cx_treasure01",
+    69,
+    24
+   ],
+   [
+    "cx_tur_dun01",
+    154,
+    237
+   ],
+   [
+    "cx_ama_dun01",
+    232,
+    144
+   ],
+   [
+    "cx_ama_dun02",
+    33,
+    40
+   ],
+   [
+    "cx_ama_dun03",
+    120,
+    12
+   ],
+   [
+    "cx_ayo_dun01",
+    275,
+    18
+   ],
+   [
+    "cx_ayo_dun02",
+    21,
+    22
+   ],
+   [
+    "cx_ayo_fild02",
+    279,
+    150
+   ],
+   [
+    "cx_mosk_dun01",
+    189,
+    45
+   ],
+   [
+    "cx_mosk_dun03",
+    150,
+    150
+   ],
+   [
+    "cx_mosk_fild02",
+    190,
+    254
+   ],
+   [
+    "cx_mosk_que",
+    50,
+    120
+   ]
+  ],
+  "izlude": [
+   [
+    "cx_iz_dun00",
+    168,
+    168
+   ],
+   [
+    "cx_yuno_fild04",
+    231,
+    284
+   ],
+   [
+    "cx_ein_fild04",
+    184,
+    31
+   ],
+   [
+    "cx_ein_fild08",
+    164,
+    377
+   ],
+   [
+    "cx_lhz_fild01",
+    210,
+    23
+   ],
+   [
+    "cx_hu_fild06",
+    200,
+    367
+   ],
+   [
+    "cx_odin_tem01",
+    373,
+    182
+   ],
+   [
+    "cx_spl_fild02",
+    8,
+    241
+   ],
+   [
+    "cx_man_fild02",
+    138,
+    43
+   ],
+   [
+    "cx_arug_dun01",
+    199,
+    192
+   ],
+   [
+    "cx_jupe_core",
+    150,
+    150
+   ],
+   [
+    "cx_juperos_02",
+    150,
+    150
+   ],
+   [
+    "cx_kh_dun02",
+    120,
+    120
+   ],
+   [
+    "cx_kh_kiehl01",
+    100,
+    100
+   ],
+   [
+    "cx_lhz_dun01",
+    281,
+    154
+   ],
+   [
+    "cx_lhz_dun02",
+    282,
+    153
+   ],
+   [
+    "cx_lhz_dun03",
+    139,
+    134
+   ],
+   [
+    "cx_nyd_dun01",
+    249,
+    143
+   ]
+  ],
+  "rachel": [
+   [
+    "cx_ra_fild12",
+    40,
+    226
+   ],
+   [
+    "cx_ve_fild02",
+    195,
+    377
+   ],
+   [
+    "cx_ra_san01",
+    140,
+    19
+   ],
+   [
+    "cx_schg_dun01",
+    199,
+    192
+   ],
+   [
+    "cx_ra_fild11",
+    353,
+    226
+   ]
+  ],
+  "splendide": [
+   [
+    "cx_nyd_dun01",
+    249,
+    143
+   ]
+  ],
+  "umbala": [
+   [
+    "cx_um_fild04",
+    215,
+    336
+   ],
+   [
+    "cx_nif_fild02",
+    376,
+    235
+   ],
+   [
+    "cx_um_dun01",
+    42,
+    30
+   ]
+  ],
+  "veins": [
+   [
+    "cx_ve_fild07",
+    147,
+    366
+   ],
+   [
+    "cx_nameless_n",
+    160,
+    184
+   ],
+   [
+    "cx_ve_fild06",
+    148,
+    225
+   ]
+  ],
+  "xmas": [
+   [
+    "cx_xmas_fild01",
+    80,
+    248
+   ],
+   [
+    "cx_xmas_dun01",
+    205,
+    16
+   ]
+  ],
+  "yuno": [
+   [
+    "cx_ein_fild04",
+    184,
+    31
+   ],
+   [
+    "cx_ein_fild08",
+    164,
+    377
+   ],
+   [
+    "cx_lhz_fild01",
+    210,
+    23
+   ],
+   [
+    "cx_hu_fild06",
+    200,
+    367
+   ],
+   [
+    "cx_odin_tem01",
+    373,
+    182
+   ],
+   [
+    "cx_prt_fild08",
+    367,
+    212
+   ],
+   [
+    "cx_iz_dun00",
+    168,
+    168
+   ],
+   [
+    "cx_spl_fild02",
+    8,
+    241
+   ],
+   [
+    "cx_man_fild02",
+    138,
+    43
+   ],
+   [
+    "cx_arug_dun01",
+    199,
+    192
+   ],
+   [
+    "cx_jupe_core",
+    150,
+    150
+   ],
+   [
+    "cx_juperos_02",
+    150,
+    150
+   ],
+   [
+    "cx_kh_dun02",
+    120,
+    120
+   ],
+   [
+    "cx_kh_kiehl01",
+    100,
+    100
+   ],
+   [
+    "cx_lhz_dun01",
+    281,
+    154
+   ],
+   [
+    "cx_lhz_dun02",
+    282,
+    153
+   ],
+   [
+    "cx_lhz_dun03",
+    139,
+    134
+   ],
+   [
+    "cx_nyd_dun01",
+    249,
+    143
+   ]
+  ]
+ }
+}

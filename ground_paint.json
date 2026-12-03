@@ -1,0 +1,1695 @@
+{
+ "_doc": "tools/ro_import/ground_paint.py: hand-painted ground textures (in the git-ignored ro_import/ground_paint), by client texture. file: laid by world position, scale = metres one repeat covers; albedo: the texture's own picture with the paintings' brushwork, by its UVs; from: the paintings it borrows",
+ "textures": {
+  "fild02/jt_campf_002": {
+   "file": "res://ro_import/ground_paint/fild02/jt_campf_002.png",
+   "scale": 5.6
+  },
+  "fild02/jt_campf_004": {
+   "file": "res://ro_import/ground_paint/fild02/jt_campf_004.png",
+   "scale": 5.6
+  },
+  "fild02/jt_campf_005": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_005.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_006": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_006.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_007": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_007.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_009": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_009.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_010": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_010.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_011": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_011.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_012": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_012.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_013": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_013.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_014": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_014.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_015": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_015.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_016": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_016.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_018": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_018.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_019": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_019.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_020": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_020.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_021": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_021.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_campf_023": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_campf_023.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_maf001": {
+   "file": "res://ro_import/ground_paint/fild02/jt_maf001.png",
+   "scale": 5.6
+  },
+  "fild02/jt_maf002": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_maf002.png",
+   "from": [
+    "fild02/jt_campf_002",
+    "fild02/jt_campf_004"
+   ]
+  },
+  "fild02/jt_maf003": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_maf003.png",
+   "from": [
+    "fild02/jt_campf_002",
+    "fild02/jt_campf_004"
+   ]
+  },
+  "fild02/jt_maf004": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_maf004.png",
+   "from": [
+    "fild02/jt_campf_002",
+    "fild02/jt_campf_004"
+   ]
+  },
+  "fild02/jt_maf005": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_maf005.png",
+   "from": [
+    "fild02/jt_campf_002"
+   ]
+  },
+  "fild02/jt_maf006": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_maf006.png",
+   "from": [
+    "fild02/jt_campf_002",
+    "fild02/jt_campf_004"
+   ]
+  },
+  "fild02/jt_maf007": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_maf007.png",
+   "from": [
+    "fild02/jt_campf_004"
+   ]
+  },
+  "fild02/jt_maf008": {
+   "albedo": "res://ro_import/ground_paint/fild02/jt_maf008.png",
+   "from": [
+    "fild02/jt_campf_004"
+   ]
+  },
+  "필드바닥/abi_tex01": {
+   "file": "res://ro_import/ground_paint/필드바닥/abi_tex01.png",
+   "scale": 5.6
+  },
+  "필드바닥/abi_tex02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/abi_tex02.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/abi_tex03": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/abi_tex03.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/abi_tex04": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/abi_tex04.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/abi_tex05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/abi_tex05.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/abi_tex06": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/abi_tex06.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/abi_tex07": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/abi_tex07.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/abi_tex08": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/abi_tex08.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/abi_tex10": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/abi_tex10.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/abi_tex11": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/abi_tex11.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/abi_tex12": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/abi_tex12.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/abi_tex13": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/abi_tex13.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/i_fild01": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/i_fild01.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/i_fild02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/i_fild02.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/i_fild03": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/i_fild03.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/i_fild04": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/i_fild04.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04",
+    "필드바닥/라헬필드_03"
+   ]
+  },
+  "필드바닥/i_fild05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/i_fild05.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/i_fild06": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/i_fild06.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04",
+    "필드바닥/라헬필드_03"
+   ]
+  },
+  "필드바닥/i_fild07": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/i_fild07.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/i_fild08": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/i_fild08.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04",
+    "필드바닥/라헬필드_03"
+   ]
+  },
+  "필드바닥/i_fild09": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/i_fild09.png",
+   "from": [
+    "필드바닥/i_fild10"
+   ]
+  },
+  "필드바닥/i_fild10": {
+   "file": "res://ro_import/ground_paint/필드바닥/i_fild10.png",
+   "scale": 5.6
+  },
+  "필드바닥/i_fild11": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/i_fild11.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/i_fild12": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/i_fild12.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/i_fild13": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/i_fild13.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/i_fild14": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/i_fild14.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/i_fild15": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/i_fild15.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/i_fild16": {
+   "file": "res://ro_import/ground_paint/필드바닥/i_fild16.png",
+   "scale": 5.6,
+   "from": "필드바닥/i_fild10"
+  },
+  "필드바닥/moc_맨땅02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/moc_맨땅02.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/mocr_맨땅08",
+    "필드바닥/prt_초원01"
+   ]
+  },
+  "필드바닥/moc_맨땅03": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/moc_맨땅03.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/mocr_맨땅08",
+    "필드바닥/prt_초원01"
+   ]
+  },
+  "필드바닥/moc_맨땅04": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/moc_맨땅04.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/prt_초원01",
+    "필드바닥/prt_흙02"
+   ]
+  },
+  "필드바닥/moc_맨땅05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/moc_맨땅05.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/mocr_맨땅08",
+    "필드바닥/prt_초원01"
+   ]
+  },
+  "필드바닥/moc_맨땅06": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/moc_맨땅06.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/mocr_맨땅08"
+   ]
+  },
+  "필드바닥/moc_맨땅07": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/moc_맨땅07.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/mocr_맨땅08",
+    "필드바닥/prt_초원01"
+   ]
+  },
+  "필드바닥/moc_맨땅08": {
+   "file": "res://ro_import/ground_paint/필드바닥/moc_맨땅08.png",
+   "scale": 5.6
+  },
+  "필드바닥/moc_맨땅09": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/moc_맨땅09.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/mocr_맨땅08"
+   ]
+  },
+  "필드바닥/moc_맨땅10": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/moc_맨땅10.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/prt_초원01"
+   ]
+  },
+  "필드바닥/moc_맨땅11": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/moc_맨땅11.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/prt_초원01"
+   ]
+  },
+  "필드바닥/moc_맨땅12": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/moc_맨땅12.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/prt_초원01"
+   ]
+  },
+  "필드바닥/moc_맨땅13": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/moc_맨땅13.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/prt_초원01",
+    "필드바닥/prt_흙02"
+   ]
+  },
+  "필드바닥/moc_맨땅14": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/moc_맨땅14.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/prt_초원01",
+    "필드바닥/prt_흙02"
+   ]
+  },
+  "필드바닥/mocr_맨땅01": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/mocr_맨땅01.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/mocr_맨땅02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/mocr_맨땅02.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/mocr_맨땅03": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/mocr_맨땅03.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/mocr_맨땅04": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/mocr_맨땅04.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/mocr_맨땅05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/mocr_맨땅05.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/mocr_맨땅08"
+   ]
+  },
+  "필드바닥/mocr_맨땅06": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/mocr_맨땅06.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/mocr_맨땅08"
+   ]
+  },
+  "필드바닥/mocr_맨땅07": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/mocr_맨땅07.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/mocr_맨땅08"
+   ]
+  },
+  "필드바닥/mocr_맨땅08": {
+   "file": "res://ro_import/ground_paint/필드바닥/mocr_맨땅08.png",
+   "scale": 5.6
+  },
+  "필드바닥/mocr_맨땅09": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/mocr_맨땅09.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/mocr_맨땅10": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/mocr_맨땅10.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/mocr_맨땅11": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/mocr_맨땅11.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/mocr_맨땅12": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/mocr_맨땅12.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/mocr_맨땅13": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/mocr_맨땅13.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/mocr_맨땅14": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/mocr_맨땅14.png",
+   "from": [
+    "필드바닥/mocr_맨땅08"
+   ]
+  },
+  "필드바닥/mocr_맨땅15": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/mocr_맨땅15.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/mocr_맨땅08"
+   ]
+  },
+  "필드바닥/prt_초원01": {
+   "file": "res://ro_import/ground_paint/필드바닥/prt_초원01.png",
+   "scale": 5.6
+  },
+  "필드바닥/prt_초원02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/prt_초원02.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/prt_초원01",
+    "필드바닥/prt_흙02",
+    "필드바닥/게펜필드-01"
+   ]
+  },
+  "필드바닥/prt_초원03": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/prt_초원03.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/prt_초원01",
+    "필드바닥/prt_흙02",
+    "필드바닥/게펜필드-01"
+   ]
+  },
+  "필드바닥/prt_초원04": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/prt_초원04.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/prt_초원01",
+    "필드바닥/prt_흙02",
+    "필드바닥/게펜필드-01"
+   ]
+  },
+  "필드바닥/prt_초원05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/prt_초원05.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/prt_초원01",
+    "필드바닥/prt_흙02",
+    "필드바닥/게펜필드-01"
+   ]
+  },
+  "필드바닥/prt_초원06": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/prt_초원06.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/prt_초원08": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/prt_초원08.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/prt_초원01"
+   ]
+  },
+  "필드바닥/prt_초원09": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/prt_초원09.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/prt_초원01"
+   ]
+  },
+  "필드바닥/prt_흙02": {
+   "file": "res://ro_import/ground_paint/필드바닥/prt_흙02.png",
+   "scale": 5.6
+  },
+  "필드바닥/prt_흙03": {
+   "file": "res://ro_import/ground_paint/필드바닥/prt_흙03.png",
+   "scale": 5.6,
+   "from": "필드바닥/prt_흙02"
+  },
+  "필드바닥/russia_field02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field02.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field08": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field08.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field10": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field10.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field11": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field11.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field13": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field13.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field14": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field14.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field16": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field16.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field17": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field17.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field18": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field18.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field19": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field19.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field20": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field20.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field21": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field21.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field22": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field22.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field23": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field23.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field24": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field24.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/russia_field25": {
+   "file": "res://ro_import/ground_paint/필드바닥/russia_field25.png",
+   "scale": 5.6
+  },
+  "필드바닥/russia_field26": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/russia_field26.png",
+   "from": [
+    "필드바닥/russia_field25"
+   ]
+  },
+  "필드바닥/게펜필드-00": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/게펜필드-00.png",
+   "from": [
+    "필드바닥/게펜필드-01",
+    "필드바닥/게펜필드-04"
+   ]
+  },
+  "필드바닥/게펜필드-01": {
+   "file": "res://ro_import/ground_paint/필드바닥/게펜필드-01.png",
+   "scale": 5.6
+  },
+  "필드바닥/게펜필드-02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/게펜필드-02.png",
+   "from": [
+    "필드바닥/prt_초원01",
+    "필드바닥/prt_흙02",
+    "필드바닥/게펜필드-01"
+   ]
+  },
+  "필드바닥/게펜필드-03": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/게펜필드-03.png",
+   "from": [
+    "필드바닥/prt_초원01",
+    "필드바닥/prt_흙02"
+   ]
+  },
+  "필드바닥/게펜필드-04": {
+   "file": "res://ro_import/ground_paint/필드바닥/게펜필드-04.png",
+   "scale": 5.6
+  },
+  "필드바닥/게펜필드-05": {
+   "file": "res://ro_import/ground_paint/필드바닥/게펜필드-05.png",
+   "scale": 5.6,
+   "from": "필드바닥/게펜필드-04"
+  },
+  "필드바닥/게펜필드-06": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/게펜필드-06.png",
+   "from": [
+    "필드바닥/prt_초원01",
+    "필드바닥/prt_흙02"
+   ]
+  },
+  "필드바닥/게펜필드-07": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/게펜필드-07.png",
+   "from": [
+    "필드바닥/prt_초원01",
+    "필드바닥/prt_흙02"
+   ]
+  },
+  "필드바닥/기업도시필드01": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/기업도시필드01.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04",
+    "필드바닥/라헬필드_03"
+   ]
+  },
+  "필드바닥/기업도시필드02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/기업도시필드02.png",
+   "from": [
+    "필드바닥/i_fild10"
+   ]
+  },
+  "필드바닥/기업도시필드03": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/기업도시필드03.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/기업도시필드04": {
+   "file": "res://ro_import/ground_paint/필드바닥/기업도시필드04.png",
+   "scale": 5.6
+  },
+  "필드바닥/기업도시필드05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/기업도시필드05.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04",
+    "필드바닥/라헬필드_03"
+   ]
+  },
+  "필드바닥/기업도시필드06": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/기업도시필드06.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/기업도시필드07": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/기업도시필드07.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/기업도시필드08": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/기업도시필드08.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04",
+    "필드바닥/라헬필드_03"
+   ]
+  },
+  "필드바닥/기업도시필드09": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/기업도시필드09.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04",
+    "필드바닥/라헬필드_03"
+   ]
+  },
+  "필드바닥/기업도시필드10": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/기업도시필드10.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/기업도시필드11": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/기업도시필드11.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/기업도시필드12": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/기업도시필드12.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04",
+    "필드바닥/라헬필드_03"
+   ]
+  },
+  "필드바닥/기업도시필드13": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/기업도시필드13.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/기업도시필드15": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/기업도시필드15.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04",
+    "필드바닥/라헬필드_03"
+   ]
+  },
+  "필드바닥/니플헤임바닥01": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥01.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥02.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥03": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥03.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥04": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥04.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥05.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥06": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥06.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥07": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥07.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥08": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥08.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥09": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥09.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥10": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥10.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥11": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥11.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥12": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥12.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥13": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥13.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥14": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥14.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥15": {
+   "file": "res://ro_import/ground_paint/필드바닥/니플헤임바닥15.png",
+   "scale": 5.6
+  },
+  "필드바닥/니플헤임바닥16": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥16.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥17": {
+   "file": "res://ro_import/ground_paint/필드바닥/니플헤임바닥17.png",
+   "scale": 5.6,
+   "from": "필드바닥/니플헤임바닥15"
+  },
+  "필드바닥/니플헤임바닥18": {
+   "file": "res://ro_import/ground_paint/필드바닥/니플헤임바닥18.png",
+   "scale": 5.6,
+   "from": "필드바닥/니플헤임바닥15"
+  },
+  "필드바닥/니플헤임바닥19": {
+   "file": "res://ro_import/ground_paint/필드바닥/니플헤임바닥19.png",
+   "scale": 5.6,
+   "from": "필드바닥/니플헤임바닥15"
+  },
+  "필드바닥/니플헤임바닥20": {
+   "file": "res://ro_import/ground_paint/필드바닥/니플헤임바닥20.png",
+   "scale": 5.6,
+   "from": "필드바닥/니플헤임바닥15"
+  },
+  "필드바닥/니플헤임바닥21": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥21.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥22": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥22.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥23": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥23.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥24": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥24.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/니플헤임바닥25": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/니플헤임바닥25.png",
+   "from": [
+    "필드바닥/니플헤임바닥15"
+   ]
+  },
+  "필드바닥/라헬필드_01": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/라헬필드_01.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04",
+    "필드바닥/라헬필드_03"
+   ]
+  },
+  "필드바닥/라헬필드_02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/라헬필드_02.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/라헬필드_03": {
+   "file": "res://ro_import/ground_paint/필드바닥/라헬필드_03.png",
+   "scale": 5.6
+  },
+  "필드바닥/라헬필드_04": {
+   "file": "res://ro_import/ground_paint/필드바닥/라헬필드_04.png",
+   "scale": 5.6
+  },
+  "필드바닥/라헬필드_05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/라헬필드_05.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/라헬필드_06": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/라헬필드_06.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/라헬필드_07": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/라헬필드_07.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04",
+    "필드바닥/라헬필드_03",
+    "필드바닥/라헬필드_04"
+   ]
+  },
+  "필드바닥/라헬필드_08": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/라헬필드_08.png",
+   "from": [
+    "필드바닥/i_fild10",
+    "필드바닥/기업도시필드04"
+   ]
+  },
+  "필드바닥/라헬필드_09": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/라헬필드_09.png",
+   "from": [
+    "필드바닥/i_fild10"
+   ]
+  },
+  "필드바닥/사막도시_01": {
+   "file": "res://ro_import/ground_paint/필드바닥/사막도시_01.png",
+   "scale": 5.6
+  },
+  "필드바닥/사막도시_02": {
+   "file": "res://ro_import/ground_paint/필드바닥/사막도시_02.png",
+   "scale": 5.6,
+   "from": "필드바닥/사막도시_01"
+  },
+  "필드바닥/사막도시_03": {
+   "file": "res://ro_import/ground_paint/필드바닥/사막도시_03.png",
+   "scale": 5.6,
+   "from": "필드바닥/사막도시_01"
+  },
+  "필드바닥/사막도시_04": {
+   "file": "res://ro_import/ground_paint/필드바닥/사막도시_04.png",
+   "scale": 5.6,
+   "from": "필드바닥/사막도시_07"
+  },
+  "필드바닥/사막도시_05": {
+   "file": "res://ro_import/ground_paint/필드바닥/사막도시_05.png",
+   "scale": 5.6,
+   "from": "필드바닥/사막도시_07"
+  },
+  "필드바닥/사막도시_06": {
+   "file": "res://ro_import/ground_paint/필드바닥/사막도시_06.png",
+   "scale": 5.6,
+   "from": "필드바닥/사막도시_08"
+  },
+  "필드바닥/사막도시_07": {
+   "file": "res://ro_import/ground_paint/필드바닥/사막도시_07.png",
+   "scale": 5.6
+  },
+  "필드바닥/사막도시_08": {
+   "file": "res://ro_import/ground_paint/필드바닥/사막도시_08.png",
+   "scale": 5.6
+  },
+  "필드바닥/사막도시_09": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/사막도시_09.png",
+   "from": [
+    "필드바닥/라헬필드_03"
+   ]
+  },
+  "필드바닥/사막도시_10": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/사막도시_10.png",
+   "from": [
+    "필드바닥/라헬필드_03",
+    "필드바닥/라헬필드_04"
+   ]
+  },
+  "필드바닥/사막도시_11": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/사막도시_11.png",
+   "from": [
+    "필드바닥/라헬필드_03",
+    "필드바닥/라헬필드_04",
+    "필드바닥/사막도시_01",
+    "필드바닥/사막도시_07"
+   ]
+  },
+  "필드바닥/사막도시_12": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/사막도시_12.png",
+   "from": [
+    "필드바닥/라헬필드_03",
+    "필드바닥/라헬필드_04",
+    "필드바닥/사막도시_01",
+    "필드바닥/사막도시_07"
+   ]
+  },
+  "필드바닥/사막도시_13": {
+   "file": "res://ro_import/ground_paint/필드바닥/사막도시_13.png",
+   "scale": 5.6,
+   "from": "필드바닥/사막도시_07"
+  },
+  "필드바닥/사막도시_14": {
+   "file": "res://ro_import/ground_paint/필드바닥/사막도시_14.png",
+   "scale": 5.6,
+   "from": "필드바닥/사막도시_07"
+  },
+  "필드바닥/사막도시_15": {
+   "file": "res://ro_import/ground_paint/필드바닥/사막도시_15.png",
+   "scale": 5.6,
+   "from": "필드바닥/사막도시_01"
+  },
+  "필드바닥/사막도시_16": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/사막도시_16.png",
+   "from": [
+    "필드바닥/라헬필드_03",
+    "필드바닥/라헬필드_04",
+    "필드바닥/사막도시_01",
+    "필드바닥/사막도시_07"
+   ]
+  },
+  "필드바닥/사막도시_17": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/사막도시_17.png",
+   "from": [
+    "필드바닥/라헬필드_03",
+    "필드바닥/라헬필드_04",
+    "필드바닥/사막도시_01",
+    "필드바닥/사막도시_07"
+   ]
+  },
+  "필드바닥/사막도시_18": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/사막도시_18.png",
+   "from": [
+    "필드바닥/라헬필드_03",
+    "필드바닥/라헬필드_04",
+    "필드바닥/사막도시_01",
+    "필드바닥/사막도시_07"
+   ]
+  },
+  "필드바닥/사막도시_19": {
+   "file": "res://ro_import/ground_paint/필드바닥/사막도시_19.png",
+   "scale": 5.6,
+   "from": "필드바닥/사막도시_07"
+  },
+  "필드바닥/숲속바닥-01": {
+   "file": "res://ro_import/ground_paint/필드바닥/숲속바닥-01.png",
+   "scale": 5.6
+  },
+  "필드바닥/숲속바닥-02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/숲속바닥-02.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/숲속바닥-03": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/숲속바닥-03.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/숲속바닥-04": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/숲속바닥-04.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/숲속바닥-05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/숲속바닥-05.png",
+   "from": [
+    "필드바닥/숲속바닥-01"
+   ]
+  },
+  "필드바닥/숲속바닥-06": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/숲속바닥-06.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/숲속바닥-07": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/숲속바닥-07.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/숲속바닥-08": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/숲속바닥-08.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/숲속바닥-09": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/숲속바닥-09.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/숲속바닥-10": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/숲속바닥-10.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/prt_초원01"
+   ]
+  },
+  "필드바닥/숲속바닥-11": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/숲속바닥-11.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/슈발츠풀바닥01": {
+   "file": "res://ro_import/ground_paint/필드바닥/슈발츠풀바닥01.png",
+   "scale": 5.6
+  },
+  "필드바닥/슈발츠풀바닥02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/슈발츠풀바닥02.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/i_fild10"
+   ]
+  },
+  "필드바닥/슈발츠풀바닥03": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/슈발츠풀바닥03.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/i_fild10"
+   ]
+  },
+  "필드바닥/슈발츠풀바닥04": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/슈발츠풀바닥04.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/i_fild10"
+   ]
+  },
+  "필드바닥/슈발츠풀바닥05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/슈발츠풀바닥05.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/i_fild10",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/슈발츠풀바닥06": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/슈발츠풀바닥06.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/i_fild10"
+   ]
+  },
+  "필드바닥/슈발츠풀바닥07": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/슈발츠풀바닥07.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/일본바닥03": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥03.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥04": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥04.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥05.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥06": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥06.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥07": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥07.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥08": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥08.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥09": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥09.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥10": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥10.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥11": {
+   "file": "res://ro_import/ground_paint/필드바닥/일본바닥11.png",
+   "scale": 5.6
+  },
+  "필드바닥/일본바닥13": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥13.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥14": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥14.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥15": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥15.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥16": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥16.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥17": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥17.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥18": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥18.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥21": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥21.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥24": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥24.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/일본바닥25": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/일본바닥25.png",
+   "from": [
+    "필드바닥/일본바닥11"
+   ]
+  },
+  "필드바닥/중국바닥01": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/중국바닥01.png",
+   "from": [
+    "필드바닥/중국바닥06"
+   ]
+  },
+  "필드바닥/중국바닥02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/중국바닥02.png",
+   "from": [
+    "필드바닥/중국바닥06"
+   ]
+  },
+  "필드바닥/중국바닥03": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/중국바닥03.png",
+   "from": [
+    "필드바닥/중국바닥06"
+   ]
+  },
+  "필드바닥/중국바닥04": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/중국바닥04.png",
+   "from": [
+    "필드바닥/중국바닥06"
+   ]
+  },
+  "필드바닥/중국바닥05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/중국바닥05.png",
+   "from": [
+    "필드바닥/중국바닥06"
+   ]
+  },
+  "필드바닥/중국바닥06": {
+   "file": "res://ro_import/ground_paint/필드바닥/중국바닥06.png",
+   "scale": 5.6
+  },
+  "필드바닥/중국바닥07": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/중국바닥07.png",
+   "from": [
+    "필드바닥/중국바닥06"
+   ]
+  },
+  "필드바닥/중국바닥10": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/중국바닥10.png",
+   "from": [
+    "필드바닥/중국바닥06"
+   ]
+  },
+  "필드바닥/중국바닥12": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/중국바닥12.png",
+   "from": [
+    "필드바닥/중국바닥06"
+   ]
+  },
+  "필드바닥/중국바닥13": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/중국바닥13.png",
+   "from": [
+    "필드바닥/중국바닥06"
+   ]
+  },
+  "필드바닥/중국바닥14": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/중국바닥14.png",
+   "from": [
+    "필드바닥/중국바닥06"
+   ]
+  },
+  "필드바닥/해변모래바닥01": {
+   "file": "res://ro_import/ground_paint/필드바닥/해변모래바닥01.png",
+   "scale": 5.6
+  },
+  "필드바닥/해변모래바닥02": {
+   "file": "res://ro_import/ground_paint/필드바닥/해변모래바닥02.png",
+   "scale": 5.6,
+   "from": "필드바닥/해변모래바닥01"
+  },
+  "필드바닥/해변모래바닥03": {
+   "file": "res://ro_import/ground_paint/필드바닥/해변모래바닥03.png",
+   "scale": 5.6,
+   "from": "필드바닥/해변모래바닥01"
+  },
+  "필드바닥/해변모래바닥04": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/해변모래바닥04.png",
+   "from": [
+    "필드바닥/해변모래바닥01",
+    "필드바닥/해변풀바닥04"
+   ]
+  },
+  "필드바닥/해변모래바닥05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/해변모래바닥05.png",
+   "from": [
+    "필드바닥/해변모래바닥01",
+    "필드바닥/해변풀바닥04"
+   ]
+  },
+  "필드바닥/해변모래바닥06": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/해변모래바닥06.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/해변모래바닥01"
+   ]
+  },
+  "필드바닥/해변모래바닥07": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/해변모래바닥07.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/해변풀바닥01": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/해변풀바닥01.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/해변모래바닥01",
+    "필드바닥/해변풀바닥04"
+   ]
+  },
+  "필드바닥/해변풀바닥02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/해변풀바닥02.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/해변모래바닥01",
+    "필드바닥/해변풀바닥04"
+   ]
+  },
+  "필드바닥/해변풀바닥03": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/해변풀바닥03.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/해변모래바닥01",
+    "필드바닥/해변풀바닥04"
+   ]
+  },
+  "필드바닥/해변풀바닥04": {
+   "file": "res://ro_import/ground_paint/필드바닥/해변풀바닥04.png",
+   "scale": 5.6
+  },
+  "필드바닥/해안경계바닥01": {
+   "file": "res://ro_import/ground_paint/필드바닥/해안경계바닥01.png",
+   "scale": 5.6
+  },
+  "필드바닥/해안경계바닥02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/해안경계바닥02.png",
+   "from": [
+    "필드바닥/moc_맨땅08"
+   ]
+  },
+  "필드바닥/해안경계바닥03": {
+   "file": "res://ro_import/ground_paint/필드바닥/해안경계바닥03.png",
+   "scale": 5.6,
+   "from": "필드바닥/해안경계바닥01"
+  },
+  "필드바닥/해안경계바닥04": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/해안경계바닥04.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/해변모래바닥01"
+   ]
+  },
+  "필드바닥/해안경계바닥05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/해안경계바닥05.png",
+   "from": [
+    "필드바닥/moc_맨땅08",
+    "필드바닥/해변모래바닥01"
+   ]
+  },
+  "필드바닥/휘겔필드01": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드01.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/휘겔필드02": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드02.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/휘겔필드03": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드03.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/휘겔필드04": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드04.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/휘겔필드05": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드05.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/휘겔필드06": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드06.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/휘겔필드07": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드07.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/휘겔필드15": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드15.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/휘겔필드16": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드16.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/휘겔필드17": {
+   "file": "res://ro_import/ground_paint/필드바닥/휘겔필드17.png",
+   "scale": 5.6
+  },
+  "필드바닥/휘겔필드18": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드18.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/휘겔필드19": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드19.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/휘겔필드20": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드20.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/휘겔필드21": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드21.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/휘겔필드22": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드22.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/휘겔필드24": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드24.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/휘겔필드25": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드25.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/휘겔필드26": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드26.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/휘겔필드27": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드27.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/슈발츠풀바닥01"
+   ]
+  },
+  "필드바닥/휘겔필드28": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드28.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/휘겔필드30": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드30.png",
+   "from": [
+    "필드바닥/abi_tex01",
+    "필드바닥/휘겔필드17"
+   ]
+  },
+  "필드바닥/휘겔필드45": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드45.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/휘겔필드46": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드46.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  },
+  "필드바닥/휘겔필드47": {
+   "albedo": "res://ro_import/ground_paint/필드바닥/휘겔필드47.png",
+   "from": [
+    "필드바닥/abi_tex01"
+   ]
+  }
+ }
+}

@@ -1,0 +1,389 @@
+{
+ "AC_CHARGEARROW": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "AC_DOUBLE": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "AC_SHOWER": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "AS_VENOMKNIFE": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Dagger"
+  ]
+ },
+ "BA_MUSICALSTRIKE": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "CG_ARROWVULCAN": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "DC_THROWARROW": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "GN_CARTCANNON": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Cannonball"
+  ]
+ },
+ "GN_SLINGITEM": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Throwweapon"
+  ]
+ },
+ "GS_BULLSEYE": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow",
+   "Dagger",
+   "Bullet",
+   "Shell",
+   "Grenade",
+   "Shuriken",
+   "Kunai",
+   "Cannonball",
+   "Throwweapon"
+  ]
+ },
+ "GS_CRACKER": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow",
+   "Dagger",
+   "Bullet",
+   "Shell",
+   "Grenade",
+   "Shuriken",
+   "Kunai",
+   "Cannonball",
+   "Throwweapon"
+  ]
+ },
+ "GS_DESPERADO": {
+  "amount": [
+   10
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "GS_DISARM": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "GS_DUST": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "GS_FULLBUSTER": {
+  "amount": [
+   2,
+   2,
+   4,
+   4,
+   6,
+   6,
+   8,
+   8,
+   10,
+   10
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "GS_GROUNDDRIFT": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Grenade"
+  ]
+ },
+ "GS_PIERCINGSHOT": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "GS_RAPIDSHOWER": {
+  "amount": [
+   5
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "GS_SPREADATTACK": {
+  "amount": [
+   5
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "GS_TRACKING": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "GS_TRIPLEACTION": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow",
+   "Dagger",
+   "Bullet",
+   "Shell",
+   "Grenade",
+   "Shuriken",
+   "Kunai",
+   "Cannonball",
+   "Throwweapon"
+  ]
+ },
+ "HT_POWER": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "KO_HAPPOKUNAI": {
+  "amount": [
+   8
+  ],
+  "types": [
+   "Kunai"
+  ]
+ },
+ "MA_CHARGEARROW": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "MA_DOUBLE": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "MA_SHARPSHOOTING": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "MA_SHOWER": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "NC_ARMSCANNON": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Cannonball"
+  ]
+ },
+ "NJ_KUNAI": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Kunai"
+  ]
+ },
+ "NJ_SYURIKEN": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Shuriken"
+  ]
+ },
+ "RA_AIMEDBOLT": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "RA_ARROWSTORM": {
+  "amount": [
+   10
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "RL_BANISHING_BUSTER": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "RL_D_TAIL": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Grenade"
+  ]
+ },
+ "RL_FIREDANCE": {
+  "amount": [
+   5
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "RL_FIRE_RAIN": {
+  "amount": [
+   10
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "RL_MASS_SPIRAL": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "RL_P_ALTER": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "RL_QD_SHOT": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Bullet",
+   "Shell",
+   "Grenade"
+  ]
+ },
+ "RL_R_TRIP": {
+  "amount": [
+   5
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "RL_S_STORM": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Bullet"
+  ]
+ },
+ "SC_TRIANGLESHOT": {
+  "amount": [
+   3
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "SN_SHARPSHOOTING": {
+  "amount": [
+   1
+  ],
+  "types": [
+   "Arrow"
+  ]
+ },
+ "WM_SEVERE_RAINSTORM": {
+  "amount": [
+   20
+  ],
+  "types": [
+   "Arrow"
+  ]
+ }
+}

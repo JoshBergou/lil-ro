@@ -1,0 +1,800 @@
+{
+ "_doc": "tools/ro_import/import_druid_kro.py: kRO's names, descriptions and prerequisites for the Druid line (GameDB lays them over rAthena's) | tools/ro_import/import_summoner_kro.py: the Summoner's (ROenglishRE's text)",
+ "DR_WEREWOLF": {
+  "name": "Shapeshift: Werewolf",
+  "desc": "Buff (toggle) · Self · Max Lv 1\nCasts off the human guise and awakens the fierce spirit of the wolf.\nWerewolf skills can be used while transformed.\nCannot be used under Wereraptor form or any Truth.\n[Lv 1]: Werewolf skills enabled, MaxHP +10%",
+  "requires": []
+ },
+ "DR_ENRAGE_WOLF": {
+  "name": "Enrage: Werewolf",
+  "desc": "Buff · Self · Max Lv 5\nUsable only in [Werewolf] form.\nThe wolf's wild nature boils over. For 300 seconds, Werewolf attack skills\ngrow stronger and melee physical damage increases.\n[Lv 1]: Melee physical damage +2%\n[Lv 5]: Melee physical damage +10%\nRequires: Blood Howling Lv 3",
+  "requires": [
+   {
+    "name": "DR_BLOOD_HOWLING",
+    "level": 3
+   }
+  ],
+  "form": "Werewolf"
+ },
+ "DR_NOMERCY_CLAW": {
+  "name": "No Mercy Claw",
+  "desc": "Melee physical · Self (area) · Max Lv 10\nUsable only in [Werewolf] form.\nMerciless claws strike every enemy around the caster twice.\nDeals more damage under [Enrage: Werewolf].\nDamage increases with the caster's Base Level and STR.\n[Lv 1]: ATK 80% per hit (120% enraged), 3x3 area\n[Lv 6]: area becomes 5x5\n[Lv 10]: ATK 800% per hit (1200% enraged), 5x5 area\nRequires: Shapeshift: Werewolf Lv 1",
+  "requires": [
+   {
+    "name": "DR_WEREWOLF",
+    "level": 1
+   }
+  ],
+  "form": "Werewolf"
+ },
+ "DR_CRUEL_BITE": {
+  "name": "Cruel Bite",
+  "desc": "Melee physical · 1 enemy · Max Lv 10\nUsable only in [Werewolf] form.\nLunges at an enemy within 5 cells and bites twice.\nDeals more damage under [Enrage: Werewolf].\nDamage increases with the caster's Base Level and STR.\n[Lv 1]: ATK 60% per hit (80% enraged)\n[Lv 10]: ATK 600% per hit (800% enraged)\nRequires: No Mercy Claw Lv 3",
+  "requires": [
+   {
+    "name": "DR_NOMERCY_CLAW",
+    "level": 3
+   }
+  ],
+  "form": "Werewolf"
+ },
+ "DR_HUNGER": {
+  "name": "Hunger",
+  "desc": "Melee physical · 1 enemy · Max Lv 10\nUsable only in [Werewolf] form.\nSpends 10% SP to maul one enemy and absorbs part of the damage as HP\n(at most 100,000 HP). Not affected by SP cost reductions.\nDeals more damage under [Enrage: Werewolf].\nDamage increases with the caster's Base Level and STR.\n[Lv 1]: ATK 80% (120% enraged), absorbs 1%\n[Lv 10]: ATK 800% (1200% enraged), absorbs 5%\nRequires: Cruel Bite Lv 3",
+  "requires": [
+   {
+    "name": "DR_CRUEL_BITE",
+    "level": 3
+   }
+  ],
+  "form": "Werewolf"
+ },
+ "DR_BLOOD_HOWLING": {
+  "name": "Blood Howling",
+  "desc": "Buff · Self · Max Lv 5\nUsable only in [Werewolf] form.\nA howl that awakens the instinct for battle.\n[Lv 1]: STR +2, LUK +2, HIT +10\n[Lv 5]: STR +10, LUK +10, HIT +50\nRequires: Shapeshift: Werewolf Lv 1",
+  "requires": [
+   {
+    "name": "DR_WEREWOLF",
+    "level": 1
+   }
+  ],
+  "form": "Werewolf"
+ },
+ "DR_BEASTY_NOSE": {
+  "name": "Beastly Nose",
+  "desc": "Passive · - · Max Lv 10\nApplies only in [Werewolf] form.\nA keen nose senses prey and quickens attacks.\n[Lv 1]: After-attack delay -1%\n[Lv 10]: After-attack delay -10%",
+  "requires": []
+ },
+ "DR_WERERAPTOR": {
+  "name": "Shapeshift: Wereraptor",
+  "desc": "Buff (toggle) · Self · Max Lv 1\nCasts off the human guise and awakens the spirit of the bird of prey.\nWereraptor skills can be used while transformed.\nCannot be used under Werewolf form or any Truth.\n[Lv 1]: Wereraptor skills enabled, movement speed +25%",
+  "requires": []
+ },
+ "DR_ENRAGE_RAPTOR": {
+  "name": "Enrage: Wereraptor",
+  "desc": "Buff · Self · Max Lv 5\nUsable only in [Wereraptor] form.\nThe raptor's wild nature boils over. For 300 seconds, Wereraptor attack skills\ngrow stronger and ranged physical damage increases.\n[Lv 1]: Ranged physical damage +2%\n[Lv 5]: Ranged physical damage +10%\nRequires: Preening Lv 3",
+  "requires": [
+   {
+    "name": "DR_PREENING",
+    "level": 3
+   }
+  ],
+  "form": "Wereraptor"
+ },
+ "DR_SHOOTING_FEATHER": {
+  "name": "Shooting Feather",
+  "desc": "Ranged physical · 1 enemy · Max Lv 10\nUsable only in [Wereraptor] form.\nFires sharp feathers at an enemy.\nDeals more damage under [Enrage: Wereraptor].\nDamage increases with the caster's Base Level and DEX.\n[Lv 1]: ATK 20% per hit (40% enraged)\n[Lv 10]: ATK 200% per hit (400% enraged)\nRequires: Shapeshift: Wereraptor Lv 1",
+  "requires": [
+   {
+    "name": "DR_WERERAPTOR",
+    "level": 1
+   }
+  ],
+  "form": "Wereraptor"
+ },
+ "DR_FLICKING_TONADO": {
+  "name": "Flicking Tornado",
+  "desc": "Ranged physical · Self (area) · Max Lv 10\nUsable only in [Wereraptor] form.\nWhips up a tornado around the caster, then leaps backwards.\nDeals more damage under [Enrage: Wereraptor].\nDamage increases with the caster's Base Level and DEX.\n[Lv 1]: ATK 100% (150% enraged), 3x3 area, 3-cell backstep\n[Lv 10]: ATK 1000% (1500% enraged), 7x7 area, 5-cell backstep\nRequires: Low Flight Lv 3",
+  "requires": [
+   {
+    "name": "DR_LOW_FLIGHT",
+    "level": 3
+   }
+  ],
+  "form": "Wereraptor"
+ },
+ "DR_LOW_FLIGHT": {
+  "name": "Low Flight",
+  "desc": "Ranged physical · 1 enemy · Max Lv 10\nUsable only in [Wereraptor] form.\nSwoops low to an enemy and strikes it and nearby enemies 3 times.\nDeals more damage under [Enrage: Wereraptor].\nDamage increases with the caster's Base Level and DEX.\n[Lv 1]: ATK 20% per hit (40% enraged), 3x3 area, range 5\n[Lv 10]: ATK 200% per hit (400% enraged), 7x7 area, range 7\nRequires: Shooting Feather Lv 3",
+  "requires": [
+   {
+    "name": "DR_SHOOTING_FEATHER",
+    "level": 3
+   }
+  ],
+  "form": "Wereraptor"
+ },
+ "DR_PREENING": {
+  "name": "Preening",
+  "desc": "Buff · Self · Max Lv 5\nUsable only in [Wereraptor] form.\nGrooms its feathers and becomes nimble for a while.\n[Lv 1]: AGI +2, DEX +2, FLEE +10\n[Lv 5]: AGI +10, DEX +10, FLEE +50\nRequires: Shapeshift: Wereraptor Lv 1",
+  "requires": [
+   {
+    "name": "DR_WERERAPTOR",
+    "level": 1
+   }
+  ],
+  "form": "Wereraptor"
+ },
+ "DR_SHARPE_EYES": {
+  "name": "Sharp Eyes",
+  "desc": "Passive · - · Max Lv 10\nApplies only in [Wereraptor] form.\nKeen eyes find every weak point.\n[Lv 1]: HIT +5\n[Lv 10]: HIT +50",
+  "requires": []
+ },
+ "DR_TRUTH_OF_ICE": {
+  "name": "Truth of Ice",
+  "desc": "Buff (toggle) · Self · Max Lv 1\nMasters the truth of ice: Water magic attack and Water skill damage increase.\nRequires: Nature's Logic Lv 1",
+  "requires": [
+   {
+    "name": "DR_NATURE_LOGIC",
+    "level": 1
+   }
+  ]
+ },
+ "DR_ICE_TOTEM": {
+  "name": "Ice Totem",
+  "desc": "Magic · 1 enemy · Max Lv 10\nDrops an ice totem on the target, dealing Water magic damage twice.\nUnder [Truth of Ice], damage increases with the caster's Base Level and INT.\n[Lv 1]: MATK 100% per hit\n[Lv 10]: MATK 1000% per hit",
+  "requires": []
+ },
+ "DR_ICE_CLOUD": {
+  "name": "Ice Cloud",
+  "desc": "Magic · 1 enemy (area) · Max Lv 10\nForms an ice cloud over the target that deals Water magic damage 4 times\nto it and enemies around it.\nUnder [Truth of Ice], damage increases with the caster's Base Level and INT.\n[Lv 1]: MATK 50% per hit, 7x7 area\n[Lv 10]: MATK 500% per hit, 7x7 area\nRequires: Ice Totem Lv 5",
+  "requires": [
+   {
+    "name": "DR_ICE_TOTEM",
+    "level": 5
+   }
+  ]
+ },
+ "DR_TRUTH_OF_WIND": {
+  "name": "Truth of Wind",
+  "desc": "Buff (toggle) · Self · Max Lv 1\nMasters the truth of wind: Wind magic attack and Wind skill damage increase.\nRequires: Nature's Logic Lv 1",
+  "requires": [
+   {
+    "name": "DR_NATURE_LOGIC",
+    "level": 1
+   }
+  ]
+ },
+ "DR_CUTTING_WIND": {
+  "name": "Cutting Wind",
+  "desc": "Magic · 1 enemy · Max Lv 10\nHurls a razor wind that deals Wind magic damage twice.\nUnder [Truth of Wind], hits 4 times and damage scales with Base Level and INT.\n[Lv 1]: MATK 50% per hit\n[Lv 10]: MATK 500% per hit",
+  "requires": []
+ },
+ "DR_WIND_BOMB": {
+  "name": "Wind Bomb",
+  "desc": "Magic · 1 enemy (area) · Max Lv 10\nThrows a sphere of wind that deals Wind magic damage 4 times to the target\nand enemies around it.\nUnder [Truth of Wind], hits 6 times and damage scales with Base Level and INT.\n[Lv 1]: MATK 50% per hit, 7x7 area\n[Lv 10]: MATK 500% per hit, 7x7 area\nRequires: Cutting Wind Lv 5",
+  "requires": [
+   {
+    "name": "DR_CUTTING_WIND",
+    "level": 5
+   }
+  ]
+ },
+ "DR_TRUTH_OF_EARTH": {
+  "name": "Truth of Earth",
+  "desc": "Buff (toggle) · Self · Max Lv 1\nMasters the truth of earth: Earth magic attack and Earth skill damage increase.\nRequires: Nature's Logic Lv 1",
+  "requires": [
+   {
+    "name": "DR_NATURE_LOGIC",
+    "level": 1
+   }
+  ]
+ },
+ "DR_EARTH_FLOWER": {
+  "name": "Earth Flower",
+  "desc": "Magic · 1 enemy · Max Lv 10\nBlooms a flower on the target, dealing Earth magic damage.\nUnder [Truth of Earth], damage increases with the caster's Base Level and INT.\n[Lv 1]: MATK 100%\n[Lv 10]: MATK 1000%",
+  "requires": []
+ },
+ "DR_AROUND_FLOWER": {
+  "name": "Around Flower",
+  "desc": "Magic · Self (area) · Max Lv 10\nBlooms flowers around the caster, dealing Earth magic damage to nearby enemies.\nUnder [Truth of Earth], damage increases with the caster's Base Level and INT.\n[Lv 1]: MATK 100%, 5x5 area\n[Lv 10]: MATK 1000%, 5x5 area\nRequires: Earth Flower Lv 5",
+  "requires": [
+   {
+    "name": "DR_EARTH_FLOWER",
+    "level": 5
+   }
+  ]
+ },
+ "DR_NATURE_SHIELD": {
+  "name": "Nature's Shield",
+  "desc": "Buff · Self · Max Lv 10\nTemporarily raises INT, VIT, DEF and MDEF.\n[Lv 1]: DEF +10, INT/VIT/MDEF +1\n[Lv 10]: DEF +100, INT/VIT/MDEF +10",
+  "requires": []
+ },
+ "DR_NATURE_LOGIC": {
+  "name": "Nature's Logic",
+  "desc": "Passive · - · Max Lv 10\nUnderstanding the ways of nature raises MATK.\n[Lv 1]: MATK +25\n[Lv 10]: MATK +70",
+  "requires": []
+ },
+ "KR_NASTY_SLASH": {
+  "name": "Nasty Slash",
+  "desc": "Melee physical · 1 enemy (area) · Max Lv 5\nUsable only in [Werewolf] form.\nA vicious strike that hits the target and enemies around it twice,\nthen the caster leaps 5 cells back. Range 3.\nDamage increases with the caster's Base Level and STR.\n[Lv 1]: ATK 1150% per hit (1450% enraged), 3x3 area\n[Lv 5]: ATK 1350% per hit (1650% enraged), 5x5 area\nRequires: Double Slash Lv 3",
+  "requires": [
+   {
+    "name": "KR_DOUBLE_SLASH",
+    "level": 3
+   }
+  ],
+  "form": "Werewolf"
+ },
+ "KR_DOUBLE_SLASH": {
+  "name": "Double Slash",
+  "desc": "Melee physical · 1 enemy (area) · Max Lv 10\nUsable only in [Werewolf] form.\nTwo crossing slashes hit the target and enemies around it twice. Range 3.\nDamage increases with the caster's Base Level and STR.\n[Lv 1]: ATK 1200% per hit (1600% enraged), 3x3 area\n[Lv 10]: ATK 1920% per hit (2320% enraged), 7x7 area",
+  "requires": [],
+  "form": "Werewolf"
+ },
+ "KR_CLAW_WAVE": {
+  "name": "Claw Wave",
+  "desc": "Melee physical · 1 enemy (area) · Max Lv 10\nUsable only in [Werewolf] form.\nSends a wave of claw strikes at the target and enemies around it. Range 7.\nDamage increases with the caster's Base Level and STR.\n[Lv 1]: ATK 880% per hit (1200% enraged), 3x3 area\n[Lv 10]: ATK 1510% per hit (1830% enraged), 7x7 area\nRequires: Nasty Slash Lv 3",
+  "requires": [
+   {
+    "name": "KR_NASTY_SLASH",
+    "level": 3
+   }
+  ],
+  "form": "Werewolf"
+ },
+ "KR_CHOP_CHOP": {
+  "name": "Chop Chop",
+  "desc": "Melee physical · Self (area) · Max Lv 10\nUsable only in [Werewolf] form.\nSpins and slashes every enemy around the caster.\nDamage increases with the caster's Base Level and STR.\nKeeps going while the skill's hotkey is held down.\n[Lv 1]: ATK 740% (1140% enraged), diamond radius 2\n[Lv 10]: ATK 1460% (1860% enraged), diamond radius 4\nRequires: Double Slash Lv 5, Claw Wave Lv 5",
+  "requires": [
+   {
+    "name": "KR_DOUBLE_SLASH",
+    "level": 5
+   },
+   {
+    "name": "KR_CLAW_WAVE",
+    "level": 5
+   }
+  ],
+  "form": "Werewolf"
+ },
+ "KR_IRON_HOWLING": {
+  "name": "Iron Howling",
+  "desc": "Buff · Self · Max Lv 5\nUsable only in [Werewolf] form.\nA howl that briefly reduces all damage taken.\n[Lv 1]: Physical/magic damage taken -10% for 2 s\n[Lv 5]: Physical/magic damage taken -30% for 4.5 s\nRequires: Blood Howling Lv 3",
+  "requires": [
+   {
+    "name": "DR_BLOOD_HOWLING",
+    "level": 3
+   }
+  ],
+  "form": "Werewolf"
+ },
+ "KR_WOLF_INSTINCT": {
+  "name": "Wolf Instinct",
+  "desc": "Passive · - · Max Lv 10\nApplies only in [Werewolf] form.\nInner instinct raises damage against every size of enemy.\n[Lv 1]: Small/Medium/Large +1%/+1%/+1%\n[Lv 10]: Small/Medium/Large +10%/+8%/+5%\nRequires: Claw Wave Lv 3, Iron Howling Lv 3",
+  "requires": [
+   {
+    "name": "KR_CLAW_WAVE",
+    "level": 3
+   },
+   {
+    "name": "KR_IRON_HOWLING",
+    "level": 3
+   }
+  ]
+ },
+ "KR_SHARPEN_GUST": {
+  "name": "Sharpen Gust",
+  "desc": "Ranged physical · 1 enemy (area) · Max Lv 10\nUsable only in [Wereraptor] form.\nA cutting gust that strikes in a 3x7 line. Range 6.\nDamage increases with the caster's Base Level and DEX.\n[Lv 1]: ATK 1000% per hit (1550% enraged)\n[Lv 10]: ATK 1720% per hit (2270% enraged)",
+  "requires": [],
+  "form": "Wereraptor"
+ },
+ "KR_SHARPEN_HAIL": {
+  "name": "Sharpen Hail",
+  "desc": "Ranged physical · 1 enemy (area) · Max Lv 10\nUsable only in [Wereraptor] form.\nA hail of sharpened feathers falls on an area. Range 7.\nDamage increases with the caster's Base Level and DEX.\n[Lv 1]: ATK 640% per hit (940% enraged), 5x5 area\n[Lv 10]: ATK 1000% per hit (1300% enraged), 9x9 area\nRequires: Sharpen Gust Lv 5",
+  "requires": [
+   {
+    "name": "KR_SHARPEN_GUST",
+    "level": 5
+   }
+  ],
+  "form": "Wereraptor"
+ },
+ "KR_TYPHOON_WING": {
+  "name": "Typhoon Wing",
+  "desc": "Ranged physical · 1 enemy (area) · Max Lv 10\nUsable only in [Wereraptor] form.\nA typhoon from beating wings strikes and knocks enemies back.\nDamage increases with the caster's Base Level and DEX.\n[Lv 1]: ATK 600% per hit (900% enraged), range 5, 5x5 area, knockback 2\n[Lv 10]: ATK 1320% per hit (1620% enraged), range 6, 7x7 area, knockback 4",
+  "requires": [],
+  "form": "Wereraptor"
+ },
+ "KR_FEATHER_SPRINKLE": {
+  "name": "Feather Sprinkle",
+  "desc": "Ranged physical · Self (area) · Max Lv 5\nUsable only in [Wereraptor] form.\nScatters countless feathers, hitting every enemy around the caster 3 times.\nDamage increases with the caster's Base Level and DEX.\n[Lv 1]: ATK 1100% per hit (1490% enraged), 5x5 area\n[Lv 5]: ATK 1460% per hit (1850% enraged), 7x7 area\nRequires: Shooting Feather Lv 5, Sharpen Hail Lv 3",
+  "requires": [
+   {
+    "name": "DR_SHOOTING_FEATHER",
+    "level": 5
+   },
+   {
+    "name": "KR_SHARPEN_HAIL",
+    "level": 3
+   }
+  ],
+  "form": "Wereraptor"
+ },
+ "KR_WIND_VEIL": {
+  "name": "Wind Veil",
+  "desc": "Buff · Self · Max Lv 5\nUsable only in [Wereraptor] form.\nWraps the caster in wind: less damage taken and faster movement, briefly.\n[Lv 1]: Physical/magic damage taken -5%, move speed +50%, 1.5 s\n[Lv 5]: Physical/magic damage taken -15%, move speed +150%, 4 s\nRequires: Typhoon Wing Lv 3",
+  "requires": [
+   {
+    "name": "KR_TYPHOON_WING",
+    "level": 3
+   }
+  ],
+  "form": "Wereraptor"
+ },
+ "KR_RAPTORIAL_INSTINCT": {
+  "name": "Raptorial Instinct",
+  "desc": "Passive · - · Max Lv 10\nApplies only in [Wereraptor] form.\nInner instinct raises damage against every size of enemy.\n[Lv 1]: Small/Medium/Large +1%/+1%/+1%\n[Lv 10]: Small/Medium/Large +5%/+8%/+10%\nRequires: Feather Sprinkle Lv 3, Typhoon Wing Lv 3",
+  "requires": [
+   {
+    "name": "KR_FEATHER_SPRINKLE",
+    "level": 3
+   },
+   {
+    "name": "KR_TYPHOON_WING",
+    "level": 3
+   }
+  ]
+ },
+ "KR_ICE_PILLAR": {
+  "name": "Ice Pillar",
+  "desc": "Magic · Ground · Max Lv 10\nDrops a huge ice pillar that deals Water magic damage twice and spreads ice fog.\nThe pillar lasts 7 s; each second its fog deals Water magic damage in an area\nand empowers the caster's Water skills. Range 7.\nUnder [Truth of Ice], the pillar deals a little more damage.\n[Lv 1]: MATK 720% / fog 450%, 3x3 area / fog 7x7\n[Lv 10]: MATK 1800% / fog 900%, 5x5 area / fog 9x9\nRequires: Ice Totem Lv 5",
+  "requires": [
+   {
+    "name": "DR_ICE_TOTEM",
+    "level": 5
+   }
+  ]
+ },
+ "KR_ICE_SPLASH": {
+  "name": "Ice Splash",
+  "desc": "Magic · 1 enemy (area) · Max Lv 10\nIce blades burst under the target, hitting it and nearby enemies 3 times. Range 7.\nUnder [Truth of Ice], damage increases with the caster's Base Level and INT.\n[Lv 1]: MATK 1140% per hit, 5x5 area\n[Lv 10]: MATK 1770% per hit, 7x7 area\nRequires: Ice Cloud Lv 5",
+  "requires": [
+   {
+    "name": "DR_ICE_CLOUD",
+    "level": 5
+   }
+  ]
+ },
+ "KR_THUNDERING_FOCUS": {
+  "name": "Thundering Focus",
+  "desc": "Magic · Self (area) · Max Lv 10\nReleases lightning around the caster (Wind magic, 2 hits) and gains Charge.\nWhen Overcharged, the empowered version is cast and hits 3 times.\nUnder [Truth of Wind], damage increases with the caster's Base Level and INT.\n[Lv 1]: MATK 840% per hit (1420% empowered), 5x5 area\n[Lv 10]: MATK 1470% per hit (2050% empowered), 7x7 area",
+  "requires": []
+ },
+ "KR_THUNDERING_ORB": {
+  "name": "Thundering Orb",
+  "desc": "Magic · Ground (area) · Max Lv 10\nHurls a ball of lightning (Wind magic, 3 hits) and gains Charge. Range 7.\nWhen Overcharged, the empowered version is cast and hits 4 times.\nUnder [Truth of Wind], damage increases with the caster's Base Level and INT.\n[Lv 1]: MATK 1400% per hit (1750% empowered), 7x7 area\n[Lv 10]: MATK 2030% per hit (2650% empowered), 7x7 area\nRequires: Wind Bomb Lv 5, Thundering Focus Lv 1",
+  "requires": [
+   {
+    "name": "DR_WIND_BOMB",
+    "level": 5
+   },
+   {
+    "name": "KR_THUNDERING_FOCUS",
+    "level": 1
+   }
+  ]
+ },
+ "KR_THUNDERING_CALL": {
+  "name": "Thundering Call",
+  "desc": "Magic · 1 enemy (area) · Max Lv 10\nCalls down a mighty thunderbolt (Wind magic, 3 hits) and gains Charge. Range 7.\nWhen Overcharged, the empowered version is cast.\nUnder [Truth of Wind], damage increases with the caster's Base Level and INT.\n[Lv 1]: MATK 5200% per hit (9500% empowered), 3x3 area\n[Lv 10]: MATK 7000% per hit (14000% empowered), 5x5 area\nRequires: Thundering Focus Lv 5, Thundering Orb Lv 5",
+  "requires": [
+   {
+    "name": "KR_THUNDERING_FOCUS",
+    "level": 5
+   },
+   {
+    "name": "KR_THUNDERING_ORB",
+    "level": 5
+   }
+  ]
+ },
+ "KR_EARTH_DRILL": {
+  "name": "Earth Drill",
+  "desc": "Magic · 1 enemy · Max Lv 10\nThorns erupt under the target (Earth magic) and the caster gains Growth.\nAt full Growth, Ground Bloom is cast instead. Range 7.\nUnder [Truth of Earth], damage increases with the caster's Base Level and INT.\n[Lv 1]: MATK 1510%\n[Lv 10]: MATK 2050%\nRequires: Earth Bud Lv 1",
+  "requires": [
+   {
+    "name": "KR_EARTH_BUD",
+    "level": 1
+   }
+  ]
+ },
+ "KR_EARTH_STAMP": {
+  "name": "Earth Stamp",
+  "desc": "Magic · Ground (area) · Max Lv 10\nOverturns the ground (Earth magic, 3 hits) and the caster gains Growth.\nAt full Growth, Ground Bloom is cast instead. Range 7.\nUnder [Truth of Earth], damage increases with the caster's Base Level and INT.\n[Lv 1]: MATK 1000% per hit, 5x5 area\n[Lv 10]: MATK 1630% per hit, 7x7 area\nRequires: Earth Drill Lv 5",
+  "requires": [
+   {
+    "name": "KR_EARTH_DRILL",
+    "level": 5
+   }
+  ]
+ },
+ "KR_EARTH_BUD": {
+  "name": "Earth Bud",
+  "desc": "Passive · - · Max Lv 5\nApplies only when not transformed. Raises MaxHP and lets the caster gather Growth.\nIts level empowers Ground Bloom: cast when Growth is gained at full Growth,\nit deals Earth magic damage 3 times in an area, heals some HP and consumes Growth.\n[Lv 1]: MaxHP +2%\n[Lv 5]: Ground Bloom MATK 14000% per hit, heals 15% MaxHP, 11x11 area\nRequires: Around Flower Lv 5",
+  "requires": [
+   {
+    "name": "DR_AROUND_FLOWER",
+    "level": 5
+   }
+  ]
+ },
+ "KR_NATURE_VIGOUR": {
+  "name": "Nature's Vigour",
+  "desc": "Passive · - · Max Lv 5\nDraws vigour from nature: MaxSP and natural SP recovery increase.\n[Lv 1]: MaxSP +2%, SP recovery +10%\n[Lv 5]: MaxSP +10%, SP recovery +50%",
+  "requires": []
+ },
+ "KR_NATURE_PROTECTION": {
+  "name": "Nature's Protection",
+  "desc": "Buff · Self · Max Lv 5\nBecomes a small World Tree for a moment: damage taken drops sharply\nand HP and SP are restored.\n[Lv 1]: Damage taken -60%, heals 5% MaxHP and 3% MaxSP, 2 s\n[Lv 5]: Damage taken -99%, heals 25% MaxHP and 15% MaxSP, 2 s\nRequires: Nature's Shield Lv 5, Nature's Logic Lv 3, Nature's Vigour Lv 3",
+  "requires": [
+   {
+    "name": "DR_NATURE_SHIELD",
+    "level": 5
+   },
+   {
+    "name": "DR_NATURE_LOGIC",
+    "level": 3
+   },
+   {
+    "name": "KR_NATURE_VIGOUR",
+    "level": 3
+   }
+  ]
+ },
+ "SU_ARCLOUSEDASH": {
+  "name": "Arclouse Dash",
+  "desc": "Max Level: 5\nSkill Form: Animal(Supportive)\nTarget: Player\nDescription: Absorbs the spirit of\nArclouse to become very agile for a\nwhile. In addition, if the target is a\nDoram race, this skill will increase\nlong range physical attacks by 10%.\n[Lv 1]: Duration: 60 seconds, AGI +20,\nIncreases Movement Speed\n[Lv 2]: Duration: 70 seconds, AGI +25,\nIncreases Movement Speed\n[Lv 3]: Duration: 80 seconds, AGI +30,\nIncreases Movement Speed\n[Lv 4]: Duration: 90 seconds, AGI +35,\nIncreases Movement Speed\n[Lv 5]: Duration: 100 seconds, AGI +40,\nIncreases Movement Speed",
+  "requires": [
+   {
+    "name": "SU_PICKYPECK",
+    "level": 3
+   }
+  ]
+ },
+ "SU_BASIC_SKILL": {
+  "name": "New Basic Skill",
+  "desc": "Max Level: 1\nSkill Form: Passive\nDescription: Enables the use of Basic\nInterface skills.\nEnables: trading, emotions, sitting,\nopening a chat room, joining and\norganizing a party, usage of Kafra\nstorage.",
+  "requires": []
+ },
+ "SU_BITE": {
+  "name": "Bite",
+  "desc": "Max Level: 1\nSkill Form: Offensive\nTarget: Enemy\nDescription: Attacks an enemy with a\nbite. It will inflict greater attack on\nweakened enemy. When base level is\nover 30, there's a chance the skill\nwill be activated again. For every 30\nbase levels, the activation chance is\nincreased.\n[Lv 1]: 200% damage",
+  "requires": [
+   {
+    "name": "SU_BASIC_SKILL",
+    "level": 1
+   }
+  ]
+ },
+ "SU_BUNCHOFSHRIMP": {
+  "name": "Bunch of Shrimp",
+  "desc": "Max Level: 5\nSkill Form: Seafood(Supportive)\nTarget: All party members on the same screen\nDescription: With the help of a steady\nswarm of shrimp, ATK and MATK increases\nby 10% for a period of time.\nConsumes 1 Shrimp.\n[Lv 1]: Duration: 60 seconds\n[Lv 2]: Duration: 90 seconds\n[Lv 3]: Duration: 120 seconds\n[Lv 4]: Duration: 150 seconds\n[Lv 5]: Duration: 180 seconds",
+  "requires": [
+   {
+    "name": "SU_FRESHSHRIMP",
+    "level": 3
+   }
+  ]
+ },
+ "SU_CHATTERING": {
+  "name": "Chattering",
+  "desc": "Max Level: 5\nSkill Form: Plant(Supportive)\nTarget: Self\nDescription: Awakens the hunter's\ninstinct and become excited. For 5 sec\nincreases ATK and MATK by 100, for 10\nsecond movement speed is increased.\n[Lv 1]: Cost 50 SP\n[Lv 2]: Cost 45 SP\n[Lv 3]: Cost 40 SP\n[Lv 4]: Cost 35 SP\n[Lv 5]: Cost 30 SP",
+  "requires": [
+   {
+    "name": "SU_POWEROFLAND",
+    "level": 1
+   }
+  ]
+ },
+ "SU_CN_METEOR": {
+  "name": "Catnip Meteor",
+  "desc": "Max Level: 5\nSkill Form: Plant(Offensive)\nTarget: Enemy\nDescription: Summons a giant\ncatnip spirit from very high place and\ndrops it to deal Neutral magical damage.\nThe number of falling catnip\ndepends on the skill level used. It has\n5x5 AoE per catnip. If the caster's Base Level\nis 100 or higher, the damage is\nadditionally increased according to the\ncaster's Base Level and INT.\nWhen 1 catnip is consumed,\nit adds a chance to curse target.\n[Lv 1]: MATK 300%/AoE: 7x7 cells\n[Lv 2]: MATK 400%/AoE: 7x7 cells\n[Lv 3]: MATK 500%/AoE: 7x7 cells\n[Lv 4]: MATK 600%/AoE: 7x7 cells\n[Lv 5]: MATK 700%/AoE: 7x7 cells",
+  "requires": [
+   {
+    "name": "SU_SV_ROOTTWIST",
+    "level": 3
+   }
+  ]
+ },
+ "SU_CN_POWDERING": {
+  "name": "Catnip Powdering",
+  "desc": "Max Level: 5\nSkill Form: Plant(Supportive)\nTarget: Enemy\nDescription: Scatteres Catnip powder\nin an area over a period of time which\nreduces ATK and MATK by 50% as well as\nreducing the movement speed. Greatly\nincreases HP and SP regen.\nConsumes 1 Catnip Fruit.\n[Lv 1]: AoE: 3x3 cells, Duration: 3 seconds\n[Lv 2]: AoE: 3x3 cells, Duration:  seconds\n[Lv 3]: AoE: 5x5 cells, Duration: 5 seconds\n[Lv 4]: AoE: 5x5 cells, Duration: 6 seconds\n[Lv 5]: AoE: 7x7 cells, Duration: 7 seconds",
+  "requires": [
+   {
+    "name": "SU_CN_METEOR",
+    "level": 3
+   }
+  ]
+ },
+ "SU_FRESHSHRIMP": {
+  "name": "Fresh Shrimp",
+  "desc": "Max Level: 5\nSkill Form: Seafood(Recovery)\nTarget: Player\nDescription: Absorbs the spirit of a\nsmall fresh shrimp little by little to\nrecover HP for 2 minutes. It restores\n50% amount of standard Level 5 Heal\nskill, Increased Heal Recovery is added\nto corresponding value.\n[Lv 1]: Recover every 10 seconds\n[Lv 2]: Recover every 9 seconds\n[Lv 3]: Recover every 8 seconds\n[Lv 4]: Recover every 7 seconds\n[Lv 5]: Recover every 6 seconds",
+  "requires": [
+   {
+    "name": "SU_SPRITEMABLE",
+    "level": 1
+   }
+  ]
+ },
+ "SU_GROOMING": {
+  "name": "Grooming",
+  "desc": "Max Level: 5\nSkill Form: Seafood(Supportive)\nTarget: Self\nDescription: Heals wound by licking\nyourself. Heals: Stun, Frozen, Stone\nCurse, Sleep, Silence, Bleeding,\nPoison, Fear, Mandragora Howling,\nFreezing and Crystallization.\nIncreases FLEE for skill duration.\n[Lv 1]: FLEE +100, Duration: 3 seconds\n[Lv 2]: FLEE +100, Duration: 4 seconds\n[Lv 3]: FLEE +100, Duration: 5 seconds\n[Lv 4]: FLEE +100, Duration: 6 seconds\n[Lv 5]: FLEE +100, Duration: 7 seconds",
+  "requires": [
+   {
+    "name": "SU_POWEROFSEA",
+    "level": 1
+   }
+  ]
+ },
+ "SU_HIDE": {
+  "name": "Hide",
+  "desc": "Max Level: 1\nType: Supportive\nDescription: Avoid attacks from enemies\nby hiding in the bushes. But can be\nfound by enemy's detection skills.",
+  "requires": [
+   {
+    "name": "SU_BITE",
+    "level": 1
+   }
+  ]
+ },
+ "SU_HISS": {
+  "name": "Hiss",
+  "desc": "Max Level: 5\nSkill Form: Animal(Supportive)\nTarget: Party member\nDescription: Becomes alert to threats.\nIncreases movement speed of all party\nmember on screen including yourself for\ncertain seconds.\n[Lv 1]: Perfect dodge +50 for 3 seconds,\nIncrease Movement Speed for 3 seconds\n[Lv 2]: Perfect dodge +50 for 3 seconds,\nIncrease Movement Speed for 3 sec\n[Lv 3]: Perfect dodge +50 for 3 seconds,\nIncrease Movement Speed for 4 sec\n[Lv 4]: Perfect dodge +50 for 3 seconds,\nIncrease Movement Speed for 4 sec\n[Lv 5]: Perfect dodge +50 for 3 seconds,\nIncrease Movement Speed for 5 sec",
+  "requires": [
+   {
+    "name": "SU_POWEROFLIFE",
+    "level": 1
+   }
+  ]
+ },
+ "SU_LOPE": {
+  "name": "Lope",
+  "desc": "Max Level: 3\nSkill Form: Movement\nDescription: Moves to another position\nby performing a high jump. When\ntargeting an impassable cell, the\ncharacter will land on the closest\nmoveable forward cell. This skill can\nnot be used on maps where fly wings\nare disabled. When this skill is\nlearned, the cast time and reuse delay\nof the guild skill Emergency Call\ndoubled.\n[Lv 1]: Move 6 cells\n[Lv 2]: Move 10 cells\n[Lv 3]: Move 14 cells",
+  "requires": [
+   {
+    "name": "SU_STOOP",
+    "level": 1
+   }
+  ]
+ },
+ "SU_LUNATICCARROTBEAT": {
+  "name": "Lunatic Carrot Beat",
+  "desc": "Max Level: 5\nSkill Form: Animal(Offensive)\nTarget: Enemy\nDescription: Carrots are raised with\nthe anger of spirit of the lunatic to\nattack enemies. If the caster's Base Level\nis 100 or higher, the damage is\nadditionally increased according to the\ncaster's Base Level and INT.\nWhen 1 carrot is consumed,\nit adds a chance to stun enemy.\n[Lv 1]: ATK 300%/AoE: 3x3 cells\n[Lv 2]: ATK 400%/AoE: 3x3 cells\n[Lv 3]: ATK 500%/AoE: 5x5 cells\n[Lv 4]: ATK 600%/AoE: 5x5 cells\n[Lv 5]: ATK 700%/AoE: 7x7 cells",
+  "requires": [
+   {
+    "name": "SU_SCAROFTAROU",
+    "level": 3
+   }
+  ]
+ },
+ "SU_MEOWMEOW": {
+  "name": "Meow Meow",
+  "desc": "Max Level: 5\nSkill Form: Plant(Supportive)\nTarget: Party member\nDescription: Chattering to awaken the\nhunting instinct of fellow, that\nincreases ATK and MATK by 100 and\nmovement speed to all party member on\nscreen and self.\n[Lv 1]: Duration: 8 seconds, 100 SP cost/second\n[Lv 2]: Duration: 8 seconds, 90 SP cost/second\n[Lv 3]: Duration: 10 seconds, 80 SP cost/second\n[Lv 4]: Duration: 10 seconds, 70 SP cost/second\n[Lv 5]: Duration: 12 seconds, 60 SP cost/second",
+  "requires": [
+   {
+    "name": "SU_CHATTERING",
+    "level": 5
+   }
+  ]
+ },
+ "SU_NYANGGRASS": {
+  "name": "Nyang Grass",
+  "desc": "Max Level: 5\nSkill Form: Plant(Supportive)\nTarget: Enemy\nDescription: Neutralizes enemy's defense\npower within area of effect (Skill\nimmediately ends when you leave the\narea). Reduces player type enemy's\nequipment DEF and MDEF to 0. For\nmonster, the reducement is only 50%.\n[Lv 1]: AoE: 5x5 cells, 6 SP cost/second\n[Lv 2]: AoE: 5x5 cells, 7 SP cost/second\n[Lv 3]: AoE: 7x7 cells, 8 SP cost/second\n[Lv 4]: AoE: 7x7 cells, 9 SP cost/second\n[Lv 5]: AoE: 9x9 cells, 10 SP cost/second",
+  "requires": [
+   {
+    "name": "SU_MEOWMEOW",
+    "level": 5
+   }
+  ]
+ },
+ "SU_PICKYPECK": {
+  "name": "Picky Peck",
+  "desc": "Max Level: 5\nSkill Form: Animal(Offensive)\nTarget: Enemy\nDescription: The angry spirits of Picky\nshoots from afar and strike the enemy.\nWhen the enemy has less than 50% HP\nleft, the damage is doubled. When base\nlevel is over 30, there's a chance the\nskill will be activated again. For\nevery 30 base levels, the activation\nchance is increased.\n[Lv 1]: ATK 300%\n[Lv 2]: ATK 400%\n[Lv 3]: ATK 500%\n[Lv 4]: ATK 600%\n[Lv 5]: ATK 700%",
+  "requires": [
+   {
+    "name": "SU_SPRITEMABLE",
+    "level": 1
+   }
+  ]
+ },
+ "SU_POWEROFFLOCK": {
+  "name": "Power of Flock",
+  "desc": "Max Level: 5\nSkill Form: Animal(Supportive)\nTarget: Enemy\nDescription: Makes a shuddering pose.\nInflicts Fear and Frozen statuses to\nall targets within skill area.\n[Lv 1]: AoE: 7x7 cells\n[Lv 2]: AoE: 9x9 cells\n[Lv 3]: AoE: 11x11 cells\n[Lv 4]: AoE: 13x13 cells\n[Lv 5]: AoE: Entire screen",
+  "requires": [
+   {
+    "name": "SU_HISS",
+    "level": 5
+   }
+  ]
+ },
+ "SU_POWEROFLAND": {
+  "name": "Power of Earth",
+  "desc": "Max Level: 1\nSkill Form: Passive\nDescription: Obtains the power of the\nSpirit of Earth. Increases INT by 20. If\nmore than 20 skill points are invested\non plant-based skills, increases MATK\nby 20%.",
+  "requires": [
+   {
+    "name": "SU_CN_POWDERING",
+    "level": 3
+   }
+  ]
+ },
+ "SU_POWEROFLIFE": {
+  "name": "Power of Life",
+  "desc": "Max Level: 1\nSkill Form: Passive\nDescription: Obtains the power of the\nSpirit of Life. Increases FLEE, HIT and\nCRIT by 20. If more than 20 skill\npoints are invested on animal-based\nskills, increases long range physical\nattack by 20%.",
+  "requires": [
+   {
+    "name": "SU_LUNATICCARROTBEAT",
+    "level": 3
+   }
+  ]
+ },
+ "SU_POWEROFSEA": {
+  "name": "Power of Sea",
+  "desc": "Max Level: 1\nSkill Form: Passive\nDescription: Obtains the power of the\nSpirit of Sea. Increases healing skills\nby 10%. If more than 20 skill points\nare invested on seafood-based skills,\nthen the effectiveness of healing\nincreases by another 20%.",
+  "requires": [
+   {
+    "name": "SU_TUNAPARTY",
+    "level": 3
+   }
+  ]
+ },
+ "SU_PURRING": {
+  "name": "Purring",
+  "desc": "Max Level: 5\nSkill Form: Seafood(Supportive)\nTarget: Party member\nDescription: Grants Grooming state for\ncertain amount time to all party members\non screen and self.\n[Lv 1]: FLEE +100, Duration: 7 seconds\n[Lv 2]: FLEE +100, Duration: 9 seconds\n[Lv 3]: FLEE +100, Duration: 11 seconds\n[Lv 4]: FLEE +100, Duration: 13 seconds\n[Lv 5]: FLEE +100, Duration: 15 seconds",
+  "requires": [
+   {
+    "name": "SU_GROOMING",
+    "level": 5
+   }
+  ]
+ },
+ "SU_SCAROFTAROU": {
+  "name": "Scar of Tarou",
+  "desc": "Max Level: 5\nSkill Form: Animal(Offensive)\nTarget: Enemy\nDescription: Inflicts the wound of a\ncountry mouse's wounded spirit to the\nenemy.\nBite influenced by skill level, DEX and\nMaxHP left. Heal, Cure, Clearance,\nHighness Heal and Coluceo Heal can\ncancel the effect. Has no effect on\nBoss monsters, but the damage is\ndoubled. When base level is over 30,\nthere's a chance the skill will be\nactivated again. For every 30 base\nlevels, the activation chance is increased.\n[Lv 1]: ATK 100%, Bite Wound: For 9 sec\nreduce fixed amount of MaxHP\n[Lv 2]: ATK 200%, Bite Wound: For 9 sec\nreduce fixed amount of MaxHP\n[Lv 3]: ATK 300%, Bite Wound: For 9 sec\nreduce fixed amount of MaxHP\n[Lv 4]: ATK 400%, Bite Wound: For 9 sec\nreduce fixed amount of MaxHP\n[Lv 5]: ATK 500%, Bite Wound: For 9 sec\nreduce fixed amount of MaxHP",
+  "requires": [
+   {
+    "name": "SU_ARCLOUSEDASH",
+    "level": 3
+   }
+  ]
+ },
+ "SU_SCRATCH": {
+  "name": "Scratch",
+  "desc": "Max Level: 3\nSkill Form: Offensive\nTarget: Enemy\nDescription: Inflicts a scratch wound on\nthe chosen enemy (There's a chance of\ninflicting the bleeding status).\nWhen base level is over 30, there's a\nchance the skill will be activated\nagain. For every 30 base levels, the\nactivation chance is increased.\n[Lv 1]: ATK 100%\n[Lv 2]: ATK 150%\n[Lv 3]: ATK 200%",
+  "requires": [
+   {
+    "name": "SU_HIDE",
+    "level": 1
+   }
+  ]
+ },
+ "SU_SHRIMPARTY": {
+  "name": "Tasty Shrimp Party",
+  "desc": "Max Level: 5\nSkill Form: Seafood(Supportive)\nTarget: Party member\nDescription: Casts Fresh Shrimp to all\nparty member within screen for skill\nlevel's duration. Increases caster's SP\nregen by 150% and increases caster's\nShrimp Party.\n[Lv 1]: SP regen lasts for 12 seconds\n[Lv 2]: SP regen lasts for 14 seconds\n[Lv 3]: SP regen lasts for 16 seconds\n[Lv 4]: SP regen lasts for 18 seconds\n[Lv 5]: SP regen lasts for 20 seconds",
+  "requires": [
+   {
+    "name": "SU_PURRING",
+    "level": 5
+   }
+  ]
+ },
+ "SU_SOULATTACK": {
+  "name": "Soul Attack",
+  "desc": "Max Level: 1\nSkill Form: Passive\nTarget: Enemy\nDescription: A ranged attack that deals\nheavy damage to target's spirit.",
+  "requires": [
+   {
+    "name": "SU_SPRITEMABLE",
+    "level": 1
+   }
+  ]
+ },
+ "SU_SPIRITOFLAND": {
+  "name": "Spirit of Earth",
+  "desc": "Max Level: 1\nSkill Form: Passive\nDescription: Calls upon the Spirit of\nEarth to strengthen Plant skills.\n* Silvervine Stem Spear: Increases movement speed for 3 sec.\n* Silvervine Root Twist: Increases MATK based on Base Level for 3 sec.\n* Catnip Powdering: Increases Perfect dodge by Base Level/12 for 3 sec.\n* Catnip Meteor: Instantly casts Silvervine Stem Spear when attacked by Long range physical attack or Magical attack for 3 sec.\n* Nyang Grass: Increases MATK based on Base Level for 3 sec.",
+  "requires": [
+   {
+    "name": "SU_NYANGGRASS",
+    "level": 5
+   }
+  ]
+ },
+ "SU_SPIRITOFLIFE": {
+  "name": "Spirit of Life",
+  "desc": "Max Level: 1\nSkill Form: Passive\nDescription: Calls upon the Spirit of\nLife to strengthen Animal skills.\nIncreases attack power of following skills based on caster's remaining HP percentage.\n* Picky Peck\n* Scar of Tarou\n* Lunatic Carrot Beat\n* Spirit of Savage",
+  "requires": [
+   {
+    "name": "SU_SVG_SPIRIT",
+    "level": 5
+   }
+  ]
+ },
+ "SU_SPIRITOFSEA": {
+  "name": "Spirit of Sea",
+  "desc": "Max Level: 1\nSkill Form: Passive\nDescription: Calls upon the Spirit of\nSea to strengthen Seafood skills.\n* Fresh Shrimp: Doubles your HP regen.\n* Bunch of Shrimp: Increases duration of ATK and MATK boost by 120 sec.\n* Tuna Belly: Reduces skill cooldown by 5 sec.\n* Tuna party: Increases Tuna defense to higher level.\n* Shrimp Party: Doubles yours and party member's HP regeneration.",
+  "requires": [
+   {
+    "name": "SU_SHRIMPARTY",
+    "level": 5
+   }
+  ]
+ },
+ "SU_SPRITEMABLE": {
+  "name": "Sprite Marble",
+  "desc": "Max Level: 1\nSkill Form: Passive\nDescription: Gains ability to control\nspirits.\nMaxHP +1000, MaxSP +100.\nThis skill allows caster to control the\nSpirit of Sea, the Spirit of Earth and\nthe Spirit of life.",
+  "requires": [
+   {
+    "name": "SU_LOPE",
+    "level": 3
+   }
+  ]
+ },
+ "SU_STOOP": {
+  "name": "Stoop",
+  "desc": "Max Level: 1\nType: Supportive\nDescription: Incoming damage is reduced\nby 90% for 6 seconds. When knocked\nback, the effect dissapears immediately.",
+  "requires": [
+   {
+    "name": "SU_SCRATCH",
+    "level": 3
+   }
+  ]
+ },
+ "SU_SVG_SPIRIT": {
+  "name": "Spirit of Savage",
+  "desc": "Max Level: 5\nSkill Form: Animal(Offensive)\nDescription: Summons Savage spirit to\nattack a specific target. Fires in\nstraight line to a specific point and\ndamaging all targets.\n[Lv 1]: ATK 400%\n[Lv 2]: ATK 550%\n[Lv 3]: ATK 700%\n[Lv 4]: ATK 850%\n[Lv 5]: ATK 1000%",
+  "requires": [
+   {
+    "name": "SU_POWEROFFLOCK",
+    "level": 5
+   }
+  ]
+ },
+ "SU_SV_ROOTTWIST": {
+  "name": "Silvervine Root Twist",
+  "desc": "Max Level: 5\nSkill Form: Plant(Supportive)\nTarget: Enemy\nDescription: Binds an enemy into place\nwith the spirit of the silvervine root.\nEnemies caught in its roots receive\npoison elemental damage. The binding\neffect is canceled when Heaven's Drive\nor Trample is used on the roots. Can\nnot be used on Boss monsters.\n[Lv 1]: Duration: 7 seconds\n[Lv 2]: Duration: 9 seconds\n[Lv 3]: Duration: 11 seconds\n[Lv 4]: Duration: 13 seconds\n[Lv 5]: Duration: 15 seconds",
+  "requires": [
+   {
+    "name": "SU_SV_STEMSPEAR",
+    "level": 3
+   }
+  ]
+ },
+ "SU_SV_STEMSPEAR": {
+  "name": "Silvervine Stem Spear",
+  "desc": "Max Level: 5\nSkill Form: Plant(Offensive)\nTarget: Enemy\nDescription: Pierces the enemy using the\nspirit of a silvervine stem. When base\nlevel is over 30, there's a chance the\nskill will be activated again. For\nevery 30 base levels, the activation\nchance is increased.\n[Lv 1]: 700% Earth magic damage,\n10% bleeding chance\n[Lv 2]: 700% Fire magic damage,\n10% bleeding chance\n[Lv 3]: 700% Water magic damage,\n10% bleeding chance\n[Lv 4]: 700% Wind magic damage,\n10% bleeding chance\n[Lv 5]: 700% Ghost magic damage,\n10% bleeding chance",
+  "requires": [
+   {
+    "name": "SU_SPRITEMABLE",
+    "level": 1
+   }
+  ]
+ },
+ "SU_TUNABELLY": {
+  "name": "Tuna Belly",
+  "desc": "Max Level: 5\nSkill Form: Seafood(Recovery)\nTarget: Player\nDescription: Absorbs the spirit of\ndelicious tuna belly to restore a\ncertain amount of the target's MaxHP.\n[Lv 1]: Restores 10% MaxHP\n[Lv 2]: Restores 30% MaxHP\n[Lv 3]: Restores 50% MaxHP\n[Lv 4]: Restores 70% MaxHP\n[Lv 5]: Restores 90% MaxHP",
+  "requires": [
+   {
+    "name": "SU_BUNCHOFSHRIMP",
+    "level": 3
+   }
+  ]
+ },
+ "SU_TUNAPARTY": {
+  "name": "Tuna Party",
+  "desc": "Max Level: 5\nSkill Form: Seafood(Supportive)\nTarget: Player\nDescription: The spirit of delicious\ntuna protects the target for 30 sec.\n[Lv 1]: Tuna Def: 10% of caster's MaxHP\n[Lv 2]: Tuna Def: 20% of caster's MaxHP\n[Lv 3]: Tuna Def: 30% of caster's MaxHP\n[Lv 4]: Tuna Def: 40% of caster's MaxHP\n[Lv 5]: Tuna Def: 50% of caster's MaxHP",
+  "requires": [
+   {
+    "name": "SU_TUNABELLY",
+    "level": 3
+   }
+  ]
+ }
+}

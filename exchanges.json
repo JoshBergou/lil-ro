@@ -1,0 +1,4883 @@
+{
+ "alde_alche|Guild Dealer": {
+  "map": "alde_alche",
+  "name": "Guild Dealer",
+  "cell": [
+   24,
+   188
+  ],
+  "kind": "books",
+  "recipes": [
+   {
+    "gives": "Medicine_Bowl",
+    "count": 1,
+    "needs": [],
+    "zeny": 8
+   },
+   {
+    "gives": "Normal_Potion_Book",
+    "count": 1,
+    "needs": [],
+    "zeny": 100000
+   },
+   {
+    "gives": "Alcol_Create_Book",
+    "count": 1,
+    "needs": [],
+    "zeny": 100000
+   },
+   {
+    "gives": "FireBottle_Create_Book",
+    "count": 1,
+    "needs": [],
+    "zeny": 100000
+   },
+   {
+    "gives": "Acid_Create_Book",
+    "count": 1,
+    "needs": [],
+    "zeny": 100000
+   },
+   {
+    "gives": "Plant_Create_Book",
+    "count": 1,
+    "needs": [],
+    "zeny": 100000
+   },
+   {
+    "gives": "Mine_Create_Book",
+    "count": 1,
+    "needs": [],
+    "zeny": 100000
+   },
+   {
+    "gives": "Coating_Create_Book",
+    "count": 1,
+    "needs": [],
+    "zeny": 100000
+   },
+   {
+    "gives": "Slim_Potion_Create_Book",
+    "count": 1,
+    "needs": [],
+    "zeny": 240000
+   }
+  ]
+ },
+ "geffen_in|Christopher": {
+  "map": "geffen_in",
+  "name": "Christopher",
+  "cell": [
+   110,
+   172
+  ],
+  "kind": "refine",
+  "recipes": [
+   {
+    "gives": "Oridecon",
+    "count": 1,
+    "needs": [
+     [
+      "Oridecon_Stone",
+      5
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Elunium",
+    "count": 1,
+    "needs": [
+     [
+      "Elunium_Stone",
+      5
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "ein_in01|Paul Spanner": {
+  "map": "ein_in01",
+  "name": "Paul Spanner",
+  "cell": [
+   38,
+   29
+  ],
+  "kind": "refine",
+  "recipes": [
+   {
+    "gives": "Oridecon",
+    "count": 1,
+    "needs": [
+     [
+      "Oridecon_Stone",
+      5
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Elunium",
+    "count": 1,
+    "needs": [
+     [
+      "Elunium_Stone",
+      5
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "lhz_in02|Fruel": {
+  "map": "lhz_in02",
+  "name": "Fruel",
+  "cell": [
+   281,
+   24
+  ],
+  "kind": "refine",
+  "recipes": [
+   {
+    "gives": "Oridecon",
+    "count": 1,
+    "needs": [
+     [
+      "Oridecon_Stone",
+      5
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Elunium",
+    "count": 1,
+    "needs": [
+     [
+      "Elunium_Stone",
+      5
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "payon|Neko Neko": {
+  "map": "payon",
+  "name": "Neko Neko",
+  "cell": [
+   115,
+   131
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Ear_Of_Black_Cat",
+    "count": 1,
+    "needs": [
+     [
+      "Cat_Hairband",
+      1
+     ],
+     [
+      "Black_Dyestuffs",
+      1
+     ],
+     [
+      "Fluff",
+      200
+     ]
+    ],
+    "zeny": 10000
+   }
+  ]
+ },
+ "geffen|Argen": {
+  "map": "geffen",
+  "name": "Argen",
+  "cell": [
+   129,
+   148
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Crossed_Hair_Band",
+    "count": 1,
+    "needs": [
+     [
+      "Star_Dust",
+      1
+     ],
+     [
+      "Ectoplasm",
+      400
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Plaster",
+    "count": 1,
+    "needs": [
+     [
+      "Alchol",
+      1
+     ],
+     [
+      "Rotten_Bandage",
+      500
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Flower_Hairpin",
+    "count": 1,
+    "needs": [
+     [
+      "Centimental_Flower",
+      1
+     ],
+     [
+      "Steel",
+      10
+     ]
+    ],
+    "zeny": 20000
+   }
+  ]
+ },
+ "yuno|Zhenbolt": {
+  "map": "yuno",
+  "name": "Zhenbolt",
+  "cell": [
+   300,
+   188
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Headband_Of_Power",
+    "count": 1,
+    "needs": [
+     [
+      "Red_Scarf",
+      300
+     ],
+     [
+      "Burning_Heart",
+      300
+     ],
+     [
+      "Bandana",
+      1
+     ],
+     [
+      "White_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "prontera|Nephia": {
+  "map": "prontera",
+  "name": "Nephia",
+  "cell": [
+   165,
+   232
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Red_Tailed_Ribbon",
+    "count": 1,
+    "needs": [
+     [
+      "Big_Sis'_Ribbon",
+      1
+     ],
+     [
+      "Ribbon_",
+      1
+     ],
+     [
+      "Silk_Ribbon",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "comodo|Meruntei": {
+  "map": "comodo",
+  "name": "Meruntei",
+  "cell": [
+   237,
+   217
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Indian_Headband",
+    "count": 1,
+    "needs": [
+     [
+      "Indian_Hair_Piece",
+      1
+     ],
+     [
+      "Stripe_Band",
+      1
+     ],
+     [
+      "Peco_Wing_Feather",
+      10
+     ]
+    ],
+    "zeny": 10000
+   }
+  ]
+ },
+ "geffen|Ipore": {
+  "map": "geffen",
+  "name": "Ipore",
+  "cell": [
+   67,
+   87
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Mushroom_Band",
+    "count": 1,
+    "needs": [
+     [
+      "Mushroom_Spore",
+      300
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "yuno|Old Blacksmith": {
+  "map": "yuno",
+  "name": "Old Blacksmith",
+  "cell": [
+   241,
+   52
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Ear_Of_Angel's_Wing",
+    "count": 1,
+    "needs": [
+     [
+      "Angelic_Chain",
+      1
+     ],
+     [
+      "Elven_Ears",
+      1
+     ]
+    ],
+    "zeny": 20000
+   },
+   {
+    "gives": "Ear_Of_Devil's_Wing",
+    "count": 1,
+    "needs": [
+     [
+      "Satanic_Chain",
+      1
+     ],
+     [
+      "Elven_Ears",
+      1
+     ]
+    ],
+    "zeny": 20000
+   }
+  ]
+ },
+ "xmas|Pretty Lindsay": {
+  "map": "xmas",
+  "name": "Pretty Lindsay",
+  "cell": [
+   183,
+   267
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Sea_Otter_Cap",
+    "count": 1,
+    "needs": [
+     [
+      "Smokie_Hat",
+      1
+     ],
+     [
+      "Leaf_Headgear",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "xmas|Fuzzy Fuzz": {
+  "map": "xmas",
+  "name": "Fuzzy Fuzz",
+  "cell": [
+   175,
+   156
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Brown_Bear_Cap",
+    "count": 1,
+    "needs": [
+     [
+      "Panda_Cap",
+      1
+     ],
+     [
+      "Needle_Pouch",
+      100
+     ],
+     [
+      "Spool",
+      100
+     ],
+     [
+      "Black_Bear's_Skin",
+      300
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "payon_in03|Nanhyang": {
+  "map": "payon_in03",
+  "name": "Nanhyang",
+  "cell": [
+   8,
+   193
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Apple_Of_Archer",
+    "count": 1,
+    "needs": [
+     [
+      "Cap_Of_Concentration",
+      1
+     ],
+     [
+      "Arrow",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Cap_Of_Concentration",
+    "count": 1,
+    "needs": [
+     [
+      "Apple_Of_Archer",
+      1
+     ],
+     [
+      "Book",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "geffen|Seth": {
+  "map": "geffen",
+  "name": "Seth",
+  "cell": [
+   83,
+   189
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Tulip_Hairpin",
+    "count": 1,
+    "needs": [
+     [
+      "Mr_Smile",
+      1
+     ],
+     [
+      "Scarlet_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "xmas_in|Hat Merchant": {
+  "map": "xmas_in",
+  "name": "Hat Merchant",
+  "cell": [
+   35,
+   30
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Party_Hat",
+    "count": 1,
+    "needs": [
+     [
+      "Santa's_Hat",
+      1
+     ],
+     [
+      "Oil_Paper",
+      100
+     ],
+     [
+      "Smooth_Paper",
+      100
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Straw_Hat",
+    "count": 1,
+    "needs": [
+     [
+      "Sahkkat",
+      1
+     ],
+     [
+      "Tough_Vines",
+      300
+     ],
+     [
+      "Bamboo_Cut",
+      300
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Cowboy_Hat",
+    "count": 1,
+    "needs": [
+     [
+      "Western_Grace",
+      1
+     ],
+     [
+      "Claw_Of_Desert_Wolf",
+      108
+     ],
+     [
+      "Soft_Leaf",
+      108
+     ],
+     [
+      "Burning_Horse_Shoe",
+      4
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Sombrero",
+    "count": 1,
+    "needs": [
+     [
+      "Straw_Hat",
+      1
+     ],
+     [
+      "Cactus_Needle",
+      50
+     ],
+     [
+      "Guitar",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fur_Hat",
+    "count": 1,
+    "needs": [
+     [
+      "Cap",
+      1
+     ],
+     [
+      "Yarn",
+      500
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "yuno_in03|Nehris": {
+  "map": "yuno_in03",
+  "name": "Nehris",
+  "cell": [
+   20,
+   18
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Big_Golden_Bell",
+    "count": 1,
+    "needs": [
+     [
+      "Golden_Bell",
+      1
+     ],
+     [
+      "Emperium",
+      1
+     ],
+     [
+      "Gold",
+      3
+     ]
+    ],
+    "zeny": 20000
+   },
+   {
+    "gives": "Headgear_Of_Queen",
+    "count": 1,
+    "needs": [
+     [
+      "Queen's_Hair_Ornament",
+      1
+     ],
+     [
+      "Emperium",
+      1
+     ],
+     [
+      "Gold",
+      3
+     ]
+    ],
+    "zeny": 20000
+   },
+   {
+    "gives": "Mistress_Crown",
+    "count": 1,
+    "needs": [
+     [
+      "Coronet",
+      1
+     ],
+     [
+      "Emperium",
+      1
+     ],
+     [
+      "Gold",
+      3
+     ]
+    ],
+    "zeny": 40000
+   }
+  ]
+ },
+ "alde_alche|Muscle Man": {
+  "map": "alde_alche",
+  "name": "Muscle Man",
+  "cell": [
+   88,
+   180
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Alarm_Mask",
+    "count": 1,
+    "needs": [
+     [
+      "Needle_Of_Alarm",
+      3000
+     ],
+     [
+      "Mr_Scream",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "morocc|Educated Traveller": {
+  "map": "morocc",
+  "name": "Educated Traveller",
+  "cell": [
+   273,
+   79
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Drooping_Kitty",
+    "count": 1,
+    "needs": [
+     [
+      "Circlet_",
+      1
+     ],
+     [
+      "Black_Dyestuffs",
+      1
+     ],
+     [
+      "Black_Kitty_Doll",
+      300
+     ],
+     [
+      "Claw_Of_Desert_Wolf",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Leaf_Headgear",
+    "count": 1,
+    "needs": [
+     [
+      "Raccoon_Leaf",
+      600
+     ],
+     [
+      "Claw_Of_Desert_Wolf",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Lazy_Raccoon",
+    "count": 1,
+    "needs": [
+     [
+      "Acorn",
+      1000
+     ],
+     [
+      "Sea_Otter_Leather",
+      100
+     ],
+     [
+      "Raccoon_Leaf",
+      10
+     ],
+     [
+      "Claw_Of_Desert_Wolf",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fish_On_Head",
+    "count": 1,
+    "needs": [
+     [
+      "Rotten_Fish",
+      1
+     ],
+     [
+      "Rotten_Scale",
+      300
+     ],
+     [
+      "Shusi",
+      50
+     ],
+     [
+      "Fish_Tail",
+      1
+     ],
+     [
+      "Sticky_Mucus",
+      100
+     ],
+     [
+      "Claw_Of_Desert_Wolf",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "pay_dun03|Nine Tails": {
+  "map": "pay_dun03",
+  "name": "Nine Tails",
+  "cell": [
+   48,
+   84
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Mask_Of_Fox",
+    "count": 1,
+    "needs": [
+     [
+      "Fox_Tail",
+      999
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "in_orcs01|Orc Warrior": {
+  "map": "in_orcs01",
+  "name": "Orc Warrior",
+  "cell": [
+   31,
+   93
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Orcish_Axe",
+    "count": 1,
+    "needs": [
+     [
+      "Jellopy",
+      1000
+     ],
+     [
+      "Jellopy",
+      1000
+     ],
+     [
+      "Jellopy",
+      1000
+     ],
+     [
+      "Jellopy",
+      1000
+     ],
+     [
+      "Jellopy",
+      1000
+     ],
+     [
+      "Jellopy",
+      1000
+     ],
+     [
+      "Jellopy",
+      1000
+     ],
+     [
+      "Jellopy",
+      1000
+     ],
+     [
+      "Jellopy",
+      1000
+     ],
+     [
+      "Jellopy",
+      1000
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Viking_Helm",
+    "count": 1,
+    "needs": [
+     [
+      "Orcish_Voucher",
+      100
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Orcish_Sword",
+    "count": 1,
+    "needs": [
+     [
+      "Voucher_Of_Orcish_Hero",
+      100
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "yuno|Kasis": {
+  "map": "yuno",
+  "name": "Kasis",
+  "cell": [
+   222,
+   116
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Well_Baked_Toast",
+    "count": 1,
+    "needs": [
+     [
+      "Milk",
+      50
+     ],
+     [
+      "Old_Frying_Pan",
+      50
+     ],
+     [
+      "Cheese",
+      50
+     ],
+     [
+      "Piece_Of_Cake",
+      50
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "lighthalzen|Strange Guy": {
+  "map": "lighthalzen",
+  "name": "Strange Guy",
+  "cell": [
+   143,
+   68
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Detective_Hat",
+    "count": 1,
+    "needs": [
+     [
+      "Sword_Accessory",
+      1887
+     ],
+     [
+      "Fedora_",
+      1
+     ],
+     [
+      "Spectacles",
+      10
+     ]
+    ],
+    "zeny": 1887
+   }
+  ]
+ },
+ "lighthalzen|Kid": {
+  "map": "lighthalzen",
+  "name": "Kid",
+  "cell": [
+   360,
+   313
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Baby_Pacifier",
+    "count": 1,
+    "needs": [
+     [
+      "Royal_Jelly",
+      1
+     ],
+     [
+      "Milk_Bottle",
+      1
+     ],
+     [
+      "Nose_Ring",
+      1
+     ],
+     [
+      "Pacifier",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "einbech|Metelle": {
+  "map": "einbech",
+  "name": "Metelle",
+  "cell": [
+   70,
+   222
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Winter_Hat",
+    "count": 1,
+    "needs": [
+     [
+      "Black_Dyestuffs",
+      1
+     ],
+     [
+      "Tiger_Skin_Panties",
+      999
+     ],
+     [
+      "Frozen_Rose",
+      1
+     ]
+    ],
+    "zeny": 50000
+   }
+  ]
+ },
+ "lhz_in02|Margaret Mary": {
+  "map": "lhz_in02",
+  "name": "Margaret Mary",
+  "cell": [
+   91,
+   38
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Mistic_Rose",
+    "count": 1,
+    "needs": [
+     [
+      "Crystal_Jewel_",
+      10
+     ],
+     [
+      "Witherless_Rose",
+      3
+     ],
+     [
+      "White_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 50000
+   }
+  ]
+ },
+ "lighthalzen|Relaxed-Looking Lady": {
+  "map": "lighthalzen",
+  "name": "Relaxed-Looking Lady",
+  "cell": [
+   182,
+   89
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Red_Bonnet",
+    "count": 1,
+    "needs": [
+     [
+      "Green_Lace",
+      1
+     ],
+     [
+      "Silk_Ribbon",
+      1
+     ],
+     [
+      "Scarlet_Dyestuffs",
+      1
+     ],
+     [
+      "Picnic_Hat",
+      1
+     ]
+    ],
+    "zeny": 50000
+   }
+  ]
+ },
+ "rachel|?": {
+  "map": "rachel",
+  "name": "?",
+  "cell": [
+   91,
+   273
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Censor_Bar",
+    "count": 1,
+    "needs": [
+     [
+      "Black_Dyestuffs",
+      1
+     ],
+     [
+      "Smooth_Paper",
+      100
+     ],
+     [
+      "Sticky_Mucus",
+      99
+     ]
+    ],
+    "zeny": 100000
+   }
+  ]
+ },
+ "rachel|Sakjul": {
+  "map": "rachel",
+  "name": "Sakjul",
+  "cell": [
+   152,
+   131
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Feather_Beret",
+    "count": 1,
+    "needs": [
+     [
+      "Beret",
+      1
+     ],
+     [
+      "Soft_Feather",
+      100
+     ],
+     [
+      "White_Dyestuffs",
+      1
+     ],
+     [
+      "Beret",
+      1
+     ],
+     [
+      "Soft_Feather",
+      100
+     ],
+     [
+      "White_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "payon_in03|Han Garam": {
+  "map": "payon_in03",
+  "name": "Han Garam",
+  "cell": [
+   139,
+   124
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Ayam",
+    "count": 1,
+    "needs": [
+     [
+      "Shining_Scales",
+      300
+     ],
+     [
+      "Crystal_Jewel___",
+      5
+     ],
+     [
+      "Scarlet_Dyestuffs",
+      1
+     ],
+     [
+      "Soft_Silk_Cloth",
+      50
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Satto_Hat",
+    "count": 1,
+    "needs": [
+     [
+      "Shining_Scales",
+      300
+     ],
+     [
+      "Crystal_Jewel___",
+      5
+     ],
+     [
+      "Black_Dyestuffs",
+      1
+     ],
+     [
+      "Hat_",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "morocc_in|Trainee": {
+  "map": "morocc_in",
+  "name": "Trainee",
+  "cell": [
+   137,
+   102
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Fillet_White",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet",
+      1
+     ],
+     [
+      "White_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_Blue",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet",
+      1
+     ],
+     [
+      "Cobaltblue_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_Red",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet",
+      1
+     ],
+     [
+      "Scarlet_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_Green",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet",
+      1
+     ],
+     [
+      "Darkgreen_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_White",
+      1
+     ],
+     [
+      "Lemon_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_Blue",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_White",
+      1
+     ],
+     [
+      "Cobaltblue_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_Red",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_White",
+      1
+     ],
+     [
+      "Scarlet_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_Green",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_White",
+      1
+     ],
+     [
+      "Darkgreen_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_White",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_Blue",
+      1
+     ],
+     [
+      "White_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_Blue",
+      1
+     ],
+     [
+      "Lemon_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_Red",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_Blue",
+      1
+     ],
+     [
+      "Scarlet_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_Green",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_Blue",
+      1
+     ],
+     [
+      "Darkgreen_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_White",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_Red",
+      1
+     ],
+     [
+      "White_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_Blue",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_Red",
+      1
+     ],
+     [
+      "Cobaltblue_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_Red",
+      1
+     ],
+     [
+      "Lemon_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_Green",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_Red",
+      1
+     ],
+     [
+      "Darkgreen_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_White",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_Green",
+      1
+     ],
+     [
+      "White_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_Blue",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_Green",
+      1
+     ],
+     [
+      "Cobaltblue_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet_Red",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_Green",
+      1
+     ],
+     [
+      "Scarlet_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fillet",
+    "count": 1,
+    "needs": [
+     [
+      "Fillet_Green",
+      1
+     ],
+     [
+      "Lemon_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "in_orcs01|Orc Lady": {
+  "map": "in_orcs01",
+  "name": "Orc Lady",
+  "cell": [
+   119,
+   106
+  ],
+  "kind": "headgear",
+  "recipes": [
+   {
+    "gives": "Bride's_Corolla",
+    "count": 1,
+    "needs": [
+     [
+      "Silk_Ribbon",
+      1
+     ],
+     [
+      "Blossom_Of_Maneater",
+      1000
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "prontera|Tialfi": {
+  "map": "prontera",
+  "name": "Tialfi",
+  "cell": [
+   124,
+   297
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Hell_Fire",
+    "count": 1,
+    "needs": [
+     [
+      "Oridecon_Stone",
+      50
+     ],
+     [
+      "Elunium_Stone",
+      50
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "alberta|Kafra Employee": {
+  "map": "alberta",
+  "name": "Kafra Employee",
+  "cell": [
+   26,
+   229
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Bunny_Band",
+    "count": 1,
+    "needs": [
+     [
+      "Feather",
+      100
+     ],
+     [
+      "Four_Leaf_Clover",
+      1
+     ],
+     [
+      "Scarlet_Jewel",
+      1
+     ],
+     [
+      "Cat_Hairband",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "payon|Servant": {
+  "map": "payon",
+  "name": "Servant",
+  "cell": [
+   209,
+   127
+  ],
+  "kind": "cooking",
+  "recipes": [
+   {
+    "gives": "Rice_Cake",
+    "count": 1,
+    "needs": [
+     [
+      "Food_Package",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "pay_fild08|Mysterious Man": {
+  "map": "pay_fild08",
+  "name": "Mysterious Man",
+  "cell": [
+   218,
+   283
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Mysteltainn_",
+    "count": 1,
+    "needs": [
+     [
+      "Young_Twig",
+      1
+     ],
+     [
+      "Loki's_Whispers",
+      1
+     ],
+     [
+      "Mother's_Nightmare",
+      1
+     ],
+     [
+      "Foolishness_Of_Blind",
+      1
+     ],
+     [
+      "Emperium",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Grimtooth_",
+    "count": 1,
+    "needs": [
+     [
+      "Ogre_Tooth",
+      100
+     ],
+     [
+      "Cardinal_Jewel_",
+      5
+     ],
+     [
+      "Blade_Lost_In_Darkness",
+      10
+     ],
+     [
+      "Old_Hilt",
+      1
+     ],
+     [
+      "Emperium",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Executioner_",
+    "count": 1,
+    "needs": [
+     [
+      "Executioner's_Mitten",
+      2
+     ],
+     [
+      "Bloody_Edge",
+      10
+     ],
+     [
+      "Frozen_Heart",
+      3
+     ],
+     [
+      "Amulet",
+      50
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "morocc|Young Man": {
+  "map": "morocc",
+  "name": "Young Man",
+  "cell": [
+   248,
+   159
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Grimtooth_",
+    "count": 1,
+    "needs": [
+     [
+      "Bloody_Edge",
+      9
+     ],
+     [
+      "Blade_Lost_In_Darkness",
+      6
+     ],
+     [
+      "Cardinal_Jewel",
+      9
+     ],
+     [
+      "Loki's_Whispers",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "morocc_in|Old Scholar Tyus": {
+  "map": "morocc_in",
+  "name": "Old Scholar Tyus",
+  "cell": [
+   116,
+   101
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Nile_Rose_",
+    "count": 1,
+    "needs": [
+     [
+      "Slate",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "que_ng|Garrison": {
+  "map": "que_ng",
+  "name": "Garrison",
+  "cell": [
+   182,
+   85
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "The_Garrison_",
+    "count": 1,
+    "needs": [
+     [
+      "Steel",
+      10
+     ],
+     [
+      "Emveretarcon",
+      10
+     ],
+     [
+      "Screw",
+      10
+     ],
+     [
+      "Elunium",
+      1
+     ],
+     [
+      "Coal",
+      30
+     ],
+     [
+      "The_Garrison",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "The_Garrison_",
+    "count": 1,
+    "needs": [
+     [
+      "The_Garrison",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "The_Garrison",
+    "count": 1,
+    "needs": [
+     [
+      "Oridecon",
+      1
+     ],
+     [
+      "Elunium",
+      3
+     ],
+     [
+      "Steel",
+      50
+     ],
+     [
+      "Coal",
+      50
+     ],
+     [
+      "Screw",
+      20
+     ]
+    ],
+    "zeny": 30000
+   }
+  ]
+ },
+ "que_ng|Ingrid": {
+  "map": "que_ng",
+  "name": "Ingrid",
+  "cell": [
+   187,
+   163
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Inferno",
+    "count": 1,
+    "needs": [
+     [
+      "Old_Steel_Plate",
+      100
+     ],
+     [
+      "Oridecon",
+      10
+     ],
+     [
+      "Screw",
+      50
+     ],
+     [
+      "Burning_Heart",
+      100
+     ]
+    ],
+    "zeny": 200000
+   }
+  ]
+ },
+ "que_ng|Vanessa": {
+  "map": "que_ng",
+  "name": "Vanessa",
+  "cell": [
+   185,
+   180
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Destroyer",
+    "count": 1,
+    "needs": [
+     [
+      "Old_Steel_Plate",
+      50
+     ],
+     [
+      "Oridecon",
+      5
+     ],
+     [
+      "Screw",
+      70
+     ]
+    ],
+    "zeny": 100000
+   },
+   {
+    "gives": "Destroyer_",
+    "count": 1,
+    "needs": [
+     [
+      "Finger_",
+      1
+     ],
+     [
+      "Oridecon",
+      5
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "que_ng|Lab Director": {
+  "map": "que_ng",
+  "name": "Lab Director",
+  "cell": [
+   149,
+   178
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Butcher",
+    "count": 1,
+    "needs": [
+     [
+      "Nail_Of_Orc",
+      1000
+     ],
+     [
+      "Skel_Bone",
+      1000
+     ]
+    ],
+    "zeny": 100000
+   },
+   {
+    "gives": "Drifter",
+    "count": 1,
+    "needs": [
+     [
+      "Steel",
+      70
+     ],
+     [
+      "Elunium",
+      5
+     ],
+     [
+      "Oridecon",
+      3
+     ],
+     [
+      "Coal",
+      70
+     ],
+     [
+      "Screw",
+      50
+     ]
+    ],
+    "zeny": 50000
+   }
+  ]
+ },
+ "lighthalzen|F. Harrison": {
+  "map": "lighthalzen",
+  "name": "F. Harrison",
+  "cell": [
+   205,
+   284
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Butcher_",
+    "count": 1,
+    "needs": [
+     [
+      "Steel",
+      10
+     ],
+     [
+      "Elunium",
+      2
+     ],
+     [
+      "Oridecon",
+      1
+     ],
+     [
+      "Coal",
+      20
+     ],
+     [
+      "Crimson_Bolt",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "kh_school|Cute Student": {
+  "map": "kh_school",
+  "name": "Cute Student",
+  "cell": [
+   179,
+   39
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Well_Baked_Cookie",
+    "count": 5,
+    "needs": [
+     [
+      "Milk",
+      7
+     ],
+     [
+      "Cheese",
+      2
+     ],
+     [
+      "Cacao",
+      5
+     ],
+     [
+      "Tavern_Wine",
+      1
+     ],
+     [
+      "Delivery_Box",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "kh_mansion|Kiel Hyre": {
+  "map": "kh_mansion",
+  "name": "Kiel Hyre",
+  "cell": [
+   22,
+   28
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Set_Of_Taiming_Item",
+    "count": 1,
+    "needs": [
+     [
+      "Golden_Key",
+      1
+     ],
+     [
+      "Kiel_Button",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "alberta_in|Monster Tamer": {
+  "map": "alberta_in",
+  "name": "Monster Tamer",
+  "cell": [
+   173,
+   76
+  ],
+  "kind": "pets",
+  "recipes": [
+   {
+    "gives": "Monster_Juice",
+    "count": 1,
+    "needs": [
+     [
+      "Apple",
+      2
+     ],
+     [
+      "Animal_Blood",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Singing_Flower",
+    "count": 1,
+    "needs": [
+     [
+      "Singing_Plant",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Wild_Flower",
+    "count": 1,
+    "needs": [
+     [
+      "Fancy_Flower",
+      1
+     ],
+     [
+      "Clover",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "aldeba_in|Monster Tamer": {
+  "map": "aldeba_in",
+  "name": "Monster Tamer",
+  "cell": [
+   168,
+   175
+  ],
+  "kind": "pets",
+  "recipes": [
+   {
+    "gives": "Skull_Helm",
+    "count": 1,
+    "needs": [
+     [
+      "Bone_Helm",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Monster_Oxygen_Mask",
+    "count": 1,
+    "needs": [
+     [
+      "Oxygen_Mask",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Silk_Ribbon",
+    "count": 1,
+    "needs": [
+     [
+      "Ribbon",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Stellar_Hairpin",
+    "count": 1,
+    "needs": [
+     [
+      "Star_Dust",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Tiny_Egg_Shell",
+    "count": 1,
+    "needs": [
+     [
+      "Egg_Shell",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Rocker_Glasses",
+    "count": 1,
+    "needs": [
+     [
+      "Zargon",
+      2
+     ],
+     [
+      "Ribbon",
+      1
+     ]
+    ],
+    "zeny": 400
+   },
+   {
+    "gives": "Book_Of_Devil",
+    "count": 1,
+    "needs": [
+     [
+      "Horrendous_Mouth",
+      2
+     ],
+     [
+      "Old_Magic_Book",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "No_Recipient",
+    "count": 1,
+    "needs": [
+     [
+      "Old_Portrait",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Horror_Of_Tribe",
+    "count": 1,
+    "needs": [
+     [
+      "Scorpion's_Tail",
+      1
+     ],
+     [
+      "Patriotism_Marks",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "comodo|Munak's Grandma": {
+  "map": "comodo",
+  "name": "Munak's Grandma",
+  "cell": [
+   112,
+   182
+  ],
+  "kind": "pets",
+  "recipes": [
+   {
+    "gives": "Heart_Of_Her",
+    "count": 1,
+    "needs": [
+     [
+      "Girl's_Diary",
+      1
+     ],
+     [
+      "Danggie",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "que_ng|Boshuu": {
+  "map": "que_ng",
+  "name": "Boshuu",
+  "cell": [
+   28,
+   50
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Arm_Guard_",
+    "count": 1,
+    "needs": [
+     [
+      "Guard_",
+      1
+     ],
+     [
+      "Arm_Guard",
+      1
+     ]
+    ],
+    "zeny": 10000
+   }
+  ]
+ },
+ "que_ng|Basshu": {
+  "map": "que_ng",
+  "name": "Basshu",
+  "cell": [
+   28,
+   45
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Improved_Arm_Guard",
+    "count": 1,
+    "needs": [
+     [
+      "Mirror_Shield",
+      1
+     ],
+     [
+      "Arm_Guard",
+      1
+     ]
+    ],
+    "zeny": 20000
+   }
+  ]
+ },
+ "que_ng|Toshu": {
+  "map": "que_ng",
+  "name": "Toshu",
+  "cell": [
+   27,
+   18
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Str_Dish03",
+    "count": 1,
+    "needs": [
+     [
+      "Buckler_",
+      1
+     ],
+     [
+      "Improved_Arm_Guard",
+      1
+     ]
+    ],
+    "zeny": 40000
+   }
+  ]
+ },
+ "que_ng|Craftsman Kaibara": {
+  "map": "que_ng",
+  "name": "Craftsman Kaibara",
+  "cell": [
+   72,
+   34
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Khukri",
+    "count": 1,
+    "needs": [
+     [
+      "Dragon_Scale",
+      400
+     ],
+     [
+      "Oridecon",
+      5
+     ],
+     [
+      "Dragon's_Skin",
+      30
+     ]
+    ],
+    "zeny": 200000
+   },
+   {
+    "gives": "Jitte",
+    "count": 1,
+    "needs": [
+     [
+      "Steel",
+      30
+     ],
+     [
+      "Old_Hilt",
+      1
+     ]
+    ],
+    "zeny": 20000
+   },
+   {
+    "gives": "Asura_",
+    "count": 1,
+    "needs": [
+     [
+      "Steel",
+      25
+     ],
+     [
+      "Old_Magic_Circle",
+      5
+     ]
+    ],
+    "zeny": 32000
+   },
+   {
+    "gives": "Murasame",
+    "count": 1,
+    "needs": [
+     [
+      "Steel",
+      30
+     ],
+     [
+      "Skyblue_Jewel",
+      10
+     ]
+    ],
+    "zeny": 48000
+   },
+   {
+    "gives": "Hakujin",
+    "count": 1,
+    "needs": [
+     [
+      "Skel_Bone",
+      500
+     ],
+     [
+      "Holy_Scroll_1_3",
+      10
+     ],
+     [
+      "Scarlet_Jewel",
+      5
+     ]
+    ],
+    "zeny": 120000
+   }
+  ]
+ },
+ "que_ng|Tetsu": {
+  "map": "que_ng",
+  "name": "Tetsu",
+  "cell": [
+   22,
+   62
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Huuma_Bird_Wing",
+    "count": 1,
+    "needs": [
+     [
+      "Steel",
+      50
+     ],
+     [
+      "Harpy's_Feather",
+      20
+     ],
+     [
+      "Oridecon",
+      5
+     ]
+    ],
+    "zeny": 90000
+   },
+   {
+    "gives": "Huuma_Giant_Wheel",
+    "count": 1,
+    "needs": [
+     [
+      "Steel",
+      30
+     ],
+     [
+      "Sword_Accessory",
+      100
+     ],
+     [
+      "Oridecon",
+      2
+     ]
+    ],
+    "zeny": 40000
+   },
+   {
+    "gives": "Huuma_Giant_Wheel_",
+    "count": 1,
+    "needs": [
+     [
+      "Crystal_Jewel___",
+      20
+     ],
+     [
+      "Oridecon",
+      3
+     ],
+     [
+      "Huuma_Giant_Wheel",
+      1
+     ]
+    ],
+    "zeny": 40000
+   },
+   {
+    "gives": "Huuma_Blaze",
+    "count": 1,
+    "needs": [
+     [
+      "Steel",
+      50
+     ],
+     [
+      "Live_Coal",
+      100
+     ],
+     [
+      "Burning_Heart",
+      100
+     ],
+     [
+      "Flame_Stone",
+      50
+     ]
+    ],
+    "zeny": 78000
+   }
+  ]
+ },
+ "alberta|Tourist": {
+  "map": "alberta",
+  "name": "Tourist",
+  "cell": [
+   43,
+   244
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Cutter_",
+    "count": 1,
+    "needs": [
+     [
+      "Meat",
+      10
+     ],
+     [
+      "Meat",
+      20
+     ],
+     [
+      "Meat",
+      40
+     ],
+     [
+      "Well_Baked_Cookie",
+      20
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "comodo|Old Man": {
+  "map": "comodo",
+  "name": "Old Man",
+  "cell": [
+   68,
+   195
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Old_Blue_Box",
+    "count": 1,
+    "needs": [
+     [
+      "Brigan",
+      10
+     ],
+     [
+      "Clam_Shell",
+      15
+     ],
+     [
+      "Crap_Shell",
+      10
+     ],
+     [
+      "Cyfar",
+      50
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "mid_camp|Instructor": {
+  "map": "mid_camp",
+  "name": "Instructor",
+  "cell": [
+   261,
+   284
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Old_Violet_Box",
+    "count": 1,
+    "needs": [
+     [
+      "Letter_From_Otto",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "mid_campin|Receptionist Brink": {
+  "map": "mid_campin",
+  "name": "Receptionist Brink",
+  "cell": [
+   106,
+   122
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Chocolate_Pie",
+    "count": 5,
+    "needs": [
+     [
+      "Strong_Bine",
+      20
+     ],
+     [
+      "Ordinary_Branch",
+      20
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "mid_camp|Jan": {
+  "map": "mid_camp",
+  "name": "Jan",
+  "cell": [
+   160,
+   298
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Chocolate_Pie",
+    "count": 1,
+    "needs": [
+     [
+      "Supply_Box",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "mid_camp|Gerard": {
+  "map": "mid_camp",
+  "name": "Gerard",
+  "cell": [
+   30,
+   168
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Chocolate_Pie",
+    "count": 1,
+    "needs": [
+     [
+      "Supply_Box",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "man_fild01|Alberto": {
+  "map": "man_fild01",
+  "name": "Alberto",
+  "cell": [
+   80,
+   248
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Chocolate_Pie",
+    "count": 1,
+    "needs": [
+     [
+      "Supply_Box",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "mid_campin|Research Official": {
+  "map": "mid_campin",
+  "name": "Research Official",
+  "cell": [
+   376,
+   120
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "First_Aid_Kit",
+    "count": 1,
+    "needs": [
+     [
+      "Invite_To_Meeting",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "mid_camp|Ryosen": {
+  "map": "mid_camp",
+  "name": "Ryosen",
+  "cell": [
+   165,
+   245
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Strawberry_Cake",
+    "count": 1,
+    "needs": [
+     [
+      "Neat_Report",
+      1
+     ],
+     [
+      "Neat_Report",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Strawberry_Cake",
+    "count": 1,
+    "needs": [
+     [
+      "Mystic_Horn",
+      2
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "mid_camp|Hue": {
+  "map": "mid_camp",
+  "name": "Hue",
+  "cell": [
+   247,
+   255
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Pineapple_Juice",
+    "count": 1,
+    "needs": [
+     [
+      "Fur",
+      2
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "mid_camp|Hansenne": {
+  "map": "mid_camp",
+  "name": "Hansenne",
+  "cell": [
+   222,
+   218
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Spicy_Sandwich",
+    "count": 1,
+    "needs": [
+     [
+      "Peaked_Hat",
+      2
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "mid_camp|Defaria": {
+  "map": "mid_camp",
+  "name": "Defaria",
+  "cell": [
+   256,
+   272
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Unsealed_Magic_Spell",
+    "count": 1,
+    "needs": [
+     [
+      "Holy_Water",
+      30
+     ],
+     [
+      "Rune_Of_Darkness",
+      30
+     ],
+     [
+      "Bloody_Rune",
+      30
+     ],
+     [
+      "Seal_Scroll",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Nice_Sweet_Potato",
+    "count": 2,
+    "needs": [
+     [
+      "Sweet_Potato",
+      20
+     ],
+     [
+      "Log",
+      30
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "alberta|Elin": {
+  "map": "alberta",
+  "name": "Elin",
+  "cell": [
+   117,
+   135
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Candy",
+    "count": 1,
+    "needs": [
+     [
+      "Poring_Doll",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Candy_Striper",
+    "count": 1,
+    "needs": [
+     [
+      "Chonchon_Doll",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Candy_Striper",
+    "count": 1,
+    "needs": [
+     [
+      "Stuffed_Doll",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Banana_Juice",
+    "count": 7,
+    "needs": [
+     [
+      "Grasshopper_Doll",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Well_Baked_Cookie",
+    "count": 5,
+    "needs": [
+     [
+      "Spore_Doll",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fruit_Of_Mastela",
+    "count": 2,
+    "needs": [
+     [
+      "Osiris_Doll",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Panacea",
+    "count": 5,
+    "needs": [
+     [
+      "Baphomet_Doll",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Piece_Of_Cake",
+    "count": 3,
+    "needs": [
+     [
+      "Raccoondog_Doll",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Seed_Of_Yggdrasil",
+    "count": 1,
+    "needs": [
+     [
+      "Monkey_Doll",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "alberta_in|Grampa": {
+  "map": "alberta_in",
+  "name": "Grampa",
+  "cell": [
+   28,
+   145
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Boy's_Cap",
+    "count": 1,
+    "needs": [
+     [
+      "Tiger_Footskin",
+      10
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "alberta_in|Cherokee": {
+  "map": "alberta_in",
+  "name": "Cherokee",
+  "cell": [
+   122,
+   53
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Antler",
+    "count": 1,
+    "needs": [
+     [
+      "Evil_Horn",
+      20
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "alberta|Stylish Merchant": {
+  "map": "alberta",
+  "name": "Stylish Merchant",
+  "cell": [
+   120,
+   53
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Hair_Protector",
+    "count": 1,
+    "needs": [
+     [
+      "Silk_Ribbon",
+      1
+     ],
+     [
+      "Voucher_Of_Orcish_Hero",
+      50
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "First_Moon_Hair_Pin",
+    "count": 1,
+    "needs": [
+     [
+      "Heart_Hair_Pin",
+      1
+     ],
+     [
+      "Steel",
+      10
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fashion_Sunglass",
+    "count": 1,
+    "needs": [
+     [
+      "Jack_A_Dandy",
+      1
+     ],
+     [
+      "Scarlet_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Heart_Hair_Pin",
+    "count": 1,
+    "needs": [
+     [
+      "Coral_Reef",
+      1200
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "alberta|Hat store girl": {
+  "map": "alberta",
+  "name": "Hat store girl",
+  "cell": [
+   136,
+   79
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Picnic_Hat",
+    "count": 1,
+    "needs": [
+     [
+      "Yellow_Potion",
+      1
+     ],
+     [
+      "Transparent_Cloth",
+      250
+     ],
+     [
+      "Hat_",
+      1
+     ],
+     [
+      "Cap_",
+      1
+     ],
+     [
+      "Soft_Feather",
+      600
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Wizardry_Hat",
+    "count": 1,
+    "needs": [
+     [
+      "Star_Sparkling",
+      1
+     ],
+     [
+      "Dragon_Scale",
+      400
+     ],
+     [
+      "Elder_Wilow_Card",
+      1
+     ],
+     [
+      "Mould_Powder",
+      50
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Magician_Hat",
+    "count": 1,
+    "needs": [
+     [
+      "Star_Sparkling",
+      1
+     ],
+     [
+      "Lip_Of_Ancient_Fish",
+      450
+     ],
+     [
+      "Solid_Shell",
+      1200
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Helm_Of_Sun",
+    "count": 1,
+    "needs": [
+     [
+      "Symbol_Of_Sun",
+      1
+     ],
+     [
+      "Gold",
+      10
+     ],
+     [
+      "Steel",
+      40
+     ],
+     [
+      "Coal",
+      50
+     ],
+     [
+      "Oridecon",
+      2
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "aldeba_in|Trader": {
+  "map": "aldeba_in",
+  "name": "Trader",
+  "cell": [
+   152,
+   166
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Doctor_Cap",
+    "count": 1,
+    "needs": [
+     [
+      "Red_Bandana",
+      1
+     ],
+     [
+      "Iron",
+      50
+     ],
+     [
+      "Crystal_Jewel___",
+      1
+     ]
+    ],
+    "zeny": 3500
+   },
+   {
+    "gives": "Feather_Bonnet",
+    "count": 1,
+    "needs": [
+     [
+      "Oldman's_Romance",
+      1
+     ],
+     [
+      "Feather_Of_Birds",
+      300
+     ]
+    ],
+    "zeny": 500
+   },
+   {
+    "gives": "Phantom_Of_Opera",
+    "count": 1,
+    "needs": [
+     [
+      "Iron",
+      20
+     ],
+     [
+      "Singing_Plant",
+      1
+     ]
+    ],
+    "zeny": 5000
+   },
+   {
+    "gives": "Sahkkat",
+    "count": 1,
+    "needs": [
+     [
+      "Wooden_Block",
+      120
+     ]
+    ],
+    "zeny": 10000
+   }
+  ]
+ },
+ "ama_in01|Sushi Master": {
+  "map": "ama_in01",
+  "name": "Sushi Master",
+  "cell": [
+   162,
+   17
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Fish_Slice",
+    "count": 15,
+    "needs": [
+     [
+      "Candy",
+      10
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Shusi",
+    "count": 20,
+    "needs": [
+     [
+      "Crap_Shell",
+      10
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Shusi",
+    "count": 30,
+    "needs": [
+     [
+      "Conch",
+      10
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fish_Slice",
+    "count": 20,
+    "needs": [
+     [
+      "Fish_Tail",
+      10
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Shusi",
+    "count": 20,
+    "needs": [
+     [
+      "White_Platter",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Sasimi",
+    "count": 1,
+    "needs": [
+     [
+      "Heart_Of_Mermaid",
+      100
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Shusi",
+    "count": 20,
+    "needs": [
+     [
+      "Heart_Of_Mermaid",
+      20
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fish_Slice",
+    "count": 20,
+    "needs": [
+     [
+      "Heart_Of_Mermaid",
+      20
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Fish_Slice",
+    "count": 10,
+    "needs": [
+     [
+      "Heart_Of_Mermaid",
+      20
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "ayo_in01|Cook": {
+  "map": "ayo_in01",
+  "name": "Cook",
+  "cell": [
+   145,
+   163
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Tomyumkung",
+    "count": 10,
+    "needs": [
+     [
+      "Prawn",
+      20
+     ],
+     [
+      "Lemon",
+      10
+     ],
+     [
+      "Chilli",
+      30
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "brasilis|Lucia": {
+  "map": "brasilis",
+  "name": "Lucia",
+  "cell": [
+   192,
+   133
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Light_Blue_Pot",
+    "count": 3,
+    "needs": [
+     [
+      "Mystic_Leaf_Cat_Ball",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "brasilis|Candy Maker": {
+  "map": "brasilis",
+  "name": "Candy Maker",
+  "cell": [
+   187,
+   162
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Guarana_Candy",
+    "count": 1,
+    "needs": [
+     [
+      "Guarana_Fruit",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "brasilis|Shaman": {
+  "map": "brasilis",
+  "name": "Shaman",
+  "cell": [
+   315,
+   334
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Puri_Potion",
+    "count": 2,
+    "needs": [
+     [
+      "Heart_Of_Mermaid",
+      20
+     ],
+     [
+      "Leopard_Talon",
+      10
+     ],
+     [
+      "Lip_Of_Ancient_Fish",
+      3
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "comodo|Hair Ornament Girl": {
+  "map": "comodo",
+  "name": "Hair Ornament Girl",
+  "cell": [
+   228,
+   159
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Cross_Band",
+    "count": 1,
+    "needs": [
+     [
+      "Rosary",
+      1
+     ],
+     [
+      "Broken_Armor_Piece",
+      500
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Light_Bulb_Band",
+    "count": 1,
+    "needs": [
+     [
+      "Circlet_",
+      1
+     ],
+     [
+      "Glass_Bead",
+      20
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Stripe_Band",
+    "count": 1,
+    "needs": [
+     [
+      "Worn_Out_Prison_Uniform",
+      1500
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Blue_Hair_Band",
+    "count": 1,
+    "needs": [
+     [
+      "Bandana",
+      1
+     ],
+     [
+      "Cobaltblue_Dyestuffs",
+      1
+     ],
+     [
+      "Anolian_Skin",
+      300
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "comodo|Traveler": {
+  "map": "comodo",
+  "name": "Traveler",
+  "cell": [
+   273,
+   137
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Mine_Helm",
+    "count": 1,
+    "needs": [
+     [
+      "Safety_Helmet",
+      1
+     ],
+     [
+      "Candle",
+      1
+     ],
+     [
+      "Crystal_Mirror",
+      1
+     ],
+     [
+      "Steel",
+      25
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Hat_Of_Bundle",
+    "count": 1,
+    "needs": [
+     [
+      "Transparent_Cloth",
+      150
+     ],
+     [
+      "Resin",
+      100
+     ],
+     [
+      "Cobaltblue_Dyestuffs",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Bankruptcy_Of_Heart",
+    "count": 1,
+    "needs": [
+     [
+      "Circlet_",
+      1
+     ],
+     [
+      "Gold",
+      1
+     ],
+     [
+      "Feather",
+      80
+     ],
+     [
+      "Steel",
+      20
+     ],
+     [
+      "Sticky_Mucus",
+      800
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Opera_Ghost_Mask",
+    "count": 1,
+    "needs": [
+     [
+      "Phantom_Of_Opera",
+      1
+     ],
+     [
+      "Slender_Snake",
+      50
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "einbech|Cavitar": {
+  "map": "einbech",
+  "name": "Cavitar",
+  "cell": [
+   97,
+   167
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Oridecon_Hammer",
+    "count": 1,
+    "needs": [
+     [
+      "Coal",
+      3
+     ],
+     [
+      "Large_Jellopy",
+      40
+     ],
+     [
+      "Emveretarcon",
+      10
+     ],
+     [
+      "Zargon",
+      10
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "einbroch|Uwe Kleine": {
+  "map": "einbroch",
+  "name": "Uwe Kleine",
+  "cell": [
+   215,
+   180
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Coal",
+    "count": 1,
+    "needs": [
+     [
+      "Large_Jellopy",
+      6
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Coal",
+    "count": 1,
+    "needs": [
+     [
+      "Jubilee",
+      30
+     ],
+     [
+      "Large_Jellopy",
+      4
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "ein_in01|Calla": {
+  "map": "ein_in01",
+  "name": "Calla",
+  "cell": [
+   31,
+   138
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Violin",
+    "count": 1,
+    "needs": [
+     [
+      "Flower",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "geffen_in|Blacksmith": {
+  "map": "geffen_in",
+  "name": "Blacksmith",
+  "cell": [
+   144,
+   166
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Welding_Mask",
+    "count": 1,
+    "needs": [
+     [
+      "Steel",
+      50
+     ]
+    ],
+    "zeny": 2000
+   },
+   {
+    "gives": "Haedonggum",
+    "count": 1,
+    "needs": [
+     [
+      "Anvil",
+      1
+     ],
+     [
+      "Oridecon_Stone",
+      2
+     ],
+     [
+      "Vroken_Sword",
+      5
+     ],
+     [
+      "Steel",
+      2
+     ],
+     [
+      "Hammer_Of_Blacksmith",
+      1
+     ],
+     [
+      "Star_Crumb",
+      2
+     ],
+     [
+      "Live_Coal",
+      5
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "geffen_in|Eric": {
+  "map": "geffen_in",
+  "name": "Eric",
+  "cell": [
+   30,
+   71
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Headset",
+    "count": 1,
+    "needs": [
+     [
+      "Steel",
+      40
+     ],
+     [
+      "Oridecon",
+      1
+     ],
+     [
+      "Alchol",
+      1
+     ],
+     [
+      "Coal",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "gon_in|Chief": {
+  "map": "gon_in",
+  "name": "Chief",
+  "cell": [
+   17,
+   93
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Shoes_",
+    "count": 1,
+    "needs": [
+     [
+      "Haedonggum",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "yuno_in01|Doctor": {
+  "map": "yuno_in01",
+  "name": "Doctor",
+  "cell": [
+   99,
+   101
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Aloebera",
+    "count": 1,
+    "needs": [
+     [
+      "Seed_Of_Yggdrasil",
+      1
+     ],
+     [
+      "Aloe",
+      1
+     ],
+     [
+      "Starsand_Of_Witch",
+      5
+     ],
+     [
+      "Burning_Heart",
+      3
+     ],
+     [
+      "Ice_Piece",
+      3
+     ],
+     [
+      "Seed_Of_Yggdrasil",
+      2
+     ],
+     [
+      "Aloe",
+      3
+     ],
+     [
+      "Witherless_Rose",
+      1
+     ],
+     [
+      "Starsand_Of_Witch",
+      10
+     ],
+     [
+      "Burning_Heart",
+      5
+     ],
+     [
+      "Ice_Piece",
+      5
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "gonryun|Han Ran Jiao": {
+  "map": "gonryun",
+  "name": "Han Ran Jiao",
+  "cell": [
+   237,
+   226
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Blue_Potion",
+    "count": 2,
+    "needs": [
+     [
+      "Knife",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "hu_in01|Herico": {
+  "map": "hu_in01",
+  "name": "Herico",
+  "cell": [
+   256,
+   40
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Str_Dish04",
+    "count": 1,
+    "needs": [
+     [
+      "Armlet_Of_Prisoner",
+      100
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "hu_in01|Alex": {
+  "map": "hu_in01",
+  "name": "Alex",
+  "cell": [
+   19,
+   161
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Old_Blue_Box",
+    "count": 1,
+    "needs": [
+     [
+      "Rune_Of_Darkness",
+      5
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "hu_in01|Laura": {
+  "map": "hu_in01",
+  "name": "Laura",
+  "cell": [
+   14,
+   11
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Old_Blue_Box",
+    "count": 1,
+    "needs": [
+     [
+      "Rune_Of_Darkness",
+      5
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "yuno_in04|Scholar": {
+  "map": "yuno_in04",
+  "name": "Scholar",
+  "cell": [
+   190,
+   125
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Gift_Box",
+    "count": 1,
+    "needs": [
+     [
+      "Transparent_Plate01",
+      1
+     ],
+     [
+      "Transparent_Plate02",
+      1
+     ],
+     [
+      "Transparent_Plate03",
+      1
+     ],
+     [
+      "Transparent_Plate04",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "yuno_pre|Mr. President": {
+  "map": "yuno_pre",
+  "name": "Mr. President",
+  "cell": [
+   69,
+   79
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Old_Violet_Box",
+    "count": 1,
+    "needs": [
+     [
+      "File02",
+      1
+     ],
+     [
+      "File03",
+      1
+     ],
+     [
+      "File02",
+      1
+     ],
+     [
+      "File01",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "lou_in02|Doctor": {
+  "map": "lou_in02",
+  "name": "Doctor",
+  "cell": [
+   265,
+   69
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Gold_Pill",
+    "count": 2,
+    "needs": [
+     [
+      "Herb_Medicine",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Gold_Pill",
+    "count": 5,
+    "needs": [
+     [
+      "Leopard_Talon",
+      2
+     ],
+     [
+      "Hard_Peach",
+      10
+     ],
+     [
+      "Poison_Toad's_Skin",
+      5
+     ],
+     [
+      "Browny_Root",
+      20
+     ],
+     [
+      "Germinating_Sprout",
+      10
+     ],
+     [
+      "Honey_Jar",
+      5
+     ],
+     [
+      "Herb_Medicine",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "lou_in02|Employee": {
+  "map": "lou_in02",
+  "name": "Employee",
+  "cell": [
+   253,
+   45
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Poison_Bottle",
+    "count": 2,
+    "needs": [
+     [
+      "Bee_Sting",
+      4
+     ],
+     [
+      "Posionous_Canine",
+      10
+     ],
+     [
+      "Empty_Potion",
+      10
+     ],
+     [
+      "Green_Potion",
+      30
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "xmas|Vending Machine": {
+  "map": "xmas",
+  "name": "Vending Machine",
+  "cell": [
+   115,
+   297
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Smokie_Hat",
+    "count": 1,
+    "needs": [
+     [
+      "Cat_Hairband",
+      1
+     ],
+     [
+      "Dragon_Scale",
+      20
+     ],
+     [
+      "Tough_Scalelike_Stem",
+      200
+     ],
+     [
+      "Sea_Otter_Leather",
+      300
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Spore_Hat",
+    "count": 1,
+    "needs": [
+     [
+      "Poison_Spore",
+      850
+     ],
+     [
+      "Burn_Tree",
+      300
+     ],
+     [
+      "Thin_N'_Long_Tongue",
+      1
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Mystery_Fruit_Shell",
+    "count": 1,
+    "needs": [
+     [
+      "Fruit_Shell",
+      1
+     ],
+     [
+      "Dragon_Fly_Wing",
+      500
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Mottled_Egg_Shell",
+    "count": 1,
+    "needs": [
+     [
+      "Egg_Shell",
+      1
+     ],
+     [
+      "Cobaltblue_Dyestuffs",
+      1
+     ],
+     [
+      "Claw_Of_Desert_Wolf",
+      50
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Blush",
+    "count": 1,
+    "needs": [
+     [
+      "Alice's_Apron",
+      100
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Hat_Of_Cook",
+    "count": 1,
+    "needs": [
+     [
+      "Piece_Of_Cake",
+      120
+     ],
+     [
+      "White_Dyestuffs",
+      1
+     ],
+     [
+      "Feather",
+      330
+     ],
+     [
+      "Dragon_Scale",
+      450
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Candle",
+    "count": 1,
+    "needs": [
+     [
+      "Bomb_Wick",
+      1
+     ],
+     [
+      "Matchstick",
+      50
+     ],
+     [
+      "Royal_Jelly",
+      100
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Hat_Of_Cake",
+    "count": 1,
+    "needs": [
+     [
+      "Candy",
+      10
+     ],
+     [
+      "Candy_Striper",
+      5
+     ],
+     [
+      "Well_Baked_Cookie",
+      15
+     ],
+     [
+      "Piece_Of_Cake",
+      20
+     ],
+     [
+      "Steel",
+      10
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "morocc|Chief Balrog": {
+  "map": "morocc",
+  "name": "Chief Balrog",
+  "cell": [
+   159,
+   113
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Morroc_Seal",
+    "count": 1,
+    "needs": [
+     [
+      "Morroc_Skin",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "mosk_fild01|Aged Stranger": {
+  "map": "mosk_fild01",
+  "name": "Aged Stranger",
+  "cell": [
+   86,
+   104
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Gusli",
+    "count": 1,
+    "needs": [
+     [
+      "Log",
+      30
+     ],
+     [
+      "Tough_Vines",
+      20
+     ],
+     [
+      "Goat's_Horn",
+      20
+     ],
+     [
+      "Sea_Otter_Leather",
+      10
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "mosk_in|Csar Alexsay III": {
+  "map": "mosk_in",
+  "name": "Csar Alexsay III",
+  "cell": [
+   131,
+   92
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Old_Blue_Box",
+    "count": 1,
+    "needs": [
+     [
+      "Yaga_Pestle",
+      40
+     ],
+     [
+      "Yaga_Pestle",
+      40
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "moscovia|Irina": {
+  "map": "moscovia",
+  "name": "Irina",
+  "cell": [
+   211,
+   93
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Chullos",
+    "count": 1,
+    "needs": [
+     [
+      "Fox_Tail",
+      20
+     ],
+     [
+      "Yarn",
+      10
+     ],
+     [
+      "Soft_Silk_Cloth",
+      10
+     ],
+     [
+      "Sea_Otter_Leather",
+      20
+     ],
+     [
+      "Spool",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "mosk_dun01|Wall": {
+  "map": "mosk_dun01",
+  "name": "Wall",
+  "cell": [
+   45,
+   259
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Dex_Dish08",
+    "count": 1,
+    "needs": [
+     [
+      "Gold_Key",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "moscovia|The Blacksmith": {
+  "map": "moscovia",
+  "name": "The Blacksmith",
+  "cell": [
+   178,
+   127
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Iron_Boots01",
+    "count": 1,
+    "needs": [
+     [
+      "Steel",
+      25
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "comodo|Muff": {
+  "map": "comodo",
+  "name": "Muff",
+  "cell": [
+   224,
+   187
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Old_Blue_Box",
+    "count": 1,
+    "needs": [
+     [
+      "Debt_Note",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "prontera|Old Soldier": {
+  "map": "prontera",
+  "name": "Old Soldier",
+  "cell": [
+   140,
+   304
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Old_Blue_Box",
+    "count": 1,
+    "needs": [
+     [
+      "Unlucky_Emerald",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "prt_in|Erious": {
+  "map": "prt_in",
+  "name": "Erious",
+  "cell": [
+   161,
+   20
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Yggdrasilberry",
+    "count": 2,
+    "needs": [
+     [
+      "Mementos",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "payon_in01|Granny": {
+  "map": "payon_in01",
+  "name": "Granny",
+  "cell": [
+   99,
+   72
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Pretend_Murdered",
+    "count": 1,
+    "needs": [
+     [
+      "Skirt_Of_Virgin",
+      4
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "payon_in01|Mystic Lady": {
+  "map": "payon_in01",
+  "name": "Mystic Lady",
+  "cell": [
+   18,
+   10
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Ear_Mufs",
+    "count": 1,
+    "needs": [
+     [
+      "Cardinal_Jewel_",
+      1
+     ],
+     [
+      "Feather",
+      200
+     ],
+     [
+      "Headset",
+      1
+     ]
+    ],
+    "zeny": 5000
+   }
+  ]
+ },
+ "payon_in02|Boy": {
+  "map": "payon_in02",
+  "name": "Boy",
+  "cell": [
+   25,
+   71
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Oxygen_Mask",
+    "count": 1,
+    "needs": [
+     [
+      "Ora_Ora",
+      5
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Helm_Of_Angel",
+    "count": 1,
+    "needs": [
+     [
+      "Helm_",
+      1
+     ],
+     [
+      "Angelic_Chain",
+      1
+     ],
+     [
+      "Fang_Of_Garm",
+      5
+     ]
+    ],
+    "zeny": 0
+   },
+   {
+    "gives": "Deviruchi_Cap",
+    "count": 1,
+    "needs": [
+     [
+      "Petite_DiablOfs_Horn",
+      600
+     ],
+     [
+      "Talon_Of_Griffin",
+      40
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "prt_in|Teacher": {
+  "map": "prt_in",
+  "name": "Teacher",
+  "cell": [
+   38,
+   108
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Ph.D_Hat",
+    "count": 1,
+    "needs": [
+     [
+      "Illusion_Flower",
+      1
+     ],
+     [
+      "Hinalle",
+      1
+     ],
+     [
+      "Aloe",
+      1
+     ],
+     [
+      "Ment",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "ra_temin|Panno": {
+  "map": "ra_temin",
+  "name": "Panno",
+  "cell": [
+   170,
+   46
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Old_Card_Album",
+    "count": 1,
+    "needs": [
+     [
+      "Temple_Lottery_Ticket",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "veins|Saraman": {
+  "map": "veins",
+  "name": "Saraman",
+  "cell": [
+   115,
+   59
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Old_Violet_Box",
+    "count": 1,
+    "needs": [
+     [
+      "Monster's_Feed",
+      5
+     ],
+     [
+      "Yellow_Potion",
+      1
+     ],
+     [
+      "Unripe_Apple",
+      1
+     ],
+     [
+      "Empty_Bottle",
+      1
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ },
+ "ve_fild07|Silk Sand Camel": {
+  "map": "ve_fild07",
+  "name": "Silk Sand Camel",
+  "cell": [
+   235,
+   42
+  ],
+  "kind": "quest",
+  "recipes": [
+   {
+    "gives": "Sweet_Potato",
+    "count": 1,
+    "needs": [
+     [
+      "Milk",
+      2
+     ],
+     [
+      "Green_Herb",
+      20
+     ],
+     [
+      "Jellopy",
+      10
+     ],
+     [
+      "Milk",
+      2
+     ],
+     [
+      "Green_Herb",
+      20
+     ],
+     [
+      "Jellopy",
+      10
+     ],
+     [
+      "Empty_Bottle",
+      1
+     ],
+     [
+      "Milk",
+      2
+     ],
+     [
+      "Green_Herb",
+      20
+     ],
+     [
+      "Jellopy",
+      10
+     ]
+    ],
+    "zeny": 0
+   }
+  ]
+ }
+}

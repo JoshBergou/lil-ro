@@ -1,0 +1,8 @@
+{
+ "res://assets/characters/outfits/crusader/outfit_crusader_m.glb": [
+  "res://assets/characters/parts/cape_crusader_m.glb"
+ ],
+ "res://assets/characters/outfits/crusader/outfit_crusader_f.glb": [
+  "res://assets/characters/parts/cape_crusader_f.glb"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "_comment": "Extra monster spawns per map, added on top of the original layout (testing, events, mods). Same fields as the map spawns; x/y 0 = anywhere.",
+ "prt_fild08": [
+  {"mob": "FABRE", "n": 15, "x": 0, "y": 0, "xs": 0, "ys": 0}
+ ],
+ "xmas_fild01": [
+  {"mob": "SANTA_MARIN", "n": 10, "x": 0, "y": 0, "xs": 0, "ys": 0},
+  {"mob": "SANTA_POPORING", "n": 10, "x": 0, "y": 0, "xs": 0, "ys": 0},
+  {"mob": "SANTA_DROPS", "n": 10, "x": 0, "y": 0, "xs": 0, "ys": 0}
+ ],
+ "xmas_dun01": [
+  {"mob": "SANTA_MARIN", "n": 6, "x": 0, "y": 0, "xs": 0, "ys": 0},
+  {"mob": "SANTA_POPORING", "n": 6, "x": 0, "y": 0, "xs": 0, "ys": 0},
+  {"mob": "SANTA_DROPS", "n": 6, "x": 0, "y": 0, "xs": 0, "ys": 0}
+ ]
+}

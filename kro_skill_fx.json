@@ -1,0 +1,545 @@
+{
+ "_doc": "tools/ro_import/import_druid_kro.py: kRO's effects per Druid skill (STR parts under assets/fx/str/, wavs relative to data/wav); played by scripts/fx/kro_fx.gd",
+ "DR_WEREWOLF": {
+  "target": [
+   "druid/werewolf"
+  ],
+  "sound": "effect/druid/dr_werewolf.wav"
+ },
+ "DR_WERERAPTOR": {
+  "target": [
+   "druid/wereraptor"
+  ],
+  "sound": "effect/druid/dr_wereraptor.wav"
+ },
+ "DR_ENRAGE_WOLF": {
+  "target": [
+   "druid/enrage_wolf"
+  ],
+  "sound": "effect/druid/dr_enrage_wolf.wav"
+ },
+ "DR_ENRAGE_RAPTOR": {
+  "target": [
+   "druid/enrage_raptor"
+  ],
+  "sound": "effect/druid/dr_enrage_raptor.wav"
+ },
+ "DR_BLOOD_HOWLING": {
+  "target": [
+   "druid/blood_howling"
+  ],
+  "sound": "effect/druid/dr_blood_howling.wav"
+ },
+ "DR_PREENING": {
+  "target": [
+   "druid/preening"
+  ],
+  "sound": "effect/druid/dr_preening.wav"
+ },
+ "DR_TRUTH_OF_ICE": {
+  "target": [
+   "druid/truth_of_ice",
+   "druid/truth_of_ice_bottom"
+  ],
+  "sound": "effect/druid/dr_truth_of_ice.wav"
+ },
+ "DR_TRUTH_OF_WIND": {
+  "target": [
+   "druid/truth_of_wind",
+   "druid/truth_of_wind_bottom"
+  ],
+  "sound": "effect/druid/dr_truth_of_wind.wav"
+ },
+ "DR_TRUTH_OF_EARTH": {
+  "target": [
+   "druid/truth_of_earth",
+   "druid/truth_of_earth_bottom"
+  ],
+  "sound": "effect/druid/dr_truth_of_earth.wav"
+ },
+ "DR_NATURE_SHIELD": {
+  "target": [
+   "druid/nature_shield"
+  ],
+  "sound": "effect/druid/dr_nature_shield.wav"
+ },
+ "DR_NOMERCY_CLAW": {
+  "caster": [
+   "druid/nomercy_claw"
+  ],
+  "sound": "effect/druid/dr_nomercy_claw.wav",
+  "hit": [
+   "druid/dr_hit_werewolf"
+  ]
+ },
+ "DR_CRUEL_BITE": {
+  "target": [
+   "druid/cruel_bite"
+  ],
+  "sound": "effect/druid/dr_cruel_bite.wav",
+  "hit": [
+   "druid/dr_hit_werewolf"
+  ]
+ },
+ "DR_HUNGER": {
+  "caster": [
+   "druid/hunger"
+  ],
+  "sound": "effect/druid/dr_hunger.wav",
+  "target": [
+   "druid/hunger_target"
+  ],
+  "hit": [
+   "druid/dr_hit_werewolf"
+  ]
+ },
+ "DR_SHOOTING_FEATHER": {
+  "caster": [
+   "druid/shooting_feather"
+  ],
+  "sound": "effect/druid/dr_shooting_feather.wav",
+  "target": [
+   "druid/shooting_feather_attack"
+  ],
+  "hit": [
+   "druid/dr_hit_wereraptor"
+  ]
+ },
+ "DR_FLICKING_TONADO": {
+  "caster": [
+   "druid/flicking_tonado",
+   "druid/flicking_tonado_bottom"
+  ],
+  "sound": "effect/druid/dr_flicking_tonado.wav",
+  "hit": [
+   "druid/dr_hit_wereraptor"
+  ]
+ },
+ "DR_LOW_FLIGHT": {
+  "caster": [
+   "druid/low_flight_vertical"
+  ],
+  "target": [
+   "druid/low_flight_horizon",
+   "druid/low_flight_bottom"
+  ],
+  "sound": "effect/druid/dr_low_flight.wav",
+  "hit": [
+   "druid/dr_hit_wereraptor"
+  ]
+ },
+ "DR_ICE_TOTEM": {
+  "cast": [
+   "druid/ice_cast",
+   "druid/ice_cast_bottom"
+  ],
+  "cast_sound": "effect/druid/ice_cast.wav",
+  "target": [
+   "druid/ice_totem"
+  ],
+  "sound": "effect/druid/dr_ice_totem.wav",
+  "hit": [
+   "druid/ice_hit"
+  ]
+ },
+ "DR_ICE_CLOUD": {
+  "cast": [
+   "druid/ice_cast",
+   "druid/ice_cast_bottom"
+  ],
+  "cast_sound": "effect/druid/ice_cast.wav",
+  "target": [
+   "druid/ice_cloud"
+  ],
+  "sound": "effect/druid/dr_ice_cloud.wav",
+  "hit": [
+   "druid/ice_hit"
+  ]
+ },
+ "DR_CUTTING_WIND": {
+  "target": [
+   "druid/cutting_wind"
+  ],
+  "sound": "effect/druid/dr_cutting_wind.wav",
+  "hit": [
+   "druid/cutting_wind_hit"
+  ]
+ },
+ "DR_WIND_BOMB": {
+  "target": [
+   "druid/wind_bomb_main",
+   "druid/wind_bomb_tornado"
+  ],
+  "sound": "effect/druid/dr_wind_bomb.wav",
+  "hit": [
+   "druid/wind_bomb_hit"
+  ]
+ },
+ "DR_EARTH_FLOWER": {
+  "target": [
+   "druid/earth_flower",
+   "druid/earth_flower_bottom"
+  ],
+  "sound": "effect/druid/dr_earth_flower.wav"
+ },
+ "DR_AROUND_FLOWER": {
+  "caster": [
+   "druid/around_flower",
+   "druid/around_flower_bottom"
+  ],
+  "sound": "effect/druid/dr_around_flower.wav"
+ },
+ "KR_NASTY_SLASH": {
+  "target": [
+   "druid/nasty_slash"
+  ],
+  "sound": "effect/druid/kr_nasty_slash.wav",
+  "hit": [
+   "druid/dr_hit_werewolf"
+  ]
+ },
+ "KR_DOUBLE_SLASH": {
+  "target": [
+   "druid/double_slash"
+  ],
+  "sound": "effect/druid/kr_double_slash.wav",
+  "hit": [
+   "druid/dr_hit_werewolf"
+  ]
+ },
+ "KR_CLAW_WAVE": {
+  "target": [
+   "druid/claw_wave"
+  ],
+  "sound": "effect/druid/kr_claw_wave.wav",
+  "hit": [
+   "druid/dr_hit_werewolf"
+  ]
+ },
+ "KR_CHOP_CHOP": {
+  "caster": [
+   "druid/chop_chop"
+  ],
+  "sound": "effect/druid/kr_chop_chop.wav",
+  "hit": [
+   "druid/chop_chop_sub"
+  ]
+ },
+ "KR_IRON_HOWLING": {
+  "target": [
+   "druid/iron_howling"
+  ],
+  "sound": "effect/druid/kr_iron_howling.wav"
+ },
+ "KR_SHARPEN_GUST": {
+  "target": [
+   "druid/sharpen_gust",
+   "druid/sharpen_gust_bottom"
+  ],
+  "sound": "effect/druid/kr_sharpen_gust.wav",
+  "hit": [
+   "druid/dr_hit_wereraptor"
+  ]
+ },
+ "KR_SHARPEN_HAIL": {
+  "caster": [
+   "druid/sharpen_hail_shot",
+   "druid/sharpen_hail_shot_bottom"
+  ],
+  "target": [
+   "druid/sharpen_hail",
+   "druid/sharpen_hail_bottom"
+  ],
+  "sound": "effect/druid/kr_sharpen_hail.wav",
+  "hit": [
+   "druid/dr_hit_wereraptor"
+  ]
+ },
+ "KR_TYPHOON_WING": {
+  "target": [
+   "druid/typhoon_wing_5x5",
+   "druid/typhoon_wing_5x5_bottom"
+  ],
+  "sound": "effect/druid/kr_typhoon_wing.wav",
+  "hit": [
+   "druid/dr_hit_wereraptor"
+  ]
+ },
+ "KR_FEATHER_SPRINKLE": {
+  "caster": [
+   "druid/feather_sprinkle",
+   "druid/feather_sprinkle_bottom"
+  ],
+  "sound": "effect/druid/kr_feather_sprinkle.wav",
+  "hit": [
+   "druid/dr_hit_wereraptor"
+  ]
+ },
+ "KR_WIND_VEIL": {
+  "target": [
+   "druid/wild_veil",
+   "druid/wild_veil_bottom"
+  ],
+  "sound": "effect/druid/kr_wind_veil.wav"
+ },
+ "KR_ICE_PILLAR": {
+  "cast": [
+   "druid/ice_cast",
+   "druid/ice_cast_bottom"
+  ],
+  "cast_sound": "effect/druid/ice_cast.wav",
+  "target": [
+   "druid/ice_pillar_start",
+   "druid/ice_pillar_start_bottom"
+  ],
+  "sound": "effect/druid/kr_ice_pillar_start.wav",
+  "hit": [
+   "druid/ice_hit"
+  ]
+ },
+ "KR_ICE_SPLASH": {
+  "cast": [
+   "druid/ice_cast",
+   "druid/ice_cast_bottom"
+  ],
+  "cast_sound": "effect/druid/ice_cast.wav",
+  "target": [
+   "druid/ice_splash"
+  ],
+  "sound": "effect/druid/kr_ice_splash.wav",
+  "hit": [
+   "druid/ice_hit"
+  ]
+ },
+ "KR_THUNDERING_FOCUS": {
+  "cast": [
+   "druid/thundering_cast"
+  ],
+  "cast_sound": "effect/druid/thundering_cast.wav",
+  "caster": [
+   "druid/thundering_focus_g"
+  ],
+  "sound": "effect/druid/kr_thundering_focus_g.wav",
+  "hit": [
+   "druid/thundering_attack_g"
+  ]
+ },
+ "KR_THUNDERING_FOCUS_S": {
+  "caster": [
+   "druid/thundering_focus_y"
+  ],
+  "sound": "effect/druid/kr_thundering_focus_y.wav",
+  "hit": [
+   "druid/thundering_attack_y"
+  ]
+ },
+ "KR_THUNDERING_ORB": {
+  "cast": [
+   "druid/thundering_cast"
+  ],
+  "cast_sound": "effect/druid/thundering_cast.wav",
+  "target": [
+   "druid/thundering_orb_g",
+   "druid/thundering_orb_g_bottom"
+  ],
+  "sound": "effect/druid/kr_thundering_orb_g.wav",
+  "hit": [
+   "druid/thundering_attack_g"
+  ]
+ },
+ "KR_THUNDERING_ORB_S": {
+  "target": [
+   "druid/thundering_orb_y",
+   "druid/thundering_orb_y_bottom"
+  ],
+  "sound": "effect/druid/kr_thundering_orb_y.wav",
+  "hit": [
+   "druid/thundering_attack_y"
+  ]
+ },
+ "KR_THUNDERING_CALL": {
+  "cast": [
+   "druid/thundering_cast"
+  ],
+  "cast_sound": "effect/druid/thundering_cast.wav",
+  "target": [
+   "druid/thundering_call_g_3x3",
+   "druid/thundering_call_g_3x3_bottom"
+  ],
+  "sound": "effect/druid/kr_thundering_call_g.wav",
+  "hit": [
+   "druid/thundering_attack_g"
+  ]
+ },
+ "KR_THUNDERING_CALL_S": {
+  "target": [
+   "druid/thundering_call_y_3x3",
+   "druid/thundering_call_y_3x3_bottom"
+  ],
+  "sound": "effect/druid/kr_thundering_call_y.wav",
+  "hit": [
+   "druid/thundering_attack_y"
+  ]
+ },
+ "KR_EARTH_DRILL": {
+  "target": [
+   "druid/earth_drill",
+   "druid/earth_drill_bottom"
+  ],
+  "sound": "effect/druid/kr_earth_drill.wav"
+ },
+ "KR_EARTH_STAMP": {
+  "target": [
+   "druid/earth_stamp",
+   "druid/earth_stamp_bottom"
+  ],
+  "sound": "effect/druid/kr_earth_stamp.wav"
+ },
+ "KR_NATURE_PROTECTION": {
+  "target": [
+   "druid/nature_protection"
+  ]
+ },
+ "KR_GROUND_BLOOM": {
+  "caster": [
+   "druid/ground_bloom",
+   "druid/ground_bloom_bottom"
+  ],
+  "sound": "effect/druid/kr_ground_bloom.wav"
+ },
+ "SU_BITE": {
+  "target": [
+   "summoner/su_bite"
+  ]
+ },
+ "SU_SCRATCH": {
+  "target": [
+   "summoner/su_scratch"
+  ],
+  "sound": "effect/su_scratch.wav"
+ },
+ "SU_PICKYPECK": {
+  "target": [
+   "summoner/su_pickypeck"
+  ],
+  "sound": "effect/su_pickypeck.wav"
+ },
+ "SU_ARCLOUSEDASH": {
+  "target": [
+   "summoner/su_arclousedash"
+  ]
+ },
+ "SU_SCAROFTAROU": {
+  "target": [
+   "summoner/su_scaroftarou"
+  ],
+  "sound": "effect/su_scaroftarou.wav"
+ },
+ "SU_LUNATICCARROTBEAT": {
+  "target": [
+   "summoner/su_lunaticcarrotbeat",
+   "summoner/su_lunaticcarrotbeat0",
+   "summoner/su_lunaticcarrotbeat1",
+   "summoner/su_lunaticcarrotbeat2"
+  ]
+ },
+ "SU_SV_STEMSPEAR": {
+  "target": [
+   "summoner/su_sv_stemspear"
+  ],
+  "sound": "effect/su_stemspear.wav"
+ },
+ "SU_SV_ROOTTWIST": {
+  "sound": "effect/su_roottwist.wav"
+ },
+ "SU_CN_METEOR": {
+  "target": [
+   "summoner/su_cn_meteor0"
+  ]
+ },
+ "SU_CN_POWDERING": {
+  "sound": "effect/su_cn_powdering.wav"
+ },
+ "SU_HISS": {
+  "caster": [
+   "summoner/su_hiss"
+  ],
+  "sound": "effect/su_hiss.wav"
+ },
+ "SU_POWEROFFLOCK": {
+  "target": [
+   "summoner/su_powerofflock"
+  ],
+  "sound": "effect/su_powerofflock.wav"
+ },
+ "SU_SVG_SPIRIT": {
+  "target": [
+   "summoner/su_svg_spirit",
+   "summoner/su_svg_sprit",
+   "summoner/su_svg_sprit2"
+  ],
+  "sound": "effect/su_svg_spirit.wav"
+ },
+ "SU_NYANGGRASS": {
+  "target": [
+   "summoner/su_nyanggrass"
+  ],
+  "sound": "effect/su_nyanggrass.wav"
+ },
+ "SU_GROOMING": {
+  "caster": [
+   "summoner/su_grooming"
+  ],
+  "sound": "effect/su_grooming.wav"
+ },
+ "SU_PURRING": {
+  "caster": [
+   "summoner/su_grooming"
+  ],
+  "sound": "effect/su_purring.wav"
+ },
+ "SU_CHATTERING": {
+  "caster": [
+   "summoner/su_chattering"
+  ],
+  "sound": "effect/su_chattering.wav"
+ },
+ "SU_MEOWMEOW": {
+  "caster": [
+   "summoner/su_chattering"
+  ],
+  "sound": "effect/su_meowmeow.wav"
+ },
+ "SU_FRESHSHRIMP": {
+  "target": [
+   "summoner/su_freshshrimp"
+  ]
+ },
+ "SU_BUNCHOFSHRIMP": {
+  "caster": [
+   "summoner/su_brunchofshrimp",
+   "summoner/su_bunchofshrimp"
+  ],
+  "sound": "effect/su_brunchofshrimp.wav"
+ },
+ "SU_TUNABELLY": {
+  "target": [
+   "summoner/su_scratch",
+   "summoner/su_tunabelly"
+  ],
+  "sound": "effect/su_tunabelly.wav"
+ },
+ "SU_TUNAPARTY": {
+  "target": [
+   "summoner/su_scratch",
+   "summoner/su_tunabelly"
+  ]
+ },
+ "SU_SHRIMPARTY": {
+  "caster": [
+   "summoner/su_brunchofshrimp",
+   "summoner/su_bunchofshrimp"
+  ],
+  "sound": "effect/su_shrimpparty.wav"
+ }
+}

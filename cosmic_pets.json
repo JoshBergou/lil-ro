@@ -1,0 +1,735 @@
+{
+ "COSMIC_PORING": {
+  "tame": "Cosmic_Unripe_Apple",
+  "egg": "Cosmic_Poring_Egg",
+  "equip": "Backpack",
+  "food": "Apple_Juice",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 50,
+  "capture": 2000,
+  "loyal": {
+   "Luk": 4,
+   "Critical": 2
+  },
+  "echo_of": "PORING"
+ },
+ "COSMIC_DROPS": {
+  "tame": "Cosmic_Orange_Juice",
+  "egg": "Cosmic_Drops_Egg",
+  "equip": "Backpack",
+  "food": "Yellow_Herb",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 40,
+  "capture": 1500,
+  "loyal": {
+   "Hit": 6,
+   "Atk": 6
+  },
+  "echo_of": "DROPS"
+ },
+ "COSMIC_POPORING": {
+  "tame": "Cosmic_Bitter_Herb",
+  "egg": "Cosmic_Poporing_Egg",
+  "equip": "Backpack",
+  "food": "Green_Herb",
+  "fullness": 5,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 1000,
+  "loyal": {
+   "Luk": 4
+  },
+  "echo_of": "POPORING"
+ },
+ "COSMIC_LUNATIC": {
+  "tame": "Cosmic_Rainbow_Carrot",
+  "egg": "Cosmic_Lunatic_Egg",
+  "equip": "Silk_Ribbon",
+  "food": "Carrot_Juice",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 40,
+  "capture": 1500,
+  "loyal": {
+   "Critical": 4,
+   "Atk": 4
+  },
+  "echo_of": "LUNATIC"
+ },
+ "COSMIC_PICKY": {
+  "tame": "Cosmic_Earthworm_The_Dude",
+  "egg": "Cosmic_Picky_Egg",
+  "equip": "Tiny_Egg_Shell",
+  "food": "Red_Herb",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 40,
+  "capture": 2000,
+  "loyal": {
+   "Str": 2,
+   "Atk": 10
+  },
+  "echo_of": "PICKY"
+ },
+ "COSMIC_CHONCHON": {
+  "tame": "Cosmic_Rotten_Fish",
+  "egg": "Cosmic_Chonchon_Egg",
+  "equip": "Monster_Oxygen_Mask",
+  "food": "Pet_Food",
+  "fullness": 6,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 1500,
+  "loyal": {
+   "Agi": 2,
+   "Flee": 4
+  },
+  "echo_of": "CHONCHON"
+ },
+ "COSMIC_STEEL_CHONCHON": {
+  "tame": "Cosmic_Lusty_Iron",
+  "egg": "Cosmic_Steel_Chonchon_Egg",
+  "equip": "Monster_Oxygen_Mask",
+  "food": "Iron_Ore",
+  "fullness": 5,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {
+   "Flee": 12,
+   "Agi": -2
+  },
+  "echo_of": "STEEL_CHONCHON"
+ },
+ "COSMIC_HUNTER_FLY": {
+  "tame": "Cosmic_Monster_Juice",
+  "egg": "Cosmic_Hunter_Fly_Egg",
+  "equip": "Monster_Oxygen_Mask",
+  "food": "Red_Gemstone",
+  "fullness": 5,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 500,
+  "loyal": {
+   "Flee": -10,
+   "Flee2": 4
+  },
+  "echo_of": "HUNTER_FLY"
+ },
+ "COSMIC_SAVAGE_BABE": {
+  "tame": "Cosmic_Sweet_Milk",
+  "egg": "Cosmic_Savage_Bebe_Egg",
+  "equip": "Green_Lace",
+  "food": "Pet_Food",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 40,
+  "capture": 1500,
+  "loyal": {
+   "Vit": 2,
+   "MaxHP": 100
+  },
+  "echo_of": "SAVAGE_BABE"
+ },
+ "COSMIC_DESERT_WOLF_B": {
+  "tame": "Cosmic_Well_Dried_Bone",
+  "egg": "Cosmic_Baby_Desert_Wolf_Egg",
+  "equip": "Transparent_Headgear",
+  "food": "Pet_Food",
+  "fullness": 6,
+  "hungry_delay": 60,
+  "fed": 40,
+  "capture": 1000,
+  "loyal": {
+   "Int": 2,
+   "MaxSP": 100
+  },
+  "echo_of": "DESERT_WOLF_B"
+ },
+ "COSMIC_ROCKER": {
+  "tame": "Cosmic_Singing_Flower",
+  "egg": "Cosmic_Rocker_Egg",
+  "equip": "Rocker_Glasses",
+  "food": "Pet_Food",
+  "fullness": 1,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 1500,
+  "loyal": {
+   "HPrecovRate": 10,
+   "MaxHP": 50
+  },
+  "echo_of": "ROCKER"
+ },
+ "COSMIC_SPORE": {
+  "tame": "Cosmic_Dew_Laden_Moss",
+  "egg": "Cosmic_Spore_Egg",
+  "equip": "Bark_Shorts",
+  "food": "Pet_Food",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 1500,
+  "loyal": {
+   "Hit": 10,
+   "Atk": -4
+  },
+  "echo_of": "SPORE"
+ },
+ "COSMIC_POISON_SPORE": {
+  "tame": "Cosmic_Deadly_Noxious_Herb",
+  "egg": "Cosmic_Poison_Spore_Egg",
+  "equip": "Bark_Shorts",
+  "food": "Pet_Food",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {
+   "Str": 2,
+   "Int": 2
+  },
+  "echo_of": "POISON_SPORE"
+ },
+ "COSMIC_PECOPECO": {
+  "tame": "Cosmic_Fatty_Chubby_Earthworm",
+  "egg": "Cosmic_PecoPeco_Egg",
+  "equip": "Battered_Pot",
+  "food": "Pet_Food",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 1000,
+  "loyal": {
+   "MaxHP": 300,
+   "MaxSP": -20
+  },
+  "echo_of": "PECOPECO"
+ },
+ "COSMIC_SMOKIE": {
+  "tame": "Cosmic_Baked_Yam",
+  "egg": "Cosmic_Smokie_Egg",
+  "equip": "Red_Muffler",
+  "food": "Pet_Food",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 1000,
+  "loyal": {
+   "Agi": 2,
+   "Flee2": 2
+  },
+  "echo_of": "SMOKIE"
+ },
+ "COSMIC_YOYO": {
+  "tame": "Cosmic_Tropical_Banana",
+  "egg": "Cosmic_Yoyo_Egg",
+  "equip": "Monkey_Circlet",
+  "food": "Banana_Juice",
+  "fullness": 5,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {
+   "Critical": 6,
+   "Luk": -2
+  },
+  "echo_of": "YOYO"
+ },
+ "COSMIC_ORK_WARRIOR": {
+  "tame": "Cosmic_Horror_Of_Tribe",
+  "egg": "Cosmic_Orc_Warrior_Egg",
+  "equip": "Wild_Flower",
+  "food": "Pet_Food",
+  "fullness": 5,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 500,
+  "loyal": {
+   "Atk": 20,
+   "Def": -6
+  },
+  "echo_of": "ORK_WARRIOR"
+ },
+ "COSMIC_MUNAK": {
+  "tame": "Cosmic_No_Recipient",
+  "egg": "Cosmic_Munak_Egg",
+  "equip": "Punisher",
+  "food": "Pet_Food",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 500,
+  "loyal": {
+   "Int": 2,
+   "Def": 2
+  },
+  "echo_of": "MUNAK"
+ },
+ "COSMIC_DOKEBI": {
+  "tame": "Cosmic_Old_Broom",
+  "egg": "Cosmic_Dokkaebi_Egg",
+  "equip": "Wig",
+  "food": "Pet_Food",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 500,
+  "loyal": {
+   "MatkRate": 2,
+   "AtkRate": -2
+  },
+  "echo_of": "DOKEBI"
+ },
+ "COSMIC_SOHEE": {
+  "tame": "Cosmic_Silver_Knife_Of_Chaste",
+  "egg": "Cosmic_Sohee_Egg",
+  "equip": "Golden_Bell",
+  "food": "Pet_Food",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 500,
+  "loyal": {
+   "Str": 2,
+   "Dex": 2
+  },
+  "echo_of": "SOHEE"
+ },
+ "COSMIC_ISIS": {
+  "tame": "Cosmic_Armlet_Of_Obedience",
+  "egg": "Cosmic_Isis_Egg",
+  "equip": "Queen's_Hair_Ornament",
+  "food": "Pet_Food",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 500,
+  "loyal": {
+   "MatkRate": -2,
+   "AtkRate": 2
+  },
+  "echo_of": "ISIS"
+ },
+ "COSMIC_PETIT": {
+  "tame": "Cosmic_Shining_Stone",
+  "egg": "Cosmic_Green_Petite_Egg",
+  "equip": "Stellar_Hairpin",
+  "food": "Pet_Food",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 500,
+  "loyal": {
+   "Def": -4,
+   "Mdef": -4,
+   "AspdRate": 2
+  },
+  "echo_of": "PETIT"
+ },
+ "COSMIC_DEVIRUCHI": {
+  "tame": "Cosmic_Contracts_In_Shadow",
+  "egg": "Cosmic_Deviruchi_Egg",
+  "equip": "Pacifier",
+  "food": "Shoot",
+  "fullness": 2,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 500,
+  "loyal": {
+   "MatkRate": 2,
+   "AtkRate": 2,
+   "MaxHPrate": -6,
+   "MaxSPrate": -6
+  },
+  "echo_of": "DEVIRUCHI"
+ },
+ "COSMIC_BAPHOMET_": {
+  "tame": "Cosmic_Book_Of_Devil",
+  "egg": "Cosmic_Bapho_Jr._Egg",
+  "equip": "Skull_Helm",
+  "food": "Honey",
+  "fullness": 2,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 200,
+  "loyal": {
+   "Def": 2,
+   "Mdef": 2
+  },
+  "echo_of": "BAPHOMET_"
+ },
+ "COSMIC_BON_GUN": {
+  "tame": "Cosmic_Heart_Of_Her",
+  "egg": "Cosmic_Bongun_Egg",
+  "equip": "Sword_Of_Grave_Keeper",
+  "food": "Pet_Food",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 30,
+  "capture": 500,
+  "loyal": {
+   "Vit": 2
+  },
+  "echo_of": "BON_GUN"
+ },
+ "COSMIC_ZHERLTHSH": {
+  "tame": "Cosmic_Prohibition_Red_Candle",
+  "egg": "Cosmic_Zherlthsh_Egg",
+  "equip": "",
+  "food": "Immortal_Heart",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 300,
+  "loyal": {},
+  "echo_of": "ZHERLTHSH"
+ },
+ "COSMIC_ALICE": {
+  "tame": "Cosmic_Sway_Apron",
+  "egg": "Cosmic_Alice_Egg",
+  "equip": "",
+  "food": "White_Potion",
+  "fullness": 2,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 800,
+  "loyal": {
+   "Mdef": 2
+  },
+  "echo_of": "ALICE"
+ },
+ "COSMIC_CHUNG_E": {
+  "tame": "Cosmic_Tantanmen",
+  "egg": "Cosmic_Chung_E_Egg",
+  "equip": "",
+  "food": "Bun_",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 50,
+  "capture": 2000,
+  "loyal": {
+   "Def": 2
+  },
+  "echo_of": "CHUNG_E"
+ },
+ "COSMIC_GOBLIN_1": {
+  "tame": "Cosmic_Knife_Goblin_Ring",
+  "egg": "Cosmic_Knife_Goblin_Egg",
+  "equip": "",
+  "food": "Green_Apple",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 50,
+  "capture": 800,
+  "loyal": {},
+  "echo_of": "GOBLIN_1"
+ },
+ "COSMIC_GOBLIN_2": {
+  "tame": "Cosmic_Flail_Goblin_Ring",
+  "egg": "Cosmic_Flail_Goblin_Egg",
+  "equip": "",
+  "food": "Green_Apple",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 50,
+  "capture": 800,
+  "loyal": {},
+  "echo_of": "GOBLIN_2"
+ },
+ "COSMIC_GOBLIN_4": {
+  "tame": "Cosmic_Hammer_Goblin_Ring",
+  "egg": "Cosmic_Hammer_Goblin_Egg",
+  "equip": "",
+  "food": "Green_Apple",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 50,
+  "capture": 800,
+  "loyal": {},
+  "echo_of": "GOBLIN_4"
+ },
+ "COSMIC_DELETER_": {
+  "tame": "Cosmic_Holy_Marble",
+  "egg": "Cosmic_Red_Deleter_Egg",
+  "equip": "",
+  "food": "Whole_Barbecue",
+  "fullness": 4,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 800,
+  "loyal": {},
+  "echo_of": "DELETER_"
+ },
+ "COSMIC_DIABOLIC": {
+  "tame": "Cosmic_Red_Burning_Stone",
+  "egg": "Cosmic_Diabolic_Egg",
+  "equip": "",
+  "food": "Meat_Veg_Skewer",
+  "fullness": 2,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 800,
+  "loyal": {},
+  "echo_of": "DIABOLIC"
+ },
+ "COSMIC_WANDER_MAN": {
+  "tame": "Cosmic_Skull_Of_Vagabond",
+  "egg": "Cosmic_Wanderer_Egg",
+  "equip": "",
+  "food": "Spirit_Liquor",
+  "fullness": 2,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 800,
+  "loyal": {
+   "Agi": 6,
+   "Dex": 2
+  },
+  "echo_of": "WANDER_MAN"
+ },
+ "COSMIC_GOLEM": {
+  "tame": "Cosmic_Magical_Lithography",
+  "egg": "Cosmic_Golem_Egg",
+  "equip": "Windup_Spring",
+  "food": "Mystic_Stone",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {
+   "MaxHP": 200,
+   "Flee": -10
+  },
+  "echo_of": "GOLEM"
+ },
+ "COSMIC_MARIONETTE": {
+  "tame": "Cosmic_Delicious_Shaved_Ice",
+  "egg": "Cosmic_Marionette_Egg",
+  "equip": "Star_Hairband",
+  "food": "Small_Snow_Flower",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 1000,
+  "loyal": {
+   "SPrecovRate": 6
+  },
+  "echo_of": "MARIONETTE"
+ },
+ "COSMIC_MEDUSA": {
+  "tame": "Cosmic_Splendid_Mirror",
+  "egg": "Cosmic_Medusa_Egg",
+  "equip": "Queen's_Coronet",
+  "food": "Apple_Pudding",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 1000,
+  "loyal": {
+   "Vit": 2
+  },
+  "echo_of": "MEDUSA"
+ },
+ "COSMIC_WHISPER": {
+  "tame": "Cosmic_Fit_Pipe",
+  "egg": "Cosmic_Whisper_Egg",
+  "equip": "Spirit_Chain_",
+  "food": "Damp_Darkness",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {
+   "Flee": 14,
+   "Def": -6
+  },
+  "echo_of": "WHISPER"
+ },
+ "COSMIC_GOBLIN_LEADER": {
+  "tame": "Cosmic_Staff_Of_Leader",
+  "egg": "Cosmic_Goblin_Leader_Egg",
+  "equip": "Nice_Badge",
+  "food": "Big_Cell",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 1000,
+  "loyal": {},
+  "echo_of": "GOBLIN_LEADER"
+ },
+ "COSMIC_SUCCUBUS": {
+  "tame": "Cosmic_Boy's_Naivety",
+  "egg": "Cosmic_Succubus_Egg",
+  "equip": "Black_Butterfly_Mask",
+  "food": "Vital_Flower_",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 300,
+  "loyal": {},
+  "echo_of": "SUCCUBUS"
+ },
+ "COSMIC_INCUBUS": {
+  "tame": "Cosmic_Gril's_Naivety",
+  "egg": "Cosmic_Incubus_Egg",
+  "equip": "Ball_Mask",
+  "food": "Vital_Flower",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 300,
+  "loyal": {
+   "MaxSPRate": 6
+  },
+  "echo_of": "INCUBUS"
+ },
+ "COSMIC_NIGHTMARE_TERROR": {
+  "tame": "Cosmic_Hell_Contract",
+  "egg": "Cosmic_Nightmare_Terror_Egg",
+  "equip": "Hell_Horn",
+  "food": "Fresh_Plant",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 300,
+  "loyal": {},
+  "echo_of": "NIGHTMARE_TERROR"
+ },
+ "COSMIC_SHINOBI": {
+  "tame": "Cosmic_Kuloren",
+  "egg": "Cosmic_Shinobi_Egg",
+  "equip": "Wine_On_Sleeve",
+  "food": "Grilled_Rice_Cake",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {
+   "Agi": 4
+  },
+  "echo_of": "SHINOBI"
+ },
+ "COSMIC_MIYABI_NINGYO": {
+  "tame": "Cosmic_Gril_Doll",
+  "egg": "Cosmic_Miyabi_Ningyo_Egg",
+  "equip": "Summer_Fan",
+  "food": "Well_Ripened_Berry",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 15,
+  "capture": 1000,
+  "loyal": {
+   "Int": 2,
+   "Castrate": -6
+  },
+  "echo_of": "MIYABI_NINGYO"
+ },
+ "COSMIC_WICKED_NYMPH": {
+  "tame": "Cosmic_Charming_Lotus",
+  "egg": "Cosmic_Wicked_Nymph_Egg",
+  "equip": "Jade_Trinket",
+  "food": "Morning_Dew",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 15,
+  "capture": 1000,
+  "loyal": {
+   "MaxSP": 60,
+   "SPrecovRate": 10
+  },
+  "echo_of": "WICKED_NYMPH"
+ },
+ "COSMIC_STONE_SHOOTER": {
+  "tame": "Cosmic_Oilpalm_Coconut",
+  "egg": "Cosmic_Stone_Shooter_Egg",
+  "equip": "Apro_Hair",
+  "food": "Plant_Neutrient",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {},
+  "echo_of": "STONE_SHOOTER"
+ },
+ "COSMIC_DULLAHAN": {
+  "tame": "Cosmic_Luxury_Whisky_Bottle",
+  "egg": "Cosmic_Dullahan_Egg",
+  "equip": "Death_Coil",
+  "food": "Sunset_On_The_Rock",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 1000,
+  "loyal": {
+   "CritAtkRate": 10
+  },
+  "echo_of": "DULLAHAN"
+ },
+ "COSMIC_LOLI_RURI": {
+  "tame": "Cosmic_Very_Red_Juice",
+  "egg": "Cosmic_Loli_Ruri_Egg",
+  "equip": "Fashionable_Glasses",
+  "food": "Pumpkin_Pie_",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 15,
+  "capture": 1000,
+  "loyal": {
+   "MaxHPRate": 6
+  },
+  "echo_of": "LOLI_RURI"
+ },
+ "COSMIC_CIVIL_SERVANT": {
+  "tame": "Cosmic_Fan_Of_Wind",
+  "egg": "Cosmic_Civil_Servant_Egg",
+  "equip": "Golden_Earing",
+  "food": "Flavored_Alcohol",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 1000,
+  "loyal": {
+   "MaxSP": 20
+  },
+  "echo_of": "CIVIL_SERVANT"
+ },
+ "COSMIC_LEAF_CAT": {
+  "tame": "Cosmic_Very_Soft_Plant",
+  "egg": "Cosmic_Leaf_Cat_Egg",
+  "equip": "Green_Lucky_Bag",
+  "food": "Fish_With_Blue_Back",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 20,
+  "capture": 1000,
+  "loyal": {},
+  "echo_of": "LEAF_CAT"
+ },
+ "COSMIC_BACSOJIN_": {
+  "tame": "Cosmic_Shiny_Wing_Gown",
+  "egg": "Cosmic_Bacsojin_Egg",
+  "equip": "Round_Hair_Ornament",
+  "food": "Traditional_Cookie",
+  "fullness": 7,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 300,
+  "loyal": {},
+  "echo_of": "BACSOJIN_"
+ },
+ "COSMIC_IMP": {
+  "tame": "Cosmic_Flaming_Ice",
+  "egg": "Cosmic_Imp_Egg",
+  "equip": "Horn_Protector",
+  "food": "Flame_Gemstone",
+  "fullness": 3,
+  "hungry_delay": 60,
+  "fed": 10,
+  "capture": 300,
+  "loyal": {},
+  "echo_of": "IMP"
+ }
+}

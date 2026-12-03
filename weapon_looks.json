@@ -1,0 +1,4 @@
+{
+ "_doc": "Looks of single weapons (owner 2026-11-28: 'give the Mjolnir Axe a distinctive look'): scale = the in-hand model's size against its kind's; storm = the thunder god's hammer, sparks jumping round its head and a cold light on the wielder (WeaponLook).",
+ "Mjolnir": {"scale": 1.0, "storm": [0.62, 0.82, 1.0]}
+}

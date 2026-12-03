@@ -1,0 +1,2381 @@
+{
+"_doc": "tools/pipeline/skill_require.py: rAthena pre-re skill_db Requires (items, HP / zeny, spheres, state, statuses)",
+"skills": {
+"AB_ADORAMUS": {
+"items": [
+[
+"Blue_Gemstone",
+1,
+0
+]
+]
+},
+"AB_ANCILLA": {
+"items": [
+[
+"Blue_Gemstone",
+1,
+0
+]
+]
+},
+"AB_EPICLESIS": {
+"items": [
+[
+"Ansila",
+1,
+0
+],
+[
+"Holy_Water",
+1,
+0
+]
+]
+},
+"AC_MAKINGARROW": {
+"state": "Recover_Weight_Rate"
+},
+"ALL_BUYING_STORE": {
+"items": [
+[
+"Buy_Market_Permit",
+1,
+0
+]
+]
+},
+"ALL_RESURRECTION": {
+"items": [
+[
+"Blue_Gemstone",
+1,
+0
+]
+]
+},
+"AL_HOLYWATER": {
+"state": "Water"
+},
+"AL_INCAGI": {
+"hp": 15
+},
+"AL_WARP": {
+"items": [
+[
+"Blue_Gemstone",
+1,
+0
+]
+]
+},
+"AM_ACIDTERROR": {
+"items": [
+[
+"Acid_Bottle",
+1,
+0
+]
+]
+},
+"AM_BERSERKPITCHER": {
+"items": [
+[
+"Berserk_Potion",
+2,
+0
+]
+]
+},
+"AM_CALLHOMUN": {
+"items": [
+[
+"Germination_Breed",
+1,
+0
+]
+]
+},
+"AM_CANNIBALIZE": {
+"items": [
+[
+"MenEater_Plant_Bottle",
+1,
+0
+]
+]
+},
+"AM_CP_ARMOR": {
+"items": [
+[
+"Coating_Bottle",
+1,
+0
+]
+]
+},
+"AM_CP_HELM": {
+"items": [
+[
+"Coating_Bottle",
+1,
+0
+]
+]
+},
+"AM_CP_SHIELD": {
+"items": [
+[
+"Coating_Bottle",
+1,
+0
+]
+]
+},
+"AM_CP_WEAPON": {
+"items": [
+[
+"Coating_Bottle",
+1,
+0
+]
+]
+},
+"AM_DEMONSTRATION": {
+"items": [
+[
+"Fire_Bottle",
+1,
+0
+]
+]
+},
+"AM_PHARMACY": {
+"items": [
+[
+"Medicine_Bowl",
+1,
+0
+]
+]
+},
+"AM_POTIONPITCHER": {
+"items": [
+[
+"Red_Potion",
+1,
+0
+],
+[
+"Orange_Potion",
+1,
+0
+],
+[
+"Yellow_Potion",
+1,
+0
+],
+[
+"White_Potion",
+1,
+0
+],
+[
+"Blue_Potion",
+1,
+0
+],
+[
+"Fruit_Of_Mastela",
+1,
+0
+],
+[
+"Royal_Jelly",
+1,
+0
+],
+[
+"Seed_Of_Yggdrasil",
+1,
+0
+],
+[
+"Yggdrasilberry",
+1,
+0
+],
+[
+"Berserk_Potion",
+1,
+0
+]
+]
+},
+"AM_SPHEREMINE": {
+"items": [
+[
+"Mini_Bottle",
+1,
+0
+]
+]
+},
+"AM_TWILIGHT1": {
+"items": [
+[
+"Medicine_Bowl",
+200,
+0
+]
+]
+},
+"AM_TWILIGHT2": {
+"items": [
+[
+"Medicine_Bowl",
+200,
+0
+]
+]
+},
+"AM_TWILIGHT3": {
+"items": [
+[
+"Medicine_Bowl",
+200,
+0
+]
+]
+},
+"ASC_EDP": {
+"items": [
+[
+"Poison_Bottle",
+1,
+0
+]
+]
+},
+"AS_GRIMTOOTH": {
+"status": [
+"Hiding"
+]
+},
+"AS_SPLASHER": {
+"items": [
+[
+"Red_Gemstone",
+1,
+0
+]
+]
+},
+"AS_VENOMDUST": {
+"items": [
+[
+"Red_Gemstone",
+1,
+0
+]
+]
+},
+"CH_CHAINCRUSH": {
+"spheres": 2
+},
+"CH_PALMSTRIKE": {
+"status": [
+"Explosionspirits"
+]
+},
+"CH_TIGERFIST": {
+"spheres": 1
+},
+"CR_ACIDDEMONSTRATION": {
+"items": [
+[
+"Fire_Bottle",
+1,
+0
+],
+[
+"Acid_Bottle",
+1,
+0
+]
+]
+},
+"CR_AUTOGUARD": {
+"state": "Shield"
+},
+"CR_CULTIVATION": {
+"items": [
+[
+"Mushroom_Spore",
+1,
+0
+],
+[
+"Stem",
+1,
+0
+]
+]
+},
+"CR_DEFENDER": {
+"state": "Shield"
+},
+"CR_FULLPROTECTION": {
+"items": [
+[
+"Coating_Bottle",
+1,
+0
+]
+]
+},
+"CR_GRANDCROSS": {
+"hp_rate": 20
+},
+"CR_REFLECTSHIELD": {
+"state": "Shield"
+},
+"CR_SHIELDBOOMERANG": {
+"state": "Shield"
+},
+"CR_SHIELDCHARGE": {
+"state": "Shield"
+},
+"CR_SHRINK": {
+"state": "Shield"
+},
+"CR_SLIMPITCHER": {
+"items": [
+[
+"Red_Slim_Potion",
+1,
+0
+],
+[
+"Red_Slim_Potion",
+1,
+0
+],
+[
+"Red_Slim_Potion",
+1,
+0
+],
+[
+"Red_Slim_Potion",
+1,
+0
+],
+[
+"Red_Slim_Potion",
+1,
+0
+],
+[
+"Yellow_Slim_Potion",
+1,
+0
+],
+[
+"Yellow_Slim_Potion",
+1,
+0
+],
+[
+"Yellow_Slim_Potion",
+1,
+0
+],
+[
+"Yellow_Slim_Potion",
+1,
+0
+],
+[
+"White_Slim_Potion",
+1,
+0
+]
+]
+},
+"GC_ANTIDOTE": {
+"items": [
+[
+"Guillotine_Antidote",
+1,
+0
+]
+]
+},
+"GC_COUNTERSLASH": {
+"status": [
+"Weaponblock_On"
+]
+},
+"GC_CROSSIMPACT": {
+"state": "Move_Enable"
+},
+"GC_CROSSRIPPERSLASHER": {
+"status": [
+"Rollingcutter"
+]
+},
+"GC_HALLUCINATIONWALK": {
+"hp_rate": 10
+},
+"GC_POISONSMOKE": {
+"status": [
+"Poisoningweapon"
+]
+},
+"GC_VENOMPRESSURE": {
+"status": [
+"Poisoningweapon"
+]
+},
+"GC_WEAPONCRUSH": {
+"status": [
+"Weaponblock_On"
+]
+},
+"GN_BLOOD_SUCKER": {
+"items": [
+[
+"Bloodsuck_Plant_Seed",
+1,
+0
+]
+]
+},
+"GN_CARTBOOST": {
+"state": "Cart"
+},
+"GN_CARTCANNON": {
+"state": "Cart"
+},
+"GN_CART_TORNADO": {
+"state": "Cart"
+},
+"GN_CRAZYWEED": {
+"items": [
+[
+"Seed_Of_Horny_Plant",
+1,
+0
+]
+]
+},
+"GN_DEMONIC_FIRE": {
+"items": [
+[
+"Fire_Bottle",
+1,
+0
+]
+]
+},
+"GN_FIRE_EXPANSION": {
+"items": [
+[
+"Oil_Bottle",
+1,
+1
+],
+[
+"Explosive_Powder",
+1,
+2
+],
+[
+"Smoke_Powder",
+1,
+3
+],
+[
+"Tear_Gas",
+1,
+4
+],
+[
+"Acid_Bottle",
+1,
+5
+]
+]
+},
+"GN_HELLS_PLANT": {
+"items": [
+[
+"MenEater_Plant_Bottle",
+1,
+0
+]
+]
+},
+"GN_ILLUSIONDOPING": {
+"items": [
+[
+"Alchol",
+1,
+0
+]
+]
+},
+"GN_MANDRAGORA": {
+"items": [
+[
+"Mandragora_Flowerpot",
+1,
+0
+]
+]
+},
+"GN_SPORE_EXPLOSION": {
+"items": [
+[
+"Bomb_Mushroom_Spore",
+1,
+0
+]
+]
+},
+"GN_THORNS_TRAP": {
+"items": [
+[
+"Seed_Of_Horny_Plant",
+1,
+0
+]
+]
+},
+"GN_WALLOFTHORN": {
+"items": [
+[
+"Seed_Of_Horny_Plant",
+1,
+0
+]
+]
+},
+"GS_ADJUSTMENT": {
+"spheres": 2
+},
+"GS_BULLSEYE": {
+"spheres": 1
+},
+"GS_CRACKER": {
+"spheres": 1
+},
+"GS_FLING": {
+"spheres": 5
+},
+"GS_GLITTERING": {
+"zeny": 1
+},
+"GS_INCREASING": {
+"spheres": 4
+},
+"GS_MADNESSCANCEL": {
+"spheres": 4
+},
+"GS_MAGICALBULLET": {
+"spheres": 1
+},
+"GS_TRIPLEACTION": {
+"spheres": 1
+},
+"HLIF_HEAL": {
+"items": [
+[
+"Red_Slim_Potion",
+1,
+0
+]
+]
+},
+"HP_BASILICA": {
+"items": [
+[
+"Yellow_Gemstone",
+1,
+0
+],
+[
+"Red_Gemstone",
+1,
+0
+],
+[
+"Blue_Gemstone",
+1,
+0
+],
+[
+"Holy_Water",
+1,
+0
+]
+]
+},
+"HT_ANKLESNARE": {
+"items": [
+[
+"Booby_Trap",
+1,
+0
+]
+]
+},
+"HT_BLASTMINE": {
+"items": [
+[
+"Booby_Trap",
+1,
+0
+]
+]
+},
+"HT_BLITZBEAT": {
+"state": "Falcon"
+},
+"HT_CLAYMORETRAP": {
+"items": [
+[
+"Booby_Trap",
+2,
+0
+]
+]
+},
+"HT_DETECTING": {
+"state": "Falcon"
+},
+"HT_FLASHER": {
+"items": [
+[
+"Booby_Trap",
+1,
+0
+]
+]
+},
+"HT_FREEZINGTRAP": {
+"items": [
+[
+"Booby_Trap",
+1,
+0
+]
+]
+},
+"HT_LANDMINE": {
+"items": [
+[
+"Booby_Trap",
+1,
+0
+]
+]
+},
+"HT_SANDMAN": {
+"items": [
+[
+"Booby_Trap",
+1,
+0
+]
+]
+},
+"HT_SHOCKWAVE": {
+"items": [
+[
+"Booby_Trap",
+2,
+0
+]
+]
+},
+"HT_SKIDTRAP": {
+"items": [
+[
+"Booby_Trap",
+1,
+0
+]
+]
+},
+"HT_SPRINGTRAP": {
+"state": "Falcon"
+},
+"HT_TALKIEBOX": {
+"items": [
+[
+"Booby_Trap",
+1,
+0
+]
+]
+},
+"HW_GANBANTEIN": {
+"items": [
+[
+"Yellow_Gemstone",
+1,
+0
+],
+[
+"Blue_Gemstone",
+1,
+0
+]
+]
+},
+"HW_GRAVITATION": {
+"items": [
+[
+"Blue_Gemstone",
+1,
+0
+]
+]
+},
+"KG_KAGEMUSYA": {
+"items": [
+[
+"Ancient_Grudge",
+1,
+0
+]
+]
+},
+"KG_KYOMU": {
+"items": [
+[
+"Shadow_Orb",
+1,
+0
+]
+]
+},
+"KN_BRANDISHSPEAR": {
+"state": "Riding"
+},
+"KO_BAKURETSU": {
+"items": [
+[
+"Explosive_Kunai",
+1,
+0
+]
+]
+},
+"KO_DOHU_KOUKAI": {
+"items": [
+[
+"Charm_Earth",
+1,
+0
+]
+]
+},
+"KO_HYOUHU_HUBUKI": {
+"items": [
+[
+"Charm_Ice",
+1,
+0
+]
+]
+},
+"KO_KAHU_ENTEN": {
+"items": [
+[
+"Charm_Fire",
+1,
+0
+]
+]
+},
+"KO_KAZEHU_SEIRAN": {
+"items": [
+[
+"Charm_Wind",
+1,
+0
+]
+]
+},
+"KO_MAKIBISHI": {
+"items": [
+[
+"Makibishi",
+3,
+1
+],
+[
+"Makibishi",
+4,
+2
+],
+[
+"Makibishi",
+5,
+3
+],
+[
+"Makibishi",
+6,
+4
+],
+[
+"Makibishi",
+7,
+5
+]
+]
+},
+"KO_MUCHANAGE": {
+"zeny": [
+10000,
+20000,
+30000,
+40000,
+50000,
+60000,
+70000,
+80000,
+90000,
+100000
+]
+},
+"LG_EARTHDRIVE": {
+"state": "Shield"
+},
+"LG_PIETY": {
+"items": [
+[
+"Holy_Water",
+2,
+0
+]
+]
+},
+"LG_RAYOFGENESIS": {
+"hp_rate": [
+-3,
+-3,
+-6,
+-6,
+-9,
+-9,
+-12,
+-12,
+-15,
+-15
+]
+},
+"LG_REFLECTDAMAGE": {
+"state": "Shield"
+},
+"LG_SHIELDPRESS": {
+"state": "Shield"
+},
+"LG_SHIELDSPELL": {
+"state": "Shield"
+},
+"MC_CARTDECORATE": {
+"state": "Cart"
+},
+"MC_CARTREVOLUTION": {
+"state": "Cart"
+},
+"MC_CHANGECART": {
+"state": "Cart"
+},
+"MC_MAMMONITE": {
+"zeny": [
+100,
+200,
+300,
+400,
+500,
+600,
+700,
+800,
+900,
+1000
+]
+},
+"MC_VENDING": {
+"state": "Cart"
+},
+"MER_INCAGI": {
+"hp": 15
+},
+"MG_SAFETYWALL": {
+"items": [
+[
+"Blue_Gemstone",
+1,
+0
+]
+]
+},
+"MG_STONECURSE": {
+"items": [
+[
+"Red_Gemstone",
+1,
+0
+]
+]
+},
+"MH_CBC": {
+"spheres": 1
+},
+"MH_EQC": {
+"spheres": 2
+},
+"MH_MIDNIGHT_FRENZY": {
+"spheres": 2
+},
+"MH_SILVERVEIN_RUSH": {
+"spheres": 1
+},
+"MH_SONIC_CRAW": {
+"spheres": 1
+},
+"MH_TINDER_BREAKER": {
+"spheres": 1
+},
+"ML_DEFENDER": {
+"state": "Shield"
+},
+"MO_BALKYOUNG": {
+"hp": 10
+},
+"MO_BLADESTOP": {
+"spheres": 1
+},
+"MO_BODYRELOCATION": {
+"spheres": 1
+},
+"MO_COMBOFINISH": {
+"spheres": 1
+},
+"MO_EXPLOSIONSPIRITS": {
+"spheres": 5
+},
+"MO_EXTREMITYFIST": {
+"spheres": 5,
+"status": [
+"Explosionspirits"
+]
+},
+"MO_FINGEROFFENSIVE": {
+"spheres": [
+1,
+2,
+3,
+4,
+5
+]
+},
+"MO_INVESTIGATE": {
+"spheres": 1
+},
+"MO_KITRANSLATION": {
+"spheres": 1
+},
+"MO_STEELBODY": {
+"spheres": 5
+},
+"MS_MAGNUM": {
+"hp": [
+20,
+20,
+19,
+19,
+18,
+18,
+17,
+17,
+16,
+16
+]
+},
+"NC_ACCELERATION": {
+"equipment": [
+"Accelerator"
+],
+"items": [
+[
+"Magic_Gear_Fuel",
+1,
+0
+]
+]
+},
+"NC_ANALYZE": {
+"items": [
+[
+"Magic_Gear_Fuel",
+1,
+0
+]
+]
+},
+"NC_ARMSCANNON": {
+"items": [
+[
+"Magic_Gear_Fuel",
+1,
+0
+]
+]
+},
+"NC_AXETORNADO": {
+"hp": [
+20,
+40,
+60,
+80,
+100
+]
+},
+"NC_B_SIDESLIDE": {
+"items": [
+[
+"Magic_Gear_Fuel",
+1,
+0
+]
+]
+},
+"NC_COLDSLOWER": {
+"items": [
+[
+"Magic_Gear_Fuel",
+1,
+0
+],
+[
+"Liquid_Condensed_Bullet",
+1,
+0
+]
+]
+},
+"NC_DISJOINT": {
+"items": [
+[
+"Monkey_Wrench",
+1,
+0
+]
+]
+},
+"NC_EMERGENCYCOOL": {
+"equipment": [
+"Cooling_Device",
+"High_Quality_Cooler",
+"Special_Cooler"
+],
+"items": [
+[
+"Magic_Gear_Fuel",
+1,
+0
+]
+]
+},
+"NC_FLAMELAUNCHER": {
+"items": [
+[
+"Flame_Thrower",
+0,
+0
+],
+[
+"Magic_Gear_Fuel",
+1,
+0
+]
+]
+},
+"NC_F_SIDESLIDE": {
+"items": [
+[
+"Magic_Gear_Fuel",
+1,
+0
+]
+]
+},
+"NC_HOVERING": {
+"equipment": [
+"Hovering_Booster"
+],
+"items": [
+[
+"Magic_Gear_Fuel",
+1,
+0
+]
+]
+},
+"NC_MAGICDECOY": {
+"items": [
+[
+"Portable_Furnace",
+0,
+0
+],
+[
+"Oridecon_Hammer",
+0,
+0
+],
+[
+"Iron",
+2,
+0
+],
+[
+"Brigan",
+1,
+0
+]
+]
+},
+"NC_MAGNETICFIELD": {
+"equipment": [
+"Mag_Field_Generator"
+],
+"items": [
+[
+"Magic_Gear_Fuel",
+2,
+0
+]
+]
+},
+"NC_NEUTRALBARRIER": {
+"equipment": [
+"Barrier_Builder"
+],
+"items": [
+[
+"Magic_Gear_Fuel",
+1,
+0
+]
+]
+},
+"NC_PILEBUNKER": {
+"equipment": [
+"Pilebuncker"
+]
+},
+"NC_REPAIR": {
+"items": [
+[
+"RepairA",
+1,
+0
+],
+[
+"RepairA",
+1,
+0
+],
+[
+"RepairB",
+1,
+0
+],
+[
+"RepairB",
+1,
+0
+],
+[
+"RepairC",
+1,
+0
+],
+[
+"Repair_Kit",
+0,
+0
+]
+]
+},
+"NC_SELFDESTRUCTION": {
+"equipment": [
+"Suicidal_Device"
+],
+"items": [
+[
+"Magic_Gear_Fuel",
+3,
+0
+]
+]
+},
+"NC_SHAPESHIFT": {
+"equipment": [
+"Shape_Shifter"
+],
+"items": [
+[
+"Scarlet_Pts",
+3,
+1
+],
+[
+"Lime_Green_Pts",
+3,
+2
+],
+[
+"Yellow_Wish_Pts",
+3,
+3
+],
+[
+"Indigo_Pts",
+3,
+4
+],
+[
+"Magic_Gear_Fuel",
+2,
+0
+]
+]
+},
+"NC_SILVERSNIPER": {
+"items": [
+[
+"Portable_Furnace",
+0,
+0
+],
+[
+"Oridecon_Hammer",
+0,
+0
+],
+[
+"Iron",
+1,
+0
+],
+[
+"Steel",
+2,
+0
+]
+]
+},
+"NC_STEALTHFIELD": {
+"equipment": [
+"Camouflage_Generator"
+],
+"items": [
+[
+"Magic_Gear_Fuel",
+2,
+0
+]
+]
+},
+"NC_VULCANARM": {
+"items": [
+[
+"Vulcan_Bullet",
+1,
+0
+]
+]
+},
+"NJ_BAKUENRYU": {
+"items": [
+[
+"Flame_Stone",
+1,
+0
+]
+]
+},
+"NJ_BUNSINJYUTSU": {
+"items": [
+[
+"Shadow_Orb",
+1,
+0
+]
+]
+},
+"NJ_HYOUSYOURAKU": {
+"items": [
+[
+"Ice_Stone",
+1,
+0
+]
+]
+},
+"NJ_KAENSIN": {
+"items": [
+[
+"Flame_Stone",
+1,
+0
+]
+]
+},
+"NJ_KAMAITACHI": {
+"items": [
+[
+"Wind_Stone",
+1,
+0
+]
+]
+},
+"NJ_KIRIKAGE": {
+"status": [
+"Hiding"
+]
+},
+"NJ_NEN": {
+"hp_rate": -5
+},
+"NJ_RAIGEKISAI": {
+"items": [
+[
+"Wind_Stone",
+1,
+0
+]
+]
+},
+"NJ_SHADOWJUMP": {
+"status": [
+"Hiding"
+]
+},
+"NJ_SUITON": {
+"items": [
+[
+"Ice_Stone",
+1,
+0
+]
+]
+},
+"NJ_ZENYNAGE": {
+"zeny": [
+500,
+1000,
+1500,
+2000,
+2500,
+3000,
+3500,
+4000,
+4500,
+5000
+]
+},
+"PA_SHIELDCHAIN": {
+"state": "Shield"
+},
+"PF_SPIDERWEB": {
+"items": [
+[
+"Spiderweb",
+1,
+0
+]
+]
+},
+"PR_ASPERSIO": {
+"items": [
+[
+"Holy_Water",
+1,
+0
+]
+]
+},
+"PR_MAGNUS": {
+"items": [
+[
+"Blue_Gemstone",
+1,
+0
+]
+]
+},
+"PR_SANCTUARY": {
+"items": [
+[
+"Blue_Gemstone",
+1,
+0
+]
+]
+},
+"RA_CLUSTERBOMB": {
+"items": [
+[
+"Special_Alloy_Trap",
+1,
+0
+]
+]
+},
+"RA_COBALTTRAP": {
+"items": [
+[
+"Special_Alloy_Trap",
+1,
+0
+],
+[
+"Indigo_Pts",
+1,
+0
+]
+]
+},
+"RA_ELECTRICSHOCKER": {
+"items": [
+[
+"Special_Alloy_Trap",
+1,
+0
+]
+]
+},
+"RA_FIRINGTRAP": {
+"items": [
+[
+"Special_Alloy_Trap",
+1,
+0
+]
+]
+},
+"RA_ICEBOUNDTRAP": {
+"items": [
+[
+"Special_Alloy_Trap",
+1,
+0
+]
+]
+},
+"RA_MAGENTATRAP": {
+"items": [
+[
+"Special_Alloy_Trap",
+1,
+0
+],
+[
+"Scarlet_Pts",
+1,
+0
+]
+]
+},
+"RA_MAIZETRAP": {
+"items": [
+[
+"Special_Alloy_Trap",
+1,
+0
+],
+[
+"Lime_Green_Pts",
+1,
+0
+]
+]
+},
+"RA_VERDURETRAP": {
+"items": [
+[
+"Special_Alloy_Trap",
+1,
+0
+],
+[
+"Yellow_Wish_Pts",
+1,
+0
+]
+]
+},
+"RA_WUGDASH": {
+"state": "Move_Enable"
+},
+"RA_WUGMASTERY": {
+"items": [
+[
+"Wolf's_Flute",
+0,
+0
+]
+]
+},
+"RG_GRAFFITI": {
+"items": [
+[
+"Red_Gemstone",
+1,
+0
+]
+]
+},
+"RG_RAID": {
+"status": [
+"Hiding"
+]
+},
+"RL_B_TRAP": {
+"items": [
+[
+"Special_Alloy_Trap",
+1,
+0
+]
+],
+"spheres": 1
+},
+"RL_C_MARKER": {
+"spheres": 1
+},
+"RL_E_CHAIN": {
+"spheres": 1
+},
+"RL_FALLEN_ANGEL": {
+"spheres": 1
+},
+"RL_FLICKER": {
+"spheres": 1
+},
+"RL_HAMMER_OF_GOD": {
+"spheres": -1
+},
+"RL_HEAT_BARREL": {
+"spheres": -1
+},
+"RL_P_ALTER": {
+"equipment": [
+"Silver_Bullet"
+],
+"spheres": -1
+},
+"RL_QD_SHOT": {
+"status": [
+"Qd_Shot_Ready"
+]
+},
+"RL_RICHS_COIN": {
+"zeny": 100
+},
+"SA_ABRACADABRA": {
+"items": [
+[
+"Yellow_Gemstone",
+2,
+0
+]
+]
+},
+"SA_DELUGE": {
+"items": [
+[
+"Yellow_Gemstone",
+1,
+0
+]
+]
+},
+"SA_DISPELL": {
+"items": [
+[
+"Yellow_Gemstone",
+1,
+0
+]
+]
+},
+"SA_ELEMENTFIRE": {
+"items": [
+[
+"Elemental_Fire",
+1,
+0
+]
+]
+},
+"SA_ELEMENTGROUND": {
+"items": [
+[
+"Elemental_Earth",
+1,
+0
+]
+]
+},
+"SA_ELEMENTWATER": {
+"items": [
+[
+"Elemental_Water",
+1,
+0
+]
+]
+},
+"SA_ELEMENTWIND": {
+"items": [
+[
+"Elemental_Wind",
+1,
+0
+]
+]
+},
+"SA_FLAMELAUNCHER": {
+"items": [
+[
+"Boody_Red",
+1,
+0
+]
+]
+},
+"SA_FROSTWEAPON": {
+"items": [
+[
+"Crystal_Blue",
+1,
+0
+]
+]
+},
+"SA_LANDPROTECTOR": {
+"items": [
+[
+"Blue_Gemstone",
+1,
+0
+],
+[
+"Yellow_Gemstone",
+1,
+0
+]
+]
+},
+"SA_LIGHTNINGLOADER": {
+"items": [
+[
+"Wind_Of_Verdure",
+1,
+0
+]
+]
+},
+"SA_SEISMICWEAPON": {
+"items": [
+[
+"Yellow_Live",
+1,
+0
+]
+]
+},
+"SA_VIOLENTGALE": {
+"items": [
+[
+"Yellow_Gemstone",
+1,
+0
+]
+]
+},
+"SA_VOLCANO": {
+"items": [
+[
+"Yellow_Gemstone",
+1,
+0
+]
+]
+},
+"SC_BLOODYLUST": {
+"items": [
+[
+"Paint_Brush",
+0,
+0
+],
+[
+"Surface_Paint",
+2,
+0
+]
+]
+},
+"SC_BODYPAINT": {
+"items": [
+[
+"Paint_Brush",
+0,
+0
+],
+[
+"Surface_Paint",
+1,
+0
+]
+]
+},
+"SC_CHAOSPANIC": {
+"items": [
+[
+"Paint_Brush",
+0,
+0
+],
+[
+"Surface_Paint",
+2,
+0
+]
+]
+},
+"SC_DIMENSIONDOOR": {
+"items": [
+[
+"Paint_Brush",
+0,
+0
+],
+[
+"Surface_Paint",
+1,
+0
+]
+]
+},
+"SC_ENERVATION": {
+"items": [
+[
+"Face_Paint",
+1,
+0
+],
+[
+"Makeover_Brush",
+0,
+0
+]
+]
+},
+"SC_ESCAPE": {
+"items": [
+[
+"Special_Alloy_Trap",
+1,
+0
+]
+]
+},
+"SC_FEINTBOMB": {
+"items": [
+[
+"Paint_Brush",
+0,
+0
+],
+[
+"Surface_Paint",
+1,
+0
+]
+]
+},
+"SC_GROOMY": {
+"items": [
+[
+"Face_Paint",
+1,
+0
+],
+[
+"Makeover_Brush",
+0,
+0
+]
+]
+},
+"SC_IGNORANCE": {
+"items": [
+[
+"Face_Paint",
+1,
+0
+],
+[
+"Makeover_Brush",
+0,
+0
+]
+]
+},
+"SC_LAZINESS": {
+"items": [
+[
+"Face_Paint",
+1,
+0
+],
+[
+"Makeover_Brush",
+0,
+0
+]
+]
+},
+"SC_MAELSTROM": {
+"items": [
+[
+"Paint_Brush",
+0,
+0
+],
+[
+"Surface_Paint",
+2,
+0
+]
+]
+},
+"SC_MANHOLE": {
+"items": [
+[
+"Paint_Brush",
+0,
+0
+],
+[
+"Surface_Paint",
+1,
+0
+]
+]
+},
+"SC_UNLUCKY": {
+"items": [
+[
+"Face_Paint",
+1,
+0
+],
+[
+"Makeover_Brush",
+0,
+0
+]
+]
+},
+"SC_WEAKNESS": {
+"items": [
+[
+"Face_Paint",
+1,
+0
+],
+[
+"Makeover_Brush",
+0,
+0
+]
+]
+},
+"SM_MAGNUM": {
+"hp": [
+20,
+20,
+19,
+19,
+18,
+18,
+17,
+17,
+16,
+16
+]
+},
+"SN_FALCONASSAULT": {
+"state": "Falcon"
+},
+"SO_ARRULLO": {
+"items": [
+[
+"Yellow_Gemstone",
+1,
+0
+]
+]
+},
+"SO_CLOUD_KILL": {
+"items": [
+[
+"Red_Gemstone",
+2,
+0
+]
+]
+},
+"SO_EARTH_INSIGNIA": {
+"items": [
+[
+"Lime_Green_Pts",
+1,
+1
+],
+[
+"Lime_Green_Pts",
+2,
+2
+],
+[
+"Lime_Green_Pts",
+3,
+3
+]
+]
+},
+"SO_ELEMENTAL_SHIELD": {
+"items": [
+[
+"Blue_Gemstone",
+1,
+0
+]
+]
+},
+"SO_FIRE_INSIGNIA": {
+"items": [
+[
+"Scarlet_Pts",
+1,
+1
+],
+[
+"Scarlet_Pts",
+2,
+2
+],
+[
+"Scarlet_Pts",
+3,
+3
+]
+]
+},
+"SO_SUMMON_AGNI": {
+"items": [
+[
+"Boody_Red",
+3,
+1
+],
+[
+"Boody_Red",
+6,
+2
+],
+[
+"Flame_Heart",
+1,
+3
+]
+]
+},
+"SO_SUMMON_AQUA": {
+"items": [
+[
+"Crystal_Blue",
+3,
+1
+],
+[
+"Crystal_Blue",
+6,
+2
+],
+[
+"Mistic_Frozen",
+1,
+3
+]
+]
+},
+"SO_SUMMON_TERA": {
+"items": [
+[
+"Yellow_Live",
+3,
+1
+],
+[
+"Yellow_Live",
+6,
+2
+],
+[
+"Great_Nature",
+1,
+3
+]
+]
+},
+"SO_SUMMON_VENTUS": {
+"items": [
+[
+"Wind_Of_Verdure",
+3,
+1
+],
+[
+"Wind_Of_Verdure",
+6,
+2
+],
+[
+"Rough_Wind",
+1,
+3
+]
+]
+},
+"SO_WATER_INSIGNIA": {
+"items": [
+[
+"Indigo_Pts",
+1,
+1
+],
+[
+"Indigo_Pts",
+2,
+2
+],
+[
+"Indigo_Pts",
+3,
+3
+]
+]
+},
+"SO_WIND_INSIGNIA": {
+"items": [
+[
+"Yellow_Wish_Pts",
+1,
+1
+],
+[
+"Yellow_Wish_Pts",
+2,
+2
+],
+[
+"Yellow_Wish_Pts",
+3,
+3
+]
+]
+},
+"SR_CRESCENTELBOW": {
+"spheres": 2
+},
+"SR_CURSEDCIRCLE": {
+"hp_rate": [
+-1,
+-2,
+-3,
+-4,
+-5
+]
+},
+"SR_FALLENEMPIRE": {
+"spheres": [
+2,
+2,
+2,
+2,
+2,
+1,
+1,
+1,
+1,
+1
+]
+},
+"SR_FLASHCOMBO": {
+"spheres": [
+5,
+5,
+4,
+4,
+3
+]
+},
+"SR_GATEOFHELL": {
+"spheres": 2
+},
+"SR_GENTLETOUCH_CHANGE": {
+"hp_rate": [
+-2,
+-4,
+-6,
+-8,
+-10
+],
+"spheres": 1
+},
+"SR_GENTLETOUCH_CURE": {
+"spheres": 1
+},
+"SR_GENTLETOUCH_ENERGYGAIN": {
+"hp_rate": [
+-1,
+-2,
+-3,
+-4,
+-5
+]
+},
+"SR_GENTLETOUCH_REVITALIZE": {
+"spheres": 1
+},
+"SR_HELLGATE": {
+"spheres": 5
+},
+"SR_HOWLINGOFLION": {
+"spheres": [
+1,
+2,
+3,
+4,
+5
+]
+},
+"SR_KNUCKLEARROW": {
+"spheres": [
+1,
+1,
+1,
+1,
+1
+]
+},
+"SR_LIGHTNINGWALK": {
+"hp_rate": [
+-5,
+-4,
+-3,
+-2,
+-1
+]
+},
+"SR_POWERVELOCITY": {
+"spheres": 5
+},
+"SR_RAMPAGEBLASTER": {
+"spheres": 5,
+"status": [
+"Explosionspirits"
+]
+},
+"SR_RIDEINLIGHTNING": {
+"spheres": [
+1,
+2,
+3,
+4,
+5
+]
+},
+"SR_TIGERCANNON": {
+"spheres": 2,
+"status": [
+"Explosionspirits"
+]
+},
+"TF_PICKSTONE": {
+"state": "Recover_Weight_Rate"
+},
+"TF_THROWSTONE": {
+"items": [
+[
+"Stone",
+1,
+0
+]
+]
+},
+"TK_RUN": {
+"state": "Move_Enable"
+},
+"WE_MALE": {
+"hp_rate": -10
+},
+"WL_COMET": {
+"items": [
+[
+"Red_Gemstone",
+2,
+0
+]
+]
+},
+"WL_SIENNAEXECRATE": {
+"items": [
+[
+"Red_Gemstone",
+2,
+0
+]
+]
+},
+"WM_DEADHILLHERE": {
+"items": [
+[
+"Heartbroken_Tears",
+1,
+0
+]
+]
+},
+"WM_FRIGG_SONG": {
+"items": [
+[
+"Heartbroken_Tears",
+1,
+0
+]
+]
+},
+"WM_GREAT_ECHO": {
+"items": [
+[
+"Protect_Neck_Candy",
+1,
+0
+]
+]
+},
+"WM_POEMOFNETHERWORLD": {
+"items": [
+[
+"Protect_Neck_Candy",
+1,
+0
+]
+]
+},
+"WS_CARTBOOST": {
+"state": "Cart"
+},
+"WS_CARTTERMINATION": {
+"status": [
+"Cartboost"
+],
+"zeny": [
+600,
+700,
+800,
+900,
+1000,
+1100,
+1200,
+1300,
+1400,
+1500
+]
+},
+"WS_OVERTHRUSTMAX": {
+"zeny": [
+3000,
+3500,
+4000,
+4500,
+5000
+]
+},
+"WS_SYSTEMCREATE": {
+"items": [
+[
+"MenEater_Plant_Bottle",
+1,
+0
+]
+]
+},
+"WZ_FIREPILLAR": {
+"items": [
+[
+"Blue_Gemstone",
+1,
+6
+],
+[
+"Blue_Gemstone",
+1,
+7
+],
+[
+"Blue_Gemstone",
+1,
+8
+],
+[
+"Blue_Gemstone",
+1,
+9
+],
+[
+"Blue_Gemstone",
+1,
+10
+]
+]
+},
+"WZ_SIGHTRASHER": {
+"status": [
+"Sight"
+]
+},
+"WZ_WATERBALL": {
+"state": "Water"
+}
+}
+}

@@ -1,0 +1,5678 @@
+{
+"27000": {
+"suffix": true,
+"word": "of Sorrow"
+},
+"27001": {
+"suffix": true,
+"word": "of Hatred"
+},
+"27002": {
+"suffix": true,
+"word": "of Frustration"
+},
+"27003": {
+"suffix": true,
+"word": "of Chill"
+},
+"27004": {
+"suffix": true,
+"word": "of Wrath"
+},
+"27005": {
+"suffix": true,
+"word": "of Madness"
+},
+"27006": {
+"suffix": true,
+"word": "of Despair"
+},
+"27007": {
+"suffix": true,
+"word": "of Laugh"
+},
+"27008": {
+"suffix": false,
+"word": "Rogue"
+},
+"27009": {
+"suffix": false,
+"word": "Evil God"
+},
+"27010": {
+"suffix": false,
+"word": "Knight"
+},
+"27011": {
+"suffix": false,
+"word": "Knight's"
+},
+"27012": {
+"suffix": false,
+"word": "Active Protection"
+},
+"27013": {
+"suffix": false,
+"word": "Vulcan"
+},
+"27014": {
+"suffix": false,
+"word": "Mirage"
+},
+"27015": {
+"suffix": false,
+"word": "Restore"
+},
+"27016": {
+"suffix": false,
+"word": "All Scan"
+},
+"27017": {
+"suffix": false,
+"word": "Temporary"
+},
+"27018": {
+"suffix": false,
+"word": "Overclock"
+},
+"27019": {
+"suffix": false,
+"word": "Debug"
+},
+"27020": {
+"suffix": false,
+"word": "System Error"
+},
+"27021": {
+"suffix": false,
+"word": "Brick King"
+},
+"27022": {
+"suffix": true,
+"word": "of Blaze Barrier"
+},
+"27023": {
+"suffix": false,
+"word": "Milk Master"
+},
+"27024": {
+"suffix": false,
+"word": "Rabbit"
+},
+"27025": {
+"suffix": false,
+"word": "Noble"
+},
+"27026": {
+"suffix": false,
+"word": "Blazing"
+},
+"27027": {
+"suffix": false,
+"word": "Flaming"
+},
+"27028": {
+"suffix": false,
+"word": "Searing"
+},
+"27029": {
+"suffix": false,
+"word": "Flame Eater"
+},
+"27030": {
+"suffix": false,
+"word": "Firebug"
+},
+"27031": {
+"suffix": false,
+"word": "Extensive"
+},
+"27032": {
+"suffix": false,
+"word": "Astral"
+},
+"27033": {
+"suffix": false,
+"word": "Madman's"
+},
+"27034": {
+"suffix": false,
+"word": "Gust"
+},
+"27035": {
+"suffix": false,
+"word": "Twisted"
+},
+"27036": {
+"suffix": false,
+"word": "Sharp"
+},
+"27037": {
+"suffix": false,
+"word": "Queen Bird"
+},
+"27038": {
+"suffix": false,
+"word": "Spike"
+},
+"27039": {
+"suffix": true,
+"word": "of Big Runaway"
+},
+"27040": {
+"suffix": false,
+"word": "Brinicle"
+},
+"27041": {
+"suffix": false,
+"word": "High Tension"
+},
+"27042": {
+"suffix": true,
+"word": "of Interrupt"
+},
+"27043": {
+"suffix": true,
+"word": "of Mudd Candy"
+},
+"27044": {
+"suffix": true,
+"word": "of Mudd Sherbet"
+},
+"27045": {
+"suffix": true,
+"word": "of Soul Gathering"
+},
+"27050": {
+"suffix": false,
+"word": "Dual Mirage"
+},
+"27051": {
+"suffix": false,
+"word": "Dual Spiritual"
+},
+"27052": {
+"suffix": false,
+"word": "Dual Whale"
+},
+"27053": {
+"suffix": false,
+"word": "Dual Jungle"
+},
+"27054": {
+"suffix": false,
+"word": "Dual Genie"
+},
+"27055": {
+"suffix": true,
+"word": "of Sorcerer"
+},
+"27056": {
+"suffix": true,
+"word": "of Sura"
+},
+"27057": {
+"suffix": true,
+"word": "of Minstrel"
+},
+"27058": {
+"suffix": true,
+"word": "of Guillotine Cross"
+},
+"27059": {
+"suffix": true,
+"word": "of Arc Bishop"
+},
+"27060": {
+"suffix": true,
+"word": "of Ranger"
+},
+"27061": {
+"suffix": true,
+"word": "of Mechanic"
+},
+"27062": {
+"suffix": true,
+"word": "of Warlock"
+},
+"27063": {
+"suffix": true,
+"word": "of Rune Knight"
+},
+"27064": {
+"suffix": true,
+"word": "of Royal guard"
+},
+"27065": {
+"suffix": true,
+"word": "of Geneticist"
+},
+"27066": {
+"suffix": true,
+"word": "of Shadow Chaser"
+},
+"27067": {
+"suffix": true,
+"word": "of Wanderer"
+},
+"27068": {
+"suffix": false,
+"word": "Venom Pressure"
+},
+"27069": {
+"suffix": false,
+"word": "Judex"
+},
+"27070": {
+"suffix": false,
+"word": "Comet"
+},
+"27071": {
+"suffix": false,
+"word": "Cluster"
+},
+"27072": {
+"suffix": false,
+"word": "Magma"
+},
+"27073": {
+"suffix": false,
+"word": "Ignition"
+},
+"27074": {
+"suffix": false,
+"word": "Drive"
+},
+"27075": {
+"suffix": false,
+"word": "Crazy"
+},
+"27076": {
+"suffix": false,
+"word": "Cloud Kill"
+},
+"27077": {
+"suffix": false,
+"word": "Lion's"
+},
+"27078": {
+"suffix": false,
+"word": "Triangle"
+},
+"27079": {
+"suffix": false,
+"word": "Reverberation"
+},
+"27080": {
+"suffix": false,
+"word": "Vibration"
+},
+"27081": {
+"suffix": false,
+"word": "Moonlight"
+},
+"27082": {
+"suffix": false,
+"word": "Foxtail"
+},
+"27083": {
+"suffix": true,
+"word": "of Growth"
+},
+"27084": {
+"suffix": false,
+"word": "Creepy"
+},
+"27085": {
+"suffix": false,
+"word": "Delicate"
+},
+"27086": {
+"suffix": false,
+"word": "Shooter"
+},
+"27087": {
+"suffix": false,
+"word": "Truth"
+},
+"27088": {
+"suffix": true,
+"word": "of Agitation"
+},
+"27089": {
+"suffix": false,
+"word": "System Boost"
+},
+"27090": {
+"suffix": true,
+"word": "of Mad Wizard"
+},
+"27091": {
+"suffix": true,
+"word": "of Mad Warrior"
+},
+"27092": {
+"suffix": false,
+"word": "Overclocking"
+},
+"27093": {
+"suffix": true,
+"word": "of Sniper"
+},
+"27094": {
+"suffix": true,
+"word": "of physical"
+},
+"27095": {
+"suffix": true,
+"word": "of Mad Biscuit"
+},
+"27096": {
+"suffix": true,
+"word": "of Expert"
+},
+"27097": {
+"suffix": true,
+"word": "of Angelman"
+},
+"27098": {
+"suffix": false,
+"word": "Punisher's"
+},
+"27099": {
+"suffix": false,
+"word": "Judge's"
+},
+"27100": {
+"suffix": true,
+"word": "of Clap"
+},
+"27101": {
+"suffix": false,
+"word": "Sorcery"
+},
+"27102": {
+"suffix": false,
+"word": "Fire Immune"
+},
+"27103": {
+"suffix": false,
+"word": "Vigor"
+},
+"27104": {
+"suffix": false,
+"word": "Compassion"
+},
+"27105": {
+"suffix": false,
+"word": "Sorrow"
+},
+"27106": {
+"suffix": false,
+"word": "Musician's"
+},
+"27107": {
+"suffix": false,
+"word": "Dancing"
+},
+"27108": {
+"suffix": false,
+"word": "Singing"
+},
+"27109": {
+"suffix": true,
+"word": "of Jitterbug"
+},
+"27110": {
+"suffix": false,
+"word": "Quick"
+},
+"27111": {
+"suffix": false,
+"word": "Refreshing"
+},
+"27112": {
+"suffix": false,
+"word": "Sturdy"
+},
+"27113": {
+"suffix": false,
+"word": "Frozen"
+},
+"27114": {
+"suffix": false,
+"word": "Solid"
+},
+"27115": {
+"suffix": false,
+"word": "Wise"
+},
+"27116": {
+"suffix": false,
+"word": "Dual Critical"
+},
+"27117": {
+"suffix": false,
+"word": "Reduce"
+},
+"27118": {
+"suffix": true,
+"word": "of Pierce"
+},
+"27119": {
+"suffix": true,
+"word": "of Turtle Shell"
+},
+"27120": {
+"suffix": false,
+"word": "Recovery"
+},
+"27121": {
+"suffix": false,
+"word": "Serrasalmus"
+},
+"27122": {
+"suffix": false,
+"word": "Tidal wave"
+},
+"27123": {
+"suffix": false,
+"word": "Insect Collector's"
+},
+"27124": {
+"suffix": false,
+"word": "Hunter's"
+},
+"27125": {
+"suffix": false,
+"word": "Aqua Benedict"
+},
+"27126": {
+"suffix": false,
+"word": "Python"
+},
+"27127": {
+"suffix": true,
+"word": "of Abyss"
+},
+"27128": {
+"suffix": false,
+"word": "Ancient Blood"
+},
+"27129": {
+"suffix": false,
+"word": "Hundred"
+},
+"27130": {
+"suffix": false,
+"word": "Expansion"
+},
+"27131": {
+"suffix": false,
+"word": "Arrow Storm"
+},
+"27132": {
+"suffix": false,
+"word": "Cannon"
+},
+"27133": {
+"suffix": false,
+"word": "Rolling"
+},
+"27134": {
+"suffix": false,
+"word": "Adoramus"
+},
+"27135": {
+"suffix": false,
+"word": "Over Brand"
+},
+"27136": {
+"suffix": false,
+"word": "Diamond Dust"
+},
+"27137": {
+"suffix": false,
+"word": "Rainstorm"
+},
+"27138": {
+"suffix": false,
+"word": "Tornado"
+},
+"27139": {
+"suffix": false,
+"word": "Bomb"
+},
+"27140": {
+"suffix": true,
+"word": "of heaven and earth"
+},
+"27141": {
+"suffix": false,
+"word": "Volcanic"
+},
+"27142": {
+"suffix": false,
+"word": "Assault"
+},
+"27143": {
+"suffix": true,
+"word": "of Death Valley"
+},
+"27144": {
+"suffix": false,
+"word": "Elemental"
+},
+"27145": {
+"suffix": true,
+"word": "of Deep Impact"
+},
+"27146": {
+"suffix": false,
+"word": "Cutie"
+},
+"27147": {
+"suffix": false,
+"word": "Intensive"
+},
+"27148": {
+"suffix": false,
+"word": "Deft"
+},
+"27149": {
+"suffix": false,
+"word": "Sniper"
+},
+"27150": {
+"suffix": true,
+"word": "of High Level"
+},
+"27151": {
+"suffix": true,
+"word": "of Freezing"
+},
+"27152": {
+"suffix": false,
+"word": "Prompt"
+},
+"27157": {
+"suffix": true,
+"word": "of Aqua Wood"
+},
+"27158": {
+"suffix": true,
+"word": "of Windiness"
+},
+"27159": {
+"suffix": false,
+"word": "Demon Hunter's"
+},
+"27160": {
+"suffix": false,
+"word": "Dodge"
+},
+"27161": {
+"suffix": false,
+"word": "Land Blast"
+},
+"27162": {
+"suffix": false,
+"word": "Soul Steal"
+},
+"27163": {
+"suffix": true,
+"word": "of Abranchia"
+},
+"27164": {
+"suffix": false,
+"word": "Koya"
+},
+"27165": {
+"suffix": true,
+"word": "of Albion"
+},
+"27166": {
+"suffix": false,
+"word": "Prio"
+},
+"27167": {
+"suffix": false,
+"word": "Glacial"
+},
+"27168": {
+"suffix": true,
+"word": "of Padre"
+},
+"27169": {
+"suffix": false,
+"word": "Infantry"
+},
+"27170": {
+"suffix": true,
+"word": "of Dust"
+},
+"27171": {
+"suffix": true,
+"word": "of Sunset"
+},
+"27172": {
+"suffix": false,
+"word": "Sharp Sword"
+},
+"27173": {
+"suffix": false,
+"word": "Dusty"
+},
+"27174": {
+"suffix": false,
+"word": "Sunset"
+},
+"27175": {
+"suffix": false,
+"word": "Small Hunter"
+},
+"27176": {
+"suffix": true,
+"word": "of Dirty"
+},
+"27177": {
+"suffix": true,
+"word": "of Marsh"
+},
+"27178": {
+"suffix": true,
+"word": "of Zero Guard"
+},
+"27179": {
+"suffix": true,
+"word": "of Wild Fang"
+},
+"27180": {
+"suffix": false,
+"word": "Power Brake"
+},
+"27181": {
+"suffix": false,
+"word": "Bane Band"
+},
+"27182": {
+"suffix": false,
+"word": "Hammer Shooter"
+},
+"27183": {
+"suffix": false,
+"word": "Onslaught"
+},
+"27184": {
+"suffix": false,
+"word": "Salvation"
+},
+"27185": {
+"suffix": false,
+"word": "Funnel"
+},
+"27186": {
+"suffix": true,
+"word": "of Bluff"
+},
+"27187": {
+"suffix": true,
+"word": "of frame"
+},
+"27188": {
+"suffix": false,
+"word": "Trigger Happy"
+},
+"27189": {
+"suffix": false,
+"word": "Speedster"
+},
+"27190": {
+"suffix": true,
+"word": "of Ice Barrier"
+},
+"27191": {
+"suffix": true,
+"word": "of Mist Guard"
+},
+"27192": {
+"suffix": false,
+"word": "Force of Mind"
+},
+"27194": {
+"suffix": false,
+"word": "Magic Boost"
+},
+"27195": {
+"suffix": false,
+"word": "Power Boost"
+},
+"27196": {
+"suffix": false,
+"word": "Heine"
+},
+"27197": {
+"suffix": false,
+"word": "Lugenburg"
+},
+"27198": {
+"suffix": false,
+"word": "Wigner"
+},
+"27199": {
+"suffix": false,
+"word": "Nerius"
+},
+"27200": {
+"suffix": false,
+"word": "Nihil"
+},
+"27201": {
+"suffix": false,
+"word": "Agnes"
+},
+"27202": {
+"suffix": false,
+"word": "Jurgen"
+},
+"27203": {
+"suffix": false,
+"word": "Spica"
+},
+"27209": {
+"suffix": false,
+"word": "Half Scaraba"
+},
+"27210": {
+"suffix": false,
+"word": "Half Penetration"
+},
+"27211": {
+"suffix": false,
+"word": "Half Scythelike"
+},
+"27212": {
+"suffix": false,
+"word": "Half Reflect"
+},
+"27213": {
+"suffix": true,
+"word": "of Half Bragi"
+},
+"27214": {
+"suffix": true,
+"word": "of Half Magic Protection"
+},
+"27215": {
+"suffix": true,
+"word": "of Half Infiltration"
+},
+"27216": {
+"suffix": true,
+"word": "of Half Hydrochloric Acid"
+},
+"27217": {
+"suffix": true,
+"word": "of Half Gentleman"
+},
+"27218": {
+"suffix": true,
+"word": "of Half Grand Cross"
+},
+"27219": {
+"suffix": true,
+"word": "of Half Fortune"
+},
+"27220": {
+"suffix": false,
+"word": "Half Sword Master"
+},
+"27221": {
+"suffix": false,
+"word": "Half Educe"
+},
+"27222": {
+"suffix": false,
+"word": "Half Fear"
+},
+"27223": {
+"suffix": true,
+"word": "of Adventurer"
+},
+"27224": {
+"suffix": true,
+"word": "of Half Devilish"
+},
+"27225": {
+"suffix": false,
+"word": "Half Sage"
+},
+"27226": {
+"suffix": true,
+"word": "of Will"
+},
+"27227": {
+"suffix": true,
+"word": "of Tough"
+},
+"27228": {
+"suffix": true,
+"word": "of Trinity"
+},
+"27229": {
+"suffix": false,
+"word": "Pretty"
+},
+"27230": {
+"suffix": false,
+"word": "Pure"
+},
+"27231": {
+"suffix": false,
+"word": "Honey"
+},
+"27232": {
+"suffix": false,
+"word": "Sugar"
+},
+"27233": {
+"suffix": false,
+"word": "Wake"
+},
+"27234": {
+"suffix": false,
+"word": "Silky"
+},
+"27235": {
+"suffix": false,
+"word": "Gust"
+},
+"27236": {
+"suffix": false,
+"word": "Blaze"
+},
+"27237": {
+"suffix": false,
+"word": "Transformation"
+},
+"27238": {
+"suffix": false,
+"word": "Unpetrified"
+},
+"27239": {
+"suffix": true,
+"word": "of Wind Barrier"
+},
+"27240": {
+"suffix": false,
+"word": "Habitation"
+},
+"27241": {
+"suffix": false,
+"word": "Jet"
+},
+"27242": {
+"suffix": true,
+"word": "of Elder"
+},
+"27243": {
+"suffix": true,
+"word": "of Soldier"
+},
+"27244": {
+"suffix": false,
+"word": "Sing"
+},
+"27245": {
+"suffix": false,
+"word": "Perform"
+},
+"27246": {
+"suffix": false,
+"word": "Fort"
+},
+"27247": {
+"suffix": false,
+"word": "Fortissimo"
+},
+"27248": {
+"suffix": false,
+"word": "Phantom"
+},
+"27249": {
+"suffix": false,
+"word": "Airi"
+},
+"27250": {
+"suffix": false,
+"word": "Anemos"
+},
+"27251": {
+"suffix": false,
+"word": "Gangster"
+},
+"27252": {
+"suffix": false,
+"word": "Bully"
+},
+"27253": {
+"suffix": false,
+"word": "Shoplifter"
+},
+"27254": {
+"suffix": false,
+"word": "Faymont"
+},
+"27255": {
+"suffix": false,
+"word": "Ordre"
+},
+"27256": {
+"suffix": false,
+"word": "Haase"
+},
+"27257": {
+"suffix": false,
+"word": "Akuma"
+},
+"27258": {
+"suffix": false,
+"word": "Ifodes"
+},
+"27259": {
+"suffix": false,
+"word": "Licheniyes"
+},
+"27260": {
+"suffix": false,
+"word": "Odoric"
+},
+"27261": {
+"suffix": false,
+"word": "Ju"
+},
+"27262": {
+"suffix": false,
+"word": "Dwigh"
+},
+"27263": {
+"suffix": false,
+"word": "Kanavian"
+},
+"27264": {
+"suffix": true,
+"word": "of Evil Shadow"
+},
+"27265": {
+"suffix": false,
+"word": "Evil Fanatic"
+},
+"27286": {
+"suffix": false,
+"word": "Romping"
+},
+"27287": {
+"suffix": true,
+"word": "of Liniment"
+},
+"27288": {
+"suffix": true,
+"word": "of Worker"
+},
+"27289": {
+"suffix": false,
+"word": "Proper"
+},
+"27290": {
+"suffix": true,
+"word": "of Obsidian"
+},
+"27291": {
+"suffix": false,
+"word": "Full Charging"
+},
+"27292": {
+"suffix": true,
+"word": "of Stalagtic"
+},
+"27293": {
+"suffix": false,
+"word": "Circular"
+},
+"27294": {
+"suffix": true,
+"word": "of Big Stone"
+},
+"27295": {
+"suffix": true,
+"word": "of Stone Shooter"
+},
+"27296": {
+"suffix": true,
+"word": "of Wootan Shooter"
+},
+"27297": {
+"suffix": false,
+"word": "Wootan Fist"
+},
+"27298": {
+"suffix": true,
+"word": "of Big Shield"
+},
+"27301": {
+"suffix": true,
+"word": "of Berserk"
+},
+"27304": {
+"suffix": false,
+"word": "Healthy"
+},
+"27305": {
+"suffix": false,
+"word": "Hell Inferno"
+},
+"27306": {
+"suffix": false,
+"word": "Fire Dance"
+},
+"27307": {
+"suffix": false,
+"word": "Heavy Trip"
+},
+"27308": {
+"suffix": false,
+"word": "Sacred"
+},
+"27309": {
+"suffix": true,
+"word": "of Holy Power"
+},
+"27310": {
+"suffix": true,
+"word": "of Immortal"
+},
+"27311": {
+"suffix": false,
+"word": "Heavy Knuckle"
+},
+"27312": {
+"suffix": false,
+"word": "Evil Piercing"
+},
+"27313": {
+"suffix": false,
+"word": "Power Fist"
+},
+"27314": {
+"suffix": false,
+"word": "Animal Hunter"
+},
+"27315": {
+"suffix": false,
+"word": "Animal Magic Hunter"
+},
+"27316": {
+"suffix": false,
+"word": "Anti Poison"
+},
+"27317": {
+"suffix": false,
+"word": "Natural Piercing"
+},
+"27318": {
+"suffix": true,
+"word": "of Tiger Power"
+},
+"27319": {
+"suffix": false,
+"word": "Poison Break"
+},
+"27320": {
+"suffix": false,
+"word": "Enhanced Fire"
+},
+"27321": {
+"suffix": true,
+"word": "of Demon"
+},
+"27322": {
+"suffix": false,
+"word": "Dominator's"
+},
+"27323": {
+"suffix": false,
+"word": "Coordinator's"
+},
+"27324": {
+"suffix": false,
+"word": "Brinarnea"
+},
+"27325": {
+"suffix": false,
+"word": "Muspelheim"
+},
+"27326": {
+"suffix": false,
+"word": "Destructive"
+},
+"27327": {
+"suffix": false,
+"word": "Reaper Ankou"
+},
+"27328": {
+"suffix": false,
+"word": "Corrupted Life's"
+},
+"27329": {
+"suffix": true,
+"word": "of Schmidt"
+},
+"27330": {
+"suffix": false,
+"word": "Kronecker's"
+},
+"27331": {
+"suffix": true,
+"word": "of Granz Heine"
+},
+"27332": {
+"suffix": false,
+"word": "Skia's"
+},
+"27333": {
+"suffix": true,
+"word": "of Shiny Nerius"
+},
+"27334": {
+"suffix": true,
+"word": "of Chaotic"
+},
+"27335": {
+"suffix": true,
+"word": "of Black Guard"
+},
+"27336": {
+"suffix": true,
+"word": "of Viper"
+},
+"27337": {
+"suffix": false,
+"word": "Hunting Breeze"
+},
+"27338": {
+"suffix": true,
+"word": "of Double Power"
+},
+"27339": {
+"suffix": false,
+"word": "Ghost"
+},
+"27340": {
+"suffix": true,
+"word": "of Angry Killer"
+},
+"27341": {
+"suffix": true,
+"word": "of Water Shell"
+},
+"27342": {
+"suffix": false,
+"word": "Metal Ground"
+},
+"27343": {
+"suffix": false,
+"word": "Holy Spell"
+},
+"27346": {
+"suffix": true,
+"word": "of Howling"
+},
+"27347": {
+"suffix": false,
+"word": "Crack"
+},
+"27348": {
+"suffix": false,
+"word": "No wear"
+},
+"27349": {
+"suffix": true,
+"word": "of Flame Barrier"
+},
+"27350": {
+"suffix": true,
+"word": "of Dragon Spirit"
+},
+"27351": {
+"suffix": true,
+"word": "of Dragon Heart"
+},
+"27352": {
+"suffix": false,
+"word": "Slumber"
+},
+"27353": {
+"suffix": true,
+"word": "of Demonic Barrier"
+},
+"27354": {
+"suffix": true,
+"word": "of Deprave"
+},
+"27355": {
+"suffix": false,
+"word": "Depraved"
+},
+"27356": {
+"suffix": true,
+"word": "of Frozen Guard"
+},
+"27357": {
+"suffix": true,
+"word": "of Dirty Glove"
+},
+"27358": {
+"suffix": false,
+"word": "Breaking"
+},
+"27359": {
+"suffix": false,
+"word": "Cold Magic"
+},
+"27360": {
+"suffix": false,
+"word": "Fire Magic"
+},
+"27361": {
+"suffix": false,
+"word": "Heavy Blade"
+},
+"27362": {
+"suffix": true,
+"word": "of Queen Spider"
+},
+"27363": {
+"suffix": false,
+"word": "Doom"
+},
+"27381": {
+"suffix": true,
+"word": "of Fallen Angel"
+},
+"27382": {
+"suffix": true,
+"word": "of Creep"
+},
+"27383": {
+"suffix": true,
+"word": "of Relax"
+},
+"27384": {
+"suffix": false,
+"word": "Magical Knightage"
+},
+"27385": {
+"suffix": false,
+"word": "Magical Knightage"
+},
+"27386": {
+"suffix": false,
+"word": "Exorcist's"
+},
+"27387": {
+"suffix": false,
+"word": "Undead Slayer's"
+},
+"27388": {
+"suffix": false,
+"word": "Strong Recovery"
+},
+"27393": {
+"suffix": false,
+"word": "Kathryn's"
+},
+"27394": {
+"suffix": true,
+"word": "of Vituos Wigner"
+},
+"27395": {
+"suffix": false,
+"word": "Isaac's"
+},
+"27396": {
+"suffix": true,
+"word": "of Bright Wigner"
+},
+"29230": {
+"suffix": false,
+"word": "Tainy Ale"
+},
+"29363": {
+"suffix": false,
+"word": "Burning Fire"
+},
+"300001": {
+"suffix": false,
+"word": "High Invenom"
+},
+"300002": {
+"suffix": false,
+"word": "Body Armor"
+},
+"300003": {
+"suffix": true,
+"word": "of Wild Dogs"
+},
+"300004": {
+"suffix": true,
+"word": "of Iron Walls"
+},
+"300005": {
+"suffix": true,
+"word": "of High Walkers"
+},
+"300006": {
+"suffix": true,
+"word": "of Psychic"
+},
+"300007": {
+"suffix": false,
+"word": "Solid Brake"
+},
+"300008": {
+"suffix": false,
+"word": "Holly Twinkle"
+},
+"300009": {
+"suffix": false,
+"word": "Ghost Magical"
+},
+"300010": {
+"suffix": false,
+"word": "Wind Magical"
+},
+"300011": {
+"suffix": false,
+"word": "St Magical"
+},
+"300012": {
+"suffix": true,
+"word": "ObScreed"
+},
+"300013": {
+"suffix": false,
+"word": "Regin Lake"
+},
+"300014": {
+"suffix": false,
+"word": "Ingrid"
+},
+"300015": {
+"suffix": false,
+"word": "Remedy Low Level"
+},
+"300016": {
+"suffix": true,
+"word": "of Treasure"
+},
+"300017": {
+"suffix": false,
+"word": "High Halloween"
+},
+"300018": {
+"suffix": false,
+"word": "High Dam"
+},
+"300019": {
+"suffix": false,
+"word": "Dragon Slayer"
+},
+"300020": {
+"suffix": true,
+"word": "of the Poacher"
+},
+"300021": {
+"suffix": false,
+"word": "Dragon Killer"
+},
+"300076": {
+"suffix": true,
+"word": "of Royal Guard"
+},
+"300077": {
+"suffix": true,
+"word": "of Mechanic"
+},
+"300078": {
+"suffix": false,
+"word": "Mad Dance"
+},
+"300079": {
+"suffix": false,
+"word": "Middle Dry"
+},
+"300080": {
+"suffix": false,
+"word": "Dry"
+},
+"300081": {
+"suffix": true,
+"word": "of Magician"
+},
+"300082": {
+"suffix": false,
+"word": "Piercing"
+},
+"300083": {
+"suffix": true,
+"word": "of Ninja"
+},
+"300084": {
+"suffix": true,
+"word": "of Holy"
+},
+"300085": {
+"suffix": true,
+"word": "of Taekwon"
+},
+"300086": {
+"suffix": false,
+"word": "Heavy Attack"
+},
+"300087": {
+"suffix": true,
+"word": "of Shadow Cat"
+},
+"300088": {
+"suffix": false,
+"word": "Crossflower"
+},
+"300089": {
+"suffix": true,
+"word": "of Assault"
+},
+"300090": {
+"suffix": true,
+"word": "of Land Power"
+},
+"300091": {
+"suffix": true,
+"word": "of Gunman"
+},
+"300092": {
+"suffix": true,
+"word": "of Merchant"
+},
+"300093": {
+"suffix": true,
+"word": "of Acolite"
+},
+"300094": {
+"suffix": false,
+"word": "Mad Lethal"
+},
+"300095": {
+"suffix": true,
+"word": "of Keen"
+},
+"300096": {
+"suffix": false,
+"word": "Harmony"
+},
+"300097": {
+"suffix": true,
+"word": "of Thief"
+},
+"300098": {
+"suffix": false,
+"word": "Ninja"
+},
+"300099": {
+"suffix": true,
+"word": "of Minor Guard"
+},
+"300100": {
+"suffix": true,
+"word": "of Major Guard"
+},
+"300101": {
+"suffix": true,
+"word": "of Rune Knight"
+},
+"300102": {
+"suffix": true,
+"word": "of Genetic"
+},
+"300103": {
+"suffix": false,
+"word": "Mermaid"
+},
+"300104": {
+"suffix": true,
+"word": "of Sorcerer"
+},
+"300105": {
+"suffix": true,
+"word": "of Warlock"
+},
+"300106": {
+"suffix": false,
+"word": "Fire Magical"
+},
+"300107": {
+"suffix": false,
+"word": "Fruit"
+},
+"300108": {
+"suffix": true,
+"word": "of Shadow Chaser"
+},
+"300109": {
+"suffix": true,
+"word": "of Guillotine Cross"
+},
+"300110": {
+"suffix": true,
+"word": "of Kagerou"
+},
+"300111": {
+"suffix": true,
+"word": "of Oboro"
+},
+"300112": {
+"suffix": true,
+"word": "of Soul Reaper"
+},
+"300113": {
+"suffix": true,
+"word": "of Talent"
+},
+"300114": {
+"suffix": false,
+"word": "Immortal Magical"
+},
+"300115": {
+"suffix": true,
+"word": "of Arcbishop"
+},
+"300116": {
+"suffix": true,
+"word": "of Sura"
+},
+"300117": {
+"suffix": true,
+"word": "of Ranger"
+},
+"300118": {
+"suffix": true,
+"word": "of Star Master"
+},
+"300119": {
+"suffix": true,
+"word": "of Rebellion"
+},
+"300120": {
+"suffix": true,
+"word": "Shoal's"
+},
+"300121": {
+"suffix": true,
+"word": "Purified Water's"
+},
+"300122": {
+"suffix": false,
+"word": "Saint"
+},
+"300123": {
+"suffix": false,
+"word": "Formless'"
+},
+"300124": {
+"suffix": false,
+"word": "Water Magical"
+},
+"300125": {
+"suffix": true,
+"word": "of Summoner"
+},
+"300127": {
+"suffix": false,
+"word": "Wolf's"
+},
+"300128": {
+"suffix": true,
+"word": "of Wolf Lugenburg"
+},
+"300129": {
+"suffix": false,
+"word": "Poe's"
+},
+"300130": {
+"suffix": true,
+"word": "of Richard"
+},
+"300140": {
+"suffix": false,
+"word": "Enhanced Thunder"
+},
+"300141": {
+"suffix": false,
+"word": "Mermaid"
+},
+"300142": {
+"suffix": false,
+"word": "Submarine"
+},
+"300143": {
+"suffix": true,
+"word": "of Anti-Insect"
+},
+"300144": {
+"suffix": false,
+"word": "Stabbing"
+},
+"300145": {
+"suffix": true,
+"word": "of Abyss Witch"
+},
+"300146": {
+"suffix": false,
+"word": "Fatal Fish"
+},
+"300147": {
+"suffix": false,
+"word": "Seabed"
+},
+"300148": {
+"suffix": false,
+"word": "Deep-Sea"
+},
+"300149": {
+"suffix": true,
+"word": "of Fish Killer"
+},
+"300150": {
+"suffix": true,
+"word": "of Sword Expert"
+},
+"300151": {
+"suffix": false,
+"word": "Sea Nightmare"
+},
+"300170": {
+"suffix": false,
+"word": "Rotten"
+},
+"300171": {
+"suffix": false,
+"word": "Digger"
+},
+"300172": {
+"suffix": false,
+"word": "Melting"
+},
+"300173": {
+"suffix": false,
+"word": "Annoying"
+},
+"300174": {
+"suffix": false,
+"word": "Denied"
+},
+"300175": {
+"suffix": false,
+"word": "Unknown"
+},
+"300176": {
+"suffix": true,
+"word": "of Undefine"
+},
+"300177": {
+"suffix": false,
+"word": "Arhi"
+},
+"300178": {
+"suffix": false,
+"word": "Anemos"
+},
+"300179": {
+"suffix": false,
+"word": "Shoplifter"
+},
+"300180": {
+"suffix": false,
+"word": "Gangster"
+},
+"300181": {
+"suffix": false,
+"word": "Bully"
+},
+"300182": {
+"suffix": false,
+"word": "Faymont"
+},
+"300183": {
+"suffix": false,
+"word": "Ordre"
+},
+"300184": {
+"suffix": false,
+"word": "Hase"
+},
+"300185": {
+"suffix": false,
+"word": "Akuma"
+},
+"300186": {
+"suffix": false,
+"word": "Ifodes"
+},
+"300187": {
+"suffix": false,
+"word": "Odoric"
+},
+"300188": {
+"suffix": false,
+"word": "Lycheniyes"
+},
+"300189": {
+"suffix": false,
+"word": "Ju"
+},
+"300190": {
+"suffix": false,
+"word": "Kanavian"
+},
+"300191": {
+"suffix": false,
+"word": "Dwigh"
+},
+"300192": {
+"suffix": false,
+"word": "Pisar"
+},
+"300193": {
+"suffix": false,
+"word": "Bobeta"
+},
+"300195": {
+"suffix": false,
+"word": "Half Pie"
+},
+"300201": {
+"suffix": true,
+"word": "of Wicked Queen Spider"
+},
+"300203": {
+"suffix": true,
+"word": "of Low Howling"
+},
+"300209": {
+"suffix": false,
+"word": "Mild Punishment"
+},
+"300211": {
+"suffix": false,
+"word": "Magic Ground"
+},
+"300212": {
+"suffix": false,
+"word": "Anti Darkness"
+},
+"300213": {
+"suffix": false,
+"word": "Devil Catch"
+},
+"300214": {
+"suffix": false,
+"word": "Power Quarter"
+},
+"300215": {
+"suffix": false,
+"word": "Geothermal"
+},
+"300216": {
+"suffix": false,
+"word": "High Blast"
+},
+"300217": {
+"suffix": true,
+"word": "of Burning Fang"
+},
+"300218": {
+"suffix": false,
+"word": "High Immortal"
+},
+"300219": {
+"suffix": false,
+"word": "Dark Magical"
+},
+"300220": {
+"suffix": false,
+"word": "Wolf Scratch"
+},
+"300221": {
+"suffix": false,
+"word": "Intangible Exorcist"
+},
+"300222": {
+"suffix": false,
+"word": "High Wind"
+},
+"300223": {
+"suffix": false,
+"word": "Wolf Tackle"
+},
+"300227": {
+"suffix": false,
+"word": "Angel Killer"
+},
+"300228": {
+"suffix": false,
+"word": "Devil Killer"
+},
+"300230": {
+"suffix": false,
+"word": "Yellow Spawn"
+},
+"300231": {
+"suffix": false,
+"word": "Royal Spawn"
+},
+"300232": {
+"suffix": false,
+"word": "Spawn"
+},
+"300233": {
+"suffix": false,
+"word": "Red Spawn"
+},
+"300234": {
+"suffix": false,
+"word": "Green Spawn"
+},
+"300235": {
+"suffix": false,
+"word": "Fray"
+},
+"300236": {
+"suffix": false,
+"word": "Stubborn"
+},
+"300237": {
+"suffix": false,
+"word": "Pierce"
+},
+"300238": {
+"suffix": false,
+"word": "Double Heal"
+},
+"300239": {
+"suffix": false,
+"word": "Distortion"
+},
+"300240": {
+"suffix": false,
+"word": "Fatal Heavy"
+},
+"300241": {
+"suffix": false,
+"word": "Fatal Boned"
+},
+"300242": {
+"suffix": false,
+"word": "Shrewd"
+},
+"300243": {
+"suffix": false,
+"word": "Strong Patient"
+},
+"300244": {
+"suffix": true,
+"word": "of Spiral"
+},
+"300245": {
+"suffix": true,
+"word": "of Fast Heal"
+},
+"300246": {
+"suffix": true,
+"word": "of Gigantic Magic Immune"
+},
+"300247": {
+"suffix": true,
+"word": "of Ghost Killer"
+},
+"300248": {
+"suffix": true,
+"word": "of Death Witch"
+},
+"300249": {
+"suffix": false,
+"word": "Formless Destroyer's"
+},
+"300250": {
+"suffix": false,
+"word": "Demon Slayer's"
+},
+"300251": {
+"suffix": true,
+"word": "of High Immortal"
+},
+"300252": {
+"suffix": true,
+"word": "of High Holy Power"
+},
+"300253": {
+"suffix": false,
+"word": "Venomous"
+},
+"300254": {
+"suffix": true,
+"word": "of High Mars"
+},
+"300255": {
+"suffix": false,
+"word": "Gale"
+},
+"300256": {
+"suffix": false,
+"word": "Hellfire"
+},
+"300257": {
+"suffix": false,
+"word": "Torrent"
+},
+"300258": {
+"suffix": false,
+"word": "Deep Darkness"
+},
+"300259": {
+"suffix": false,
+"word": "Earthquake"
+},
+"300260": {
+"suffix": true,
+"word": "of High Intelligence"
+},
+"300261": {
+"suffix": true,
+"word": "of High Lucky"
+},
+"300262": {
+"suffix": false,
+"word": "Undead Dragon Hunter's"
+},
+"300263": {
+"suffix": false,
+"word": "Guardman"
+},
+"300264": {
+"suffix": false,
+"word": "High Guardman"
+},
+"300265": {
+"suffix": false,
+"word": "Magic Guardman"
+},
+"300266": {
+"suffix": true,
+"word": "of Unknown Swordsman"
+},
+"300267": {
+"suffix": true,
+"word": "of Speed Bolt"
+},
+"300268": {
+"suffix": true,
+"word": "of Power Bolt"
+},
+"300269": {
+"suffix": false,
+"word": "Eldest"
+},
+"300270": {
+"suffix": false,
+"word": "Emphatic"
+},
+"300271": {
+"suffix": false,
+"word": "Happy"
+},
+"300272": {
+"suffix": false,
+"word": "Pray"
+},
+"300273": {
+"suffix": false,
+"word": "Smile"
+},
+"300274": {
+"suffix": true,
+"word": "of Real Rage"
+},
+"300275": {
+"suffix": true,
+"word": "of Real Horror"
+},
+"300276": {
+"suffix": false,
+"word": "Wing Breaker"
+},
+"300277": {
+"suffix": true,
+"word": "of Real Resent"
+},
+"300278": {
+"suffix": true,
+"word": "of Void"
+},
+"300279": {
+"suffix": false,
+"word": "Dead Pension"
+},
+"300280": {
+"suffix": false,
+"word": "Corrupted Magic Swordsman's"
+},
+"300281": {
+"suffix": true,
+"word": "of Water Bug"
+},
+"300292": {
+"suffix": false,
+"word": "Devil Joker"
+},
+"300293": {
+"suffix": true,
+"word": "of Poison"
+},
+"300294": {
+"suffix": false,
+"word": "Poison Dead"
+},
+"300295": {
+"suffix": false,
+"word": "Animal Killer"
+},
+"300296": {
+"suffix": false,
+"word": "Mad Bug"
+},
+"300297": {
+"suffix": false,
+"word": "Senior Hunter's"
+},
+"300307": {
+"suffix": false,
+"word": "Meyer's"
+},
+"300308": {
+"suffix": true,
+"word": "of Meyer"
+},
+"300309": {
+"suffix": false,
+"word": "Helmut's"
+},
+"300310": {
+"suffix": true,
+"word": "of Lugenburg"
+},
+"300359": {
+"suffix": true,
+"word": "of Snowflake"
+},
+"300360": {
+"suffix": true,
+"word": "of Seaweed"
+},
+"300361": {
+"suffix": true,
+"word": "of Straw"
+},
+"300362": {
+"suffix": true,
+"word": "of Ice-free"
+},
+"300363": {
+"suffix": true,
+"word": "of Limacina"
+},
+"300364": {
+"suffix": false,
+"word": "Sea Water"
+},
+"300365": {
+"suffix": false,
+"word": "Primitive"
+},
+"300366": {
+"suffix": false,
+"word": "Lowest"
+},
+"300367": {
+"suffix": true,
+"word": "of Primitive"
+},
+"300368": {
+"suffix": true,
+"word": "of Lowest"
+},
+"300369": {
+"suffix": true,
+"word": "of Dark Spell"
+},
+"300370": {
+"suffix": true,
+"word": "of Telekinetic Spell"
+},
+"300371": {
+"suffix": true,
+"word": "of Poison Spell"
+},
+"300372": {
+"suffix": true,
+"word": "of Telekinetic Power"
+},
+"300373": {
+"suffix": false,
+"word": "Insect-proof"
+},
+"300374": {
+"suffix": true,
+"word": "of Pesticide"
+},
+"300375": {
+"suffix": false,
+"word": "Higher Level"
+},
+"300376": {
+"suffix": false,
+"word": "Higher Level"
+},
+"300377": {
+"suffix": true,
+"word": "of Ultra Power"
+},
+"300378": {
+"suffix": true,
+"word": "of Sim"
+},
+"300379": {
+"suffix": false,
+"word": "Higher Level"
+},
+"300380": {
+"suffix": false,
+"word": "Higher Level"
+},
+"300381": {
+"suffix": true,
+"word": "of Heart Hunting"
+},
+"300382": {
+"suffix": false,
+"word": "Aquila"
+},
+"300421": {
+"suffix": false,
+"word": "Catherine's"
+},
+"300422": {
+"suffix": true,
+"word": "of Gaebolg"
+},
+"300423": {
+"suffix": false,
+"word": "Friedrich's"
+},
+"300424": {
+"suffix": true,
+"word": "of Stolz Heine"
+},
+"300425": {
+"suffix": false,
+"word": "Crux's"
+},
+"300426": {
+"suffix": true,
+"word": "of Findel"
+},
+"300441": {
+"suffix": false,
+"word": "Hell Burning"
+},
+"300442": {
+"suffix": false,
+"word": "Dead Plant"
+},
+"300443": {
+"suffix": true,
+"word": "of Titan"
+},
+"300444": {
+"suffix": false,
+"word": "Living Dead"
+},
+"300445": {
+"suffix": false,
+"word": "Mother Earth"
+},
+"300446": {
+"suffix": false,
+"word": "Punching"
+},
+"300447": {
+"suffix": false,
+"word": "Magic Bug"
+},
+"300448": {
+"suffix": true,
+"word": "of Saint"
+},
+"300449": {
+"suffix": false,
+"word": "Magic Tree"
+},
+"300450": {
+"suffix": false,
+"word": "Thunder"
+},
+"300455": {
+"suffix": false,
+"word": "Copo"
+},
+"300456": {
+"suffix": true,
+"word": "of Cool Egg"
+},
+"300457": {
+"suffix": true,
+"word": "of Gray Wind"
+},
+"300458": {
+"suffix": true,
+"word": "of White Wind"
+},
+"300459": {
+"suffix": true,
+"word": "of Rgan"
+},
+"300460": {
+"suffix": false,
+"word": "Spell Force"
+},
+"300461": {
+"suffix": false,
+"word": "Faker"
+},
+"300462": {
+"suffix": false,
+"word": "Sorceric"
+},
+"300463": {
+"suffix": false,
+"word": "Impure"
+},
+"300464": {
+"suffix": true,
+"word": "of Impure"
+},
+"300465": {
+"suffix": true,
+"word": "of Guardian"
+},
+"300466": {
+"suffix": false,
+"word": "Cleaning"
+},
+"300467": {
+"suffix": true,
+"word": "of Slug"
+},
+"300468": {
+"suffix": false,
+"word": "Snowing"
+},
+"300469": {
+"suffix": false,
+"word": "Melibe"
+},
+"300470": {
+"suffix": false,
+"word": "Ice Bear"
+},
+"300471": {
+"suffix": false,
+"word": "Fallen"
+},
+"300472": {
+"suffix": true,
+"word": "of Demigod"
+},
+"300473": {
+"suffix": true,
+"word": "of Angel Storm"
+},
+"300474": {
+"suffix": false,
+"word": "Chief"
+},
+"300486": {
+"suffix": false,
+"word": "Volkova"
+},
+"300487": {
+"suffix": false,
+"word": "Elena"
+},
+"300488": {
+"suffix": false,
+"word": "Rebellion Lookie"
+},
+"300489": {
+"suffix": false,
+"word": "Lookie"
+},
+"300490": {
+"suffix": false,
+"word": "Loveroy"
+},
+"300491": {
+"suffix": false,
+"word": "Est"
+},
+"300492": {
+"suffix": false,
+"word": "Rebellion Gony"
+},
+"300493": {
+"suffix": false,
+"word": "Gony"
+},
+"300494": {
+"suffix": false,
+"word": "Tes"
+},
+"300495": {
+"suffix": false,
+"word": "Fontes"
+},
+"300496": {
+"suffix": false,
+"word": "Ray"
+},
+"300497": {
+"suffix": false,
+"word": "Leizi"
+},
+"300505": {
+"suffix": true,
+"word": "of Seawind"
+},
+"300506": {
+"suffix": false,
+"word": "Scalleg"
+},
+"300507": {
+"suffix": false,
+"word": "Velelling"
+},
+"300508": {
+"suffix": true,
+"word": "of Skipper"
+},
+"300509": {
+"suffix": true,
+"word": "of Letterster"
+},
+"300510": {
+"suffix": true,
+"word": "of Clio"
+},
+"300511": {
+"suffix": true,
+"word": "of Rockstriker"
+},
+"300512": {
+"suffix": true,
+"word": "of Seahorse"
+},
+"300513": {
+"suffix": true,
+"word": "of Icehorn"
+},
+"300514": {
+"suffix": true,
+"word": "of Cleaner"
+},
+"300515": {
+"suffix": true,
+"word": "of Fixer"
+},
+"300516": {
+"suffix": true,
+"word": "of Collector"
+},
+"300517": {
+"suffix": true,
+"word": "of Negotiator"
+},
+"300518": {
+"suffix": true,
+"word": "of Cooker"
+},
+"300519": {
+"suffix": false,
+"word": "Yormi"
+},
+"300520": {
+"suffix": false,
+"word": "Missionary"
+},
+"300521": {
+"suffix": true,
+"word": "of Invest"
+},
+"300522": {
+"suffix": true,
+"word": "of Judge"
+},
+"300523": {
+"suffix": false,
+"word": "Executor"
+},
+"300524": {
+"suffix": true,
+"word": "of Yoscopus"
+},
+"300525": {
+"suffix": false,
+"word": "Yoscopus"
+},
+"300526": {
+"suffix": false,
+"word": "Working"
+},
+"300527": {
+"suffix": false,
+"word": "Trading"
+},
+"300528": {
+"suffix": true,
+"word": "of Yortus"
+},
+"300529": {
+"suffix": false,
+"word": "Yortus"
+},
+"300530": {
+"suffix": true,
+"word": "of Arbiter"
+},
+"300531": {
+"suffix": true,
+"word": "of Bailiff"
+},
+"300532": {
+"suffix": false,
+"word": "Captain"
+},
+"300533": {
+"suffix": true,
+"word": "of Tan"
+},
+"300547": {
+"suffix": true,
+"word": "Hungry"
+},
+"300549": {
+"suffix": true,
+"word": "of Ocean Week"
+},
+"300550": {
+"suffix": true,
+"word": "Lazy"
+},
+"300551": {
+"suffix": true,
+"word": "Happy"
+},
+"300552": {
+"suffix": true,
+"word": "Lucky"
+},
+"300555": {
+"suffix": true,
+"word": "of Violen"
+},
+"300556": {
+"suffix": true,
+"word": "of Spiding"
+},
+"300557": {
+"suffix": true,
+"word": "of Garling"
+},
+"300558": {
+"suffix": true,
+"word": "of Jackonette"
+},
+"300559": {
+"suffix": true,
+"word": "of Liamette"
+},
+"300560": {
+"suffix": true,
+"word": "of Double Caster"
+},
+"300561": {
+"suffix": true,
+"word": "of Medjed"
+},
+"300562": {
+"suffix": true,
+"word": "of Medjay"
+},
+"300563": {
+"suffix": true,
+"word": "of Ophois"
+},
+"300564": {
+"suffix": true,
+"word": "of Heka"
+},
+"300565": {
+"suffix": true,
+"word": "of Million Dead"
+},
+"300585": {
+"suffix": false,
+"word": "Tris"
+},
+"300586": {
+"suffix": false,
+"word": "Tan"
+},
+"300587": {
+"suffix": false,
+"word": "Wilhelm"
+},
+"300588": {
+"suffix": false,
+"word": "Reinhardt"
+},
+"300589": {
+"suffix": false,
+"word": "Ivan"
+},
+"300590": {
+"suffix": false,
+"word": "Lalaila"
+},
+"300591": {
+"suffix": false,
+"word": "Richard"
+},
+"300592": {
+"suffix": false,
+"word": "Laura"
+},
+"300593": {
+"suffix": false,
+"word": "Aurelie"
+},
+"300594": {
+"suffix": false,
+"word": "Ilse El"
+},
+"300595": {
+"suffix": false,
+"word": "Epesto"
+},
+"300596": {
+"suffix": false,
+"word": "Maristella"
+},
+"300597": {
+"suffix": false,
+"word": "Yohan"
+},
+"300598": {
+"suffix": false,
+"word": "Gunther"
+},
+"300599": {
+"suffix": false,
+"word": "Galaxia"
+},
+"300600": {
+"suffix": false,
+"word": "Iana"
+},
+"300601": {
+"suffix": false,
+"word": "Lee"
+},
+"300602": {
+"suffix": false,
+"word": "Na Doyo"
+},
+"300603": {
+"suffix": false,
+"word": "Dien"
+},
+"300604": {
+"suffix": false,
+"word": "Ridsh"
+},
+"300605": {
+"suffix": false,
+"word": "Cotness"
+},
+"300606": {
+"suffix": true,
+"word": "of Dien"
+},
+"300607": {
+"suffix": true,
+"word": "of Ridsh"
+},
+"300608": {
+"suffix": true,
+"word": "of Cotness"
+},
+"300609": {
+"suffix": true,
+"word": "of Sirena"
+},
+"300610": {
+"suffix": false,
+"word": "Guerrero"
+},
+"300611": {
+"suffix": true,
+"word": "of Tatsi"
+},
+"300612": {
+"suffix": true,
+"word": "of Hanom"
+},
+"300613": {
+"suffix": true,
+"word": "of Peska"
+},
+"300614": {
+"suffix": true,
+"word": "of Diosa"
+},
+"300618": {
+"suffix": true,
+"word": "Kung Fu Panda"
+},
+"300633": {
+"suffix": true,
+"word": "of Eggfruit"
+},
+"300634": {
+"suffix": false,
+"word": "Egriff"
+},
+"300635": {
+"suffix": true,
+"word": "of Charcoal"
+},
+"300636": {
+"suffix": true,
+"word": "of Bullying"
+},
+"300637": {
+"suffix": true,
+"word": "of Fire Loop"
+},
+"300638": {
+"suffix": false,
+"word": "Pyplasia"
+},
+"300639": {
+"suffix": true,
+"word": "of Volcanic Shell"
+},
+"300640": {
+"suffix": false,
+"word": "Fireflower"
+},
+"300641": {
+"suffix": true,
+"word": "of Piper"
+},
+"300642": {
+"suffix": false,
+"word": "Silkfrog"
+},
+"300643": {
+"suffix": true,
+"word": "of Silk Snail"
+},
+"300644": {
+"suffix": true,
+"word": "of Explorer"
+},
+"300645": {
+"suffix": false,
+"word": "Repairover"
+},
+"300646": {
+"suffix": true,
+"word": "of Dimik"
+},
+"300647": {
+"suffix": false,
+"word": "Nyaze"
+},
+"300648": {
+"suffix": true,
+"word": "of the Jeller"
+},
+"300649": {
+"suffix": true,
+"word": "of Tulips"
+},
+"300650": {
+"suffix": true,
+"word": "of Calendula"
+},
+"300651": {
+"suffix": true,
+"word": "of Sciviosa"
+},
+"300652": {
+"suffix": false,
+"word": "Lobelia"
+},
+"300653": {
+"suffix": false,
+"word": "Myosotis"
+},
+"300654": {
+"suffix": false,
+"word": "Anemone"
+},
+"300655": {
+"suffix": true,
+"word": "of the Uncanny"
+},
+"300656": {
+"suffix": false,
+"word": "Uncanny"
+},
+"300657": {
+"suffix": true,
+"word": "of Listener"
+},
+"300658": {
+"suffix": true,
+"word": "of Immortality"
+},
+"300659": {
+"suffix": false,
+"word": "Toxit"
+},
+"300660": {
+"suffix": false,
+"word": "Lunarina"
+},
+"300661": {
+"suffix": false,
+"word": "Bloody Slasher"
+},
+"300662": {
+"suffix": false,
+"word": "Shadyist"
+},
+"300663": {
+"suffix": false,
+"word": "Dreamlike"
+},
+"300664": {
+"suffix": false,
+"word": "Dreamy"
+},
+"300665": {
+"suffix": true,
+"word": "of Abyss Knight"
+},
+"300666": {
+"suffix": true,
+"word": "of the Buddha"
+},
+"300667": {
+"suffix": true,
+"word": "of Gluto"
+},
+"31000": {
+"suffix": true,
+"word": "of Toilet"
+},
+"31001": {
+"suffix": false,
+"word": "Morning Star"
+},
+"31002": {
+"suffix": false,
+"word": "Psychic"
+},
+"31003": {
+"suffix": false,
+"word": "Will"
+},
+"31004": {
+"suffix": false,
+"word": "Twister"
+},
+"31005": {
+"suffix": false,
+"word": "Sword Master"
+},
+"31006": {
+"suffix": true,
+"word": "of Praise Death Lord"
+},
+"31007": {
+"suffix": true,
+"word": "of Immortal Grudge"
+},
+"31008": {
+"suffix": false,
+"word": "Spirit Amulet"
+},
+"31009": {
+"suffix": true,
+"word": "of Wish Song"
+},
+"31010": {
+"suffix": false,
+"word": "Shubha~~~n!"
+},
+"31011": {
+"suffix": false,
+"word": "Kimakima Time"
+},
+"31012": {
+"suffix": false,
+"word": "Dragon Fear"
+},
+"31013": {
+"suffix": false,
+"word": "Mega Flare"
+},
+"31014": {
+"suffix": true,
+"word": "of Golden End"
+},
+"31015": {
+"suffix": true,
+"word": "of God of Fate"
+},
+"31016": {
+"suffix": true,
+"word": "of Sorrow"
+},
+"31017": {
+"suffix": true,
+"word": "of Hatred"
+},
+"31018": {
+"suffix": false,
+"word": "Frustration"
+},
+"31019": {
+"suffix": true,
+"word": "of Chill"
+},
+"31020": {
+"suffix": true,
+"word": "of Wrath"
+},
+"31021": {
+"suffix": false,
+"word": "Madness"
+},
+"31022": {
+"suffix": true,
+"word": "of Despair"
+},
+"31023": {
+"suffix": false,
+"word": "Maniac"
+},
+"31024": {
+"suffix": false,
+"word": "Volcanic Ball"
+},
+"31025": {
+"suffix": false,
+"word": "Deadly"
+},
+"31026": {
+"suffix": false,
+"word": "Auto Magic"
+},
+"4001": {
+"suffix": false,
+"word": "Lucky"
+},
+"4002": {
+"suffix": false,
+"word": "Vital"
+},
+"4003": {
+"suffix": false,
+"word": "Hard"
+},
+"4004": {
+"suffix": false,
+"word": "Dexterous"
+},
+"4005": {
+"suffix": false,
+"word": "Hallowed"
+},
+"4006": {
+"suffix": false,
+"word": "Lucky"
+},
+"4007": {
+"suffix": false,
+"word": "Beholder"
+},
+"4008": {
+"suffix": false,
+"word": "Extra"
+},
+"4009": {
+"suffix": false,
+"word": "Light"
+},
+"4010": {
+"suffix": false,
+"word": "Wise"
+},
+"4011": {
+"suffix": false,
+"word": "Dynamic"
+},
+"4012": {
+"suffix": false,
+"word": "Rigid"
+},
+"4013": {
+"suffix": false,
+"word": "Excellent"
+},
+"4014": {
+"suffix": true,
+"word": "of Champion"
+},
+"4015": {
+"suffix": false,
+"word": "Quick"
+},
+"4016": {
+"suffix": false,
+"word": "Speedy"
+},
+"4017": {
+"suffix": false,
+"word": "Stun"
+},
+"4018": {
+"suffix": false,
+"word": "Smart"
+},
+"4019": {
+"suffix": false,
+"word": "Martyr"
+},
+"4020": {
+"suffix": false,
+"word": "Blink"
+},
+"4021": {
+"suffix": false,
+"word": "Skillful"
+},
+"4022": {
+"suffix": true,
+"word": "of Spore"
+},
+"4023": {
+"suffix": true,
+"word": "of Desert"
+},
+"4024": {
+"suffix": false,
+"word": "Drowsy"
+},
+"4025": {
+"suffix": false,
+"word": "Keen"
+},
+"4026": {
+"suffix": false,
+"word": "Shrewd"
+},
+"4027": {
+"suffix": false,
+"word": "Athletic"
+},
+"4028": {
+"suffix": false,
+"word": "Double-forced"
+},
+"4029": {
+"suffix": false,
+"word": "Wolverine"
+},
+"4030": {
+"suffix": false,
+"word": "Windy"
+},
+"4031": {
+"suffix": true,
+"word": "of Mars"
+},
+"4032": {
+"suffix": true,
+"word": "of Athena"
+},
+"4033": {
+"suffix": false,
+"word": "Detoxication"
+},
+"4034": {
+"suffix": false,
+"word": "Clever"
+},
+"4035": {
+"suffix": false,
+"word": "Bloody"
+},
+"4036": {
+"suffix": false,
+"word": "Robust"
+},
+"4037": {
+"suffix": false,
+"word": "Untouchable"
+},
+"4038": {
+"suffix": true,
+"word": "Healthy"
+},
+"4039": {
+"suffix": true,
+"word": "of Aristotle"
+},
+"4040": {
+"suffix": false,
+"word": "Teleport"
+},
+"4041": {
+"suffix": true,
+"word": "of Sandman"
+},
+"4042": {
+"suffix": true,
+"word": "of Heman"
+},
+"4043": {
+"suffix": false,
+"word": "Hurricane"
+},
+"4044": {
+"suffix": false,
+"word": "Hiding"
+},
+"4045": {
+"suffix": false,
+"word": "Heavy"
+},
+"4046": {
+"suffix": true,
+"word": "of Cleric"
+},
+"4047": {
+"suffix": false,
+"word": "Ghost"
+},
+"4048": {
+"suffix": false,
+"word": "Poison"
+},
+"4049": {
+"suffix": false,
+"word": "Flammable"
+},
+"4050": {
+"suffix": true,
+"word": "of Hermes"
+},
+"4051": {
+"suffix": true,
+"word": "of Flash"
+},
+"4052": {
+"suffix": false,
+"word": "Erudite"
+},
+"4053": {
+"suffix": false,
+"word": "Healing"
+},
+"4054": {
+"suffix": false,
+"word": "Holy"
+},
+"4055": {
+"suffix": false,
+"word": "Ice"
+},
+"4056": {
+"suffix": true,
+"word": "of Warmth"
+},
+"4057": {
+"suffix": false,
+"word": "Silence"
+},
+"4058": {
+"suffix": false,
+"word": "Cranial"
+},
+"4059": {
+"suffix": true,
+"word": "of Cadi"
+},
+"4060": {
+"suffix": false,
+"word": "Clamorous"
+},
+"4061": {
+"suffix": false,
+"word": "Immortal"
+},
+"4062": {
+"suffix": false,
+"word": "Envenom"
+},
+"4063": {
+"suffix": false,
+"word": "Insecticide"
+},
+"4064": {
+"suffix": false,
+"word": "Nimble"
+},
+"4065": {
+"suffix": false,
+"word": "Underneath"
+},
+"4066": {
+"suffix": false,
+"word": "Brutal"
+},
+"4067": {
+"suffix": false,
+"word": "Atomic"
+},
+"4068": {
+"suffix": false,
+"word": "Chemical"
+},
+"4069": {
+"suffix": false,
+"word": "Saharic"
+},
+"4070": {
+"suffix": true,
+"word": "of Witch"
+},
+"4071": {
+"suffix": false,
+"word": "Angelic"
+},
+"4072": {
+"suffix": false,
+"word": "Solid"
+},
+"4073": {
+"suffix": false,
+"word": "Discount"
+},
+"4074": {
+"suffix": true,
+"word": "of Gargantua"
+},
+"4075": {
+"suffix": false,
+"word": "Hypnotic"
+},
+"4076": {
+"suffix": false,
+"word": "Cursing"
+},
+"4077": {
+"suffix": false,
+"word": "Under a Cast"
+},
+"4078": {
+"suffix": true,
+"word": "of Recovery"
+},
+"4079": {
+"suffix": true,
+"word": "of Muscle"
+},
+"4080": {
+"suffix": false,
+"word": "Fisher"
+},
+"4081": {
+"suffix": false,
+"word": "Glorious"
+},
+"4082": {
+"suffix": false,
+"word": "Gigantic"
+},
+"4083": {
+"suffix": false,
+"word": "Homer's"
+},
+"4084": {
+"suffix": false,
+"word": "Blast"
+},
+"4085": {
+"suffix": false,
+"word": "Damned"
+},
+"4086": {
+"suffix": false,
+"word": "Critical"
+},
+"4087": {
+"suffix": false,
+"word": "Order"
+},
+"4088": {
+"suffix": false,
+"word": "Guard"
+},
+"4089": {
+"suffix": false,
+"word": "Aqua"
+},
+"4090": {
+"suffix": false,
+"word": "Amulet"
+},
+"4091": {
+"suffix": true,
+"word": "of Counter"
+},
+"4092": {
+"suffix": false,
+"word": "Boned"
+},
+"4093": {
+"suffix": false,
+"word": "Cure"
+},
+"4094": {
+"suffix": false,
+"word": "Kingbird"
+},
+"4095": {
+"suffix": false,
+"word": "Genie's"
+},
+"4096": {
+"suffix": false,
+"word": "Venomous"
+},
+"4097": {
+"suffix": false,
+"word": "Green"
+},
+"4098": {
+"suffix": true,
+"word": "of Zephyrus"
+},
+"4099": {
+"suffix": true,
+"word": "of Ifrit"
+},
+"4100": {
+"suffix": false,
+"word": "Soul-Enchanted"
+},
+"4101": {
+"suffix": true,
+"word": "of Gnome"
+},
+"4102": {
+"suffix": false,
+"word": "Mocking"
+},
+"4103": {
+"suffix": false,
+"word": "Clairvoyant"
+},
+"4104": {
+"suffix": false,
+"word": "Chaos"
+},
+"4105": {
+"suffix": false,
+"word": "Unfrozen"
+},
+"4106": {
+"suffix": false,
+"word": "Ancient"
+},
+"4107": {
+"suffix": false,
+"word": "Fledged"
+},
+"4108": {
+"suffix": false,
+"word": "Innoxious"
+},
+"4109": {
+"suffix": false,
+"word": "Flameguard"
+},
+"4110": {
+"suffix": false,
+"word": "Viper's"
+},
+"4111": {
+"suffix": false,
+"word": "Decussate"
+},
+"4112": {
+"suffix": false,
+"word": "Peerless"
+},
+"4113": {
+"suffix": true,
+"word": "of Ghost"
+},
+"4114": {
+"suffix": false,
+"word": "Poisoning"
+},
+"4115": {
+"suffix": false,
+"word": "Malicious"
+},
+"4116": {
+"suffix": false,
+"word": "Divine"
+},
+"4117": {
+"suffix": false,
+"word": "Hybrid"
+},
+"4118": {
+"suffix": false,
+"word": "Dragoon"
+},
+"4119": {
+"suffix": false,
+"word": "Evil"
+},
+"4120": {
+"suffix": true,
+"word": "of Dragoon"
+},
+"4121": {
+"suffix": false,
+"word": "Perfect"
+},
+"4122": {
+"suffix": false,
+"word": "Adurate"
+},
+"4123": {
+"suffix": false,
+"word": "Bearer's"
+},
+"4124": {
+"suffix": false,
+"word": "Plasterer's"
+},
+"4125": {
+"suffix": false,
+"word": "Aqua"
+},
+"4126": {
+"suffix": false,
+"word": "Titan"
+},
+"4127": {
+"suffix": false,
+"word": "Insomniac"
+},
+"4128": {
+"suffix": true,
+"word": "of Deaf"
+},
+"4129": {
+"suffix": true,
+"word": "of Rogue"
+},
+"4130": {
+"suffix": false,
+"word": "Divine"
+},
+"4131": {
+"suffix": false,
+"word": "Hasty"
+},
+"4132": {
+"suffix": true,
+"word": "of Gemstone"
+},
+"4133": {
+"suffix": false,
+"word": "Immune"
+},
+"4134": {
+"suffix": false,
+"word": "Spiritual"
+},
+"4135": {
+"suffix": false,
+"word": "Mirror"
+},
+"4136": {
+"suffix": true,
+"word": "from Hell"
+},
+"4137": {
+"suffix": true,
+"word": "of Infinity"
+},
+"4138": {
+"suffix": false,
+"word": "Satanic"
+},
+"4139": {
+"suffix": true,
+"word": "of Moonlight"
+},
+"4140": {
+"suffix": false,
+"word": "Liberation"
+},
+"4141": {
+"suffix": false,
+"word": "Deadly"
+},
+"4142": {
+"suffix": true,
+"word": "of Berserk"
+},
+"4143": {
+"suffix": false,
+"word": "Neutral"
+},
+"4144": {
+"suffix": true,
+"word": "of Eternity"
+},
+"4145": {
+"suffix": true,
+"word": "of Bigmouth"
+},
+"4146": {
+"suffix": false,
+"word": "Reflect"
+},
+"4147": {
+"suffix": false,
+"word": "Scythelike"
+},
+"4148": {
+"suffix": true,
+"word": "of Kirin"
+},
+"4149": {
+"suffix": true,
+"word": "of Clear Sky"
+},
+"4150": {
+"suffix": true,
+"word": "of Resist Spell Power"
+},
+"4151": {
+"suffix": true,
+"word": "of Nature Destroyer"
+},
+"4152": {
+"suffix": false,
+"word": "Juicy"
+},
+"4153": {
+"suffix": true,
+"word": "Cancer"
+},
+"4154": {
+"suffix": true,
+"word": "of Candy Smell"
+},
+"4155": {
+"suffix": false,
+"word": "Fatal Goblin"
+},
+"4156": {
+"suffix": true,
+"word": "Fatal Frame"
+},
+"4157": {
+"suffix": false,
+"word": "Hard Hit"
+},
+"4158": {
+"suffix": true,
+"word": "of Slaughter"
+},
+"4159": {
+"suffix": false,
+"word": "High Level"
+},
+"4160": {
+"suffix": false,
+"word": "High Level"
+},
+"4161": {
+"suffix": false,
+"word": "Anti-Magic"
+},
+"4162": {
+"suffix": true,
+"word": "of Blind"
+},
+"4163": {
+"suffix": false,
+"word": "Wild"
+},
+"4164": {
+"suffix": false,
+"word": "Fisherman's"
+},
+"4165": {
+"suffix": true,
+"word": "Insect Soul Gain"
+},
+"4166": {
+"suffix": true,
+"word": "of Jinx"
+},
+"4167": {
+"suffix": true,
+"word": "Beast Soul Gain"
+},
+"4168": {
+"suffix": true,
+"word": "of Doom"
+},
+"4169": {
+"suffix": true,
+"word": "of Spell Master"
+},
+"4170": {
+"suffix": true,
+"word": "of Hardening"
+},
+"4171": {
+"suffix": false,
+"word": "Soul Drain"
+},
+"4172": {
+"suffix": false,
+"word": "Slash"
+},
+"4173": {
+"suffix": true,
+"word": "of Hypnotism"
+},
+"4174": {
+"suffix": false,
+"word": "Deviant"
+},
+"4175": {
+"suffix": false,
+"word": "Pushing"
+},
+"4176": {
+"suffix": false,
+"word": "Fatal Serpent"
+},
+"4177": {
+"suffix": true,
+"word": "of Green Stone"
+},
+"4178": {
+"suffix": true,
+"word": "of Bow Master"
+},
+"4179": {
+"suffix": true,
+"word": "of Highlight"
+},
+"4180": {
+"suffix": true,
+"word": "Dragonic Soul Gain"
+},
+"4181": {
+"suffix": true,
+"word": "of Silence"
+},
+"4182": {
+"suffix": true,
+"word": "Demonic Soul Gain"
+},
+"4183": {
+"suffix": false,
+"word": "Werewolf"
+},
+"4184": {
+"suffix": false,
+"word": "Break"
+},
+"4185": {
+"suffix": true,
+"word": "of Wisdom"
+},
+"4186": {
+"suffix": false,
+"word": "Strenuous"
+},
+"4187": {
+"suffix": true,
+"word": "of Gloomy Night"
+},
+"4188": {
+"suffix": true,
+"word": "of Red Stone"
+},
+"4189": {
+"suffix": true,
+"word": "of Misfortune"
+},
+"4190": {
+"suffix": true,
+"word": "of Laugh Maker"
+},
+"4191": {
+"suffix": true,
+"word": "of Life Stream"
+},
+"4192": {
+"suffix": true,
+"word": "Fatal Pisces"
+},
+"4193": {
+"suffix": true,
+"word": "of Patience"
+},
+"4194": {
+"suffix": true,
+"word": "of Stun"
+},
+"4195": {
+"suffix": true,
+"word": "of Blue Stone"
+},
+"4196": {
+"suffix": true,
+"word": "of Jellopy"
+},
+"4197": {
+"suffix": false,
+"word": "High Luck"
+},
+"4198": {
+"suffix": true,
+"word": "of True Sight"
+},
+"4199": {
+"suffix": true,
+"word": "of Dash"
+},
+"4200": {
+"suffix": true,
+"word": "of Resist Spell Power"
+},
+"4201": {
+"suffix": false,
+"word": "Binding Stun"
+},
+"4202": {
+"suffix": true,
+"word": "Exorcism"
+},
+"4203": {
+"suffix": false,
+"word": "Burning"
+},
+"4204": {
+"suffix": false,
+"word": "Poacher's"
+},
+"4205": {
+"suffix": true,
+"word": "of Blue Cubic"
+},
+"4206": {
+"suffix": false,
+"word": "Cubic"
+},
+"4207": {
+"suffix": false,
+"word": "Anti-Small"
+},
+"4208": {
+"suffix": true,
+"word": "of Full-energy"
+},
+"4209": {
+"suffix": true,
+"word": "of Crack"
+},
+"4210": {
+"suffix": false,
+"word": "Pressure"
+},
+"4211": {
+"suffix": false,
+"word": "Expert"
+},
+"4212": {
+"suffix": true,
+"word": "Knock-Back"
+},
+"4213": {
+"suffix": true,
+"word": "of Silence"
+},
+"4214": {
+"suffix": false,
+"word": "Man Eater"
+},
+"4215": {
+"suffix": true,
+"word": "of Food"
+},
+"4216": {
+"suffix": true,
+"word": "of Freeze"
+},
+"4217": {
+"suffix": false,
+"word": "Auto Healing"
+},
+"4218": {
+"suffix": false,
+"word": "Nightmare"
+},
+"4219": {
+"suffix": true,
+"word": "of Magic Stone"
+},
+"4220": {
+"suffix": false,
+"word": "Faithful"
+},
+"4221": {
+"suffix": false,
+"word": "Insect Collector's"
+},
+"4222": {
+"suffix": true,
+"word": "of Sleep"
+},
+"4223": {
+"suffix": false,
+"word": "Resist Stun"
+},
+"4224": {
+"suffix": true,
+"word": "of Rainy Day"
+},
+"4225": {
+"suffix": false,
+"word": "Shooting"
+},
+"4226": {
+"suffix": false,
+"word": "High Level"
+},
+"4227": {
+"suffix": true,
+"word": "of Meat Smell"
+},
+"4228": {
+"suffix": true,
+"word": "of Siesta"
+},
+"4229": {
+"suffix": true,
+"word": "Faster"
+},
+"4230": {
+"suffix": true,
+"word": "of Coward"
+},
+"4231": {
+"suffix": false,
+"word": "Charging"
+},
+"4232": {
+"suffix": false,
+"word": "Refresh"
+},
+"4233": {
+"suffix": false,
+"word": "Petit Luck"
+},
+"4234": {
+"suffix": true,
+"word": "of Stainless Mirror"
+},
+"4235": {
+"suffix": false,
+"word": "Fallen Angel's"
+},
+"4236": {
+"suffix": true,
+"word": "of Protection"
+},
+"4237": {
+"suffix": true,
+"word": "of God's Wrath"
+},
+"4238": {
+"suffix": true,
+"word": "of Double Power"
+},
+"4239": {
+"suffix": false,
+"word": "Veteran Hunter's"
+},
+"4240": {
+"suffix": true,
+"word": "of Resist Spell Power"
+},
+"4241": {
+"suffix": false,
+"word": "Two Lucky Seven"
+},
+"4242": {
+"suffix": false,
+"word": "High Level"
+},
+"4243": {
+"suffix": true,
+"word": "of Escape"
+},
+"4244": {
+"suffix": true,
+"word": "of Seeker"
+},
+"4245": {
+"suffix": false,
+"word": "Assassin's"
+},
+"4246": {
+"suffix": false,
+"word": "Kill"
+},
+"4247": {
+"suffix": false,
+"word": "Starfish"
+},
+"4248": {
+"suffix": false,
+"word": "Shining Cross"
+},
+"4249": {
+"suffix": false,
+"word": "Exorcist's"
+},
+"4250": {
+"suffix": false,
+"word": "Anti-Large"
+},
+"4251": {
+"suffix": false,
+"word": "Invade"
+},
+"4252": {
+"suffix": true,
+"word": "of Four Leaf Clover"
+},
+"4253": {
+"suffix": true,
+"word": "of Royal Guard"
+},
+"4254": {
+"suffix": false,
+"word": "Anti-Medium"
+},
+"4255": {
+"suffix": false,
+"word": "Smash"
+},
+"4256": {
+"suffix": false,
+"word": "Desired"
+},
+"4257": {
+"suffix": false,
+"word": "Wing"
+},
+"4258": {
+"suffix": false,
+"word": "Prodigy"
+},
+"4259": {
+"suffix": true,
+"word": "of Nature"
+},
+"4260": {
+"suffix": false,
+"word": "Confusion Guard"
+},
+"4261": {
+"suffix": false,
+"word": "Bleeding Guard"
+},
+"4262": {
+"suffix": true,
+"word": "of Cloudy Day"
+},
+"4263": {
+"suffix": false,
+"word": "Bloodlust"
+},
+"4264": {
+"suffix": false,
+"word": "Thunderbolt"
+},
+"4265": {
+"suffix": true,
+"word": "of Dawn"
+},
+"4266": {
+"suffix": false,
+"word": "Resist Magic"
+},
+"4267": {
+"suffix": false,
+"word": "Dragon Slayer's"
+},
+"4268": {
+"suffix": false,
+"word": "Extending"
+},
+"4269": {
+"suffix": true,
+"word": "of Nightmare"
+},
+"4270": {
+"suffix": true,
+"word": "of Venom"
+},
+"4271": {
+"suffix": true,
+"word": "of Yellow Stone"
+},
+"4272": {
+"suffix": false,
+"word": "Swift"
+},
+"4273": {
+"suffix": false,
+"word": "Shell"
+},
+"4274": {
+"suffix": true,
+"word": "Undead Soul Gain"
+},
+"4275": {
+"suffix": false,
+"word": "Undead Slayer's"
+},
+"4276": {
+"suffix": false,
+"word": "Crisis"
+},
+"4277": {
+"suffix": true,
+"word": "of Shooting Master"
+},
+"4278": {
+"suffix": true,
+"word": "of Resist Spell Power"
+},
+"4279": {
+"suffix": true,
+"word": "of Soul Collector"
+},
+"4280": {
+"suffix": true,
+"word": "of Great Blessing"
+},
+"4281": {
+"suffix": false,
+"word": "Hard Working"
+},
+"4282": {
+"suffix": true,
+"word": "of Potion"
+},
+"4283": {
+"suffix": false,
+"word": "Mana Sphere"
+},
+"4284": {
+"suffix": true,
+"word": "Gentle Touch"
+},
+"4285": {
+"suffix": false,
+"word": "Casted by Elf"
+},
+"4286": {
+"suffix": true,
+"word": "of Panic"
+},
+"4287": {
+"suffix": true,
+"word": "of Resist Spell Power"
+},
+"4288": {
+"suffix": false,
+"word": "High Level"
+},
+"4289": {
+"suffix": true,
+"word": "Plant Soul Gain"
+},
+"4290": {
+"suffix": false,
+"word": "Reflect"
+},
+"4291": {
+"suffix": false,
+"word": "Fatal Kobold"
+},
+"4292": {
+"suffix": false,
+"word": "Fatal Plant"
+},
+"4293": {
+"suffix": true,
+"word": "Chance"
+},
+"4294": {
+"suffix": false,
+"word": "Sneaky"
+},
+"4295": {
+"suffix": true,
+"word": "of Blackout"
+},
+"4296": {
+"suffix": false,
+"word": "Greed"
+},
+"4297": {
+"suffix": false,
+"word": "Poaching"
+},
+"4298": {
+"suffix": true,
+"word": "of Chaos"
+},
+"4299": {
+"suffix": false,
+"word": "Guardian"
+},
+"4300": {
+"suffix": true,
+"word": "of Poison Charge"
+},
+"4301": {
+"suffix": true,
+"word": "of Bleeding"
+},
+"4302": {
+"suffix": true,
+"word": "of High Risk"
+},
+"4303": {
+"suffix": false,
+"word": "Mystic"
+},
+"4304": {
+"suffix": true,
+"word": "of Shield Master"
+},
+"4305": {
+"suffix": false,
+"word": "Explosive"
+},
+"4306": {
+"suffix": true,
+"word": "of King"
+},
+"4307": {
+"suffix": true,
+"word": "Seaforce Soul Gain"
+},
+"4308": {
+"suffix": false,
+"word": "Force Drain"
+},
+"4309": {
+"suffix": false,
+"word": "Hard Covering"
+},
+"4310": {
+"suffix": false,
+"word": "Fatal Evil"
+},
+"4311": {
+"suffix": false,
+"word": "Anti Evil Power"
+},
+"4312": {
+"suffix": true,
+"word": "Spirit"
+},
+"4313": {
+"suffix": true,
+"word": "of Bog"
+},
+"4314": {
+"suffix": false,
+"word": "Frame Guard"
+},
+"4315": {
+"suffix": true,
+"word": "of Stone Curse"
+},
+"4316": {
+"suffix": true,
+"word": "Angelic Soul Gain"
+},
+"4317": {
+"suffix": false,
+"word": "Aural"
+},
+"4318": {
+"suffix": false,
+"word": "Storm-Bringer"
+},
+"4319": {
+"suffix": true,
+"word": "of Sword Master"
+},
+"4320": {
+"suffix": false,
+"word": "Meteoric"
+},
+"4321": {
+"suffix": true,
+"word": "of Polymorph"
+},
+"4322": {
+"suffix": true,
+"word": "of Retaliation"
+},
+"4323": {
+"suffix": true,
+"word": "Frost"
+},
+"4324": {
+"suffix": false,
+"word": "Arctic"
+},
+"4325": {
+"suffix": false,
+"word": "Vicious"
+},
+"4326": {
+"suffix": true,
+"word": "of Fish Smell"
+},
+"4327": {
+"suffix": false,
+"word": "Spell Flow"
+},
+"4328": {
+"suffix": false,
+"word": "Hyper"
+},
+"4329": {
+"suffix": false,
+"word": "Soul Gain"
+},
+"4330": {
+"suffix": false,
+"word": "Curse Lift"
+},
+"4331": {
+"suffix": true,
+"word": "of Evade"
+},
+"4332": {
+"suffix": true,
+"word": "of Talent"
+},
+"4333": {
+"suffix": true,
+"word": "of Chaotic Venom"
+},
+"4334": {
+"suffix": false,
+"word": "Anti-Sniping"
+},
+"4335": {
+"suffix": false,
+"word": "Gnome"
+},
+"4336": {
+"suffix": true,
+"word": "of Vitality"
+},
+"4337": {
+"suffix": true,
+"word": "of Wild Cat"
+},
+"4338": {
+"suffix": true,
+"word": "of Vital Switching"
+},
+"4339": {
+"suffix": true,
+"word": "of Stone Wall"
+},
+"4340": {
+"suffix": true,
+"word": "of Requiem"
+},
+"4341": {
+"suffix": false,
+"word": "Disarm"
+},
+"4342": {
+"suffix": false,
+"word": "Mammoth"
+},
+"4343": {
+"suffix": true,
+"word": "of Creator"
+},
+"4344": {
+"suffix": true,
+"word": "of Value"
+},
+"4345": {
+"suffix": false,
+"word": "Sylph"
+},
+"4346": {
+"suffix": true,
+"word": "of Power Switching"
+},
+"4347": {
+"suffix": false,
+"word": "Stamina"
+},
+"4348": {
+"suffix": false,
+"word": "Gangster"
+},
+"4349": {
+"suffix": false,
+"word": "Anti Arrow"
+},
+"4350": {
+"suffix": false,
+"word": "Undine"
+},
+"4351": {
+"suffix": false,
+"word": "Low Level"
+},
+"4352": {
+"suffix": true,
+"word": "of Regeneration"
+},
+"4353": {
+"suffix": true,
+"word": "of Rejuvenation"
+},
+"4354": {
+"suffix": true,
+"word": "of Stability"
+},
+"4355": {
+"suffix": false,
+"word": "Healthy"
+},
+"4356": {
+"suffix": false,
+"word": "Magic Cancel"
+},
+"4357": {
+"suffix": true,
+"word": "of Fury"
+},
+"4358": {
+"suffix": false,
+"word": "Lost-Power"
+},
+"4359": {
+"suffix": true,
+"word": "of Shadow"
+},
+"4360": {
+"suffix": false,
+"word": "Assassin"
+},
+"4361": {
+"suffix": true,
+"word": "of Holgren"
+},
+"4362": {
+"suffix": false,
+"word": "Hit"
+},
+"4363": {
+"suffix": false,
+"word": "Protection"
+},
+"4364": {
+"suffix": true,
+"word": "of Magic Sealing"
+},
+"4365": {
+"suffix": true,
+"word": "of Tempest"
+},
+"4366": {
+"suffix": true,
+"word": "of Caster"
+},
+"4367": {
+"suffix": true,
+"word": "of Squeezing"
+},
+"4368": {
+"suffix": false,
+"word": "Rapid"
+},
+"4369": {
+"suffix": true,
+"word": "of Luck Switching"
+},
+"4370": {
+"suffix": false,
+"word": "Weaken"
+},
+"4371": {
+"suffix": true,
+"word": "of Paladin"
+},
+"4372": {
+"suffix": false,
+"word": "Life Stream"
+},
+"4373": {
+"suffix": false,
+"word": "Cursed"
+},
+"4374": {
+"suffix": true,
+"word": "of Vision"
+},
+"4375": {
+"suffix": false,
+"word": "Extra High Level"
+},
+"4376": {
+"suffix": false,
+"word": "Mana Pool"
+},
+"4377": {
+"suffix": true,
+"word": "of Sweety"
+},
+"4378": {
+"suffix": false,
+"word": "Low Level"
+},
+"4379": {
+"suffix": false,
+"word": "Low Level"
+},
+"4380": {
+"suffix": false,
+"word": "Salamander"
+},
+"4381": {
+"suffix": true,
+"word": "of Wanderer"
+},
+"4382": {
+"suffix": true,
+"word": "of Scholar"
+},
+"4383": {
+"suffix": false,
+"word": "Chaotic"
+},
+"4384": {
+"suffix": false,
+"word": "Magic Eater"
+},
+"4385": {
+"suffix": false,
+"word": "Drink"
+},
+"4386": {
+"suffix": true,
+"word": "of Magic Shelter"
+},
+"4387": {
+"suffix": true,
+"word": "of Agility Switching"
+},
+"4388": {
+"suffix": false,
+"word": "Soul"
+},
+"4389": {
+"suffix": false,
+"word": "Elemental"
+},
+"4390": {
+"suffix": false,
+"word": "Bleeding"
+},
+"4391": {
+"suffix": false,
+"word": "Snack"
+},
+"4392": {
+"suffix": true,
+"word": "of Dexterity Switching"
+},
+"4393": {
+"suffix": true,
+"word": "of Intelligence Switching"
+},
+"4394": {
+"suffix": false,
+"word": "Divine Cross"
+},
+"4395": {
+"suffix": false,
+"word": "Slug"
+},
+"4396": {
+"suffix": false,
+"word": "Dull"
+},
+"4397": {
+"suffix": false,
+"word": "Thickheaded"
+},
+"4398": {
+"suffix": false,
+"word": "Darkness"
+},
+"4399": {
+"suffix": false,
+"word": "Penetration"
+},
+"4400": {
+"suffix": true,
+"word": "of Temptation"
+},
+"4401": {
+"suffix": false,
+"word": "Swift"
+},
+"4402": {
+"suffix": false,
+"word": "Strange"
+},
+"4403": {
+"suffix": true,
+"word": "of Reload"
+},
+"4404": {
+"suffix": true,
+"word": "of Chaotic Bleeding"
+},
+"4405": {
+"suffix": true,
+"word": "of Magic Mirror"
+},
+"4406": {
+"suffix": false,
+"word": "Twinkle"
+},
+"4407": {
+"suffix": true,
+"word": "of Elimination"
+},
+"4408": {
+"suffix": false,
+"word": "Abyss"
+},
+"4409": {
+"suffix": false,
+"word": "Panic"
+},
+"4410": {
+"suffix": false,
+"word": "Madness"
+},
+"4411": {
+"suffix": false,
+"word": "Arta's"
+},
+"4412": {
+"suffix": false,
+"word": "Aria"
+},
+"4413": {
+"suffix": false,
+"word": "Resistance"
+},
+"4414": {
+"suffix": false,
+"word": "Gorgon's"
+},
+"4415": {
+"suffix": false,
+"word": "Sweet"
+},
+"4416": {
+"suffix": true,
+"word": "of Yana"
+},
+"4417": {
+"suffix": true,
+"word": "of Flow"
+},
+"4418": {
+"suffix": true,
+"word": "of Hail"
+},
+"4419": {
+"suffix": false,
+"word": "Jack Frost's"
+},
+"4420": {
+"suffix": true,
+"word": "of Comfort"
+},
+"4421": {
+"suffix": true,
+"word": "Chain Hook"
+},
+"4422": {
+"suffix": false,
+"word": "Breeze"
+},
+"4423": {
+"suffix": true,
+"word": "of Sharkia"
+},
+"4424": {
+"suffix": false,
+"word": "Stony"
+},
+"4425": {
+"suffix": false,
+"word": "Beast"
+},
+"4426": {
+"suffix": false,
+"word": "Exceeding"
+},
+"4427": {
+"suffix": true,
+"word": "Force"
+},
+"4428": {
+"suffix": true,
+"word": "Shaft"
+},
+"4429": {
+"suffix": false,
+"word": "Nessus"
+},
+"4430": {
+"suffix": true,
+"word": "of Inferno"
+},
+"4431": {
+"suffix": false,
+"word": "Stygian"
+},
+"4432": {
+"suffix": false,
+"word": "Scorching"
+},
+"4433": {
+"suffix": true,
+"word": "of Ignis"
+},
+"4434": {
+"suffix": false,
+"word": "Miner's"
+},
+"4435": {
+"suffix": false,
+"word": "Outrageous"
+},
+"4436": {
+"suffix": false,
+"word": "Lunatic"
+},
+"4437": {
+"suffix": false,
+"word": "Rabid"
+},
+"4438": {
+"suffix": false,
+"word": "Mental"
+},
+"4439": {
+"suffix": true,
+"word": "of Anathema"
+},
+"4440": {
+"suffix": true,
+"word": "Ignore"
+},
+"4441": {
+"suffix": false,
+"word": "Arrogant"
+},
+"4442": {
+"suffix": true,
+"word": "of Basis"
+},
+"4443": {
+"suffix": true,
+"word": "of Saharic"
+},
+"4444": {
+"suffix": true,
+"word": "of Underneath"
+},
+"4445": {
+"suffix": true,
+"word": "of Windy"
+},
+"4446": {
+"suffix": false,
+"word": "Sharpen"
+},
+"4447": {
+"suffix": true,
+"word": "of Envenom"
+},
+"4448": {
+"suffix": true,
+"word": "of Damned"
+},
+"4449": {
+"suffix": true,
+"word": "of Hallowed"
+},
+"4450": {
+"suffix": false,
+"word": "Surplus"
+},
+"4451": {
+"suffix": true,
+"word": "of Excess"
+},
+"4452": {
+"suffix": false,
+"word": "Magical"
+},
+"4453": {
+"suffix": false,
+"word": "Violent"
+},
+"4454": {
+"suffix": false,
+"word": "Sorry"
+},
+"4455": {
+"suffix": false,
+"word": "Love"
+},
+"4456": {
+"suffix": false,
+"word": "Spell Master"
+},
+"4457": {
+"suffix": false,
+"word": "Psychic"
+},
+"4458": {
+"suffix": true,
+"word": "of Illusion"
+},
+"4459": {
+"suffix": true,
+"word": "of Fast"
+},
+"4460": {
+"suffix": true,
+"word": "of Healing"
+},
+"4461": {
+"suffix": true,
+"word": "of Sharp"
+},
+"4462": {
+"suffix": false,
+"word": "Prime Defense"
+},
+"4463": {
+"suffix": false,
+"word": "Prime Attack"
+},
+"4464": {
+"suffix": false,
+"word": "Fatal"
+},
+"4465": {
+"suffix": false,
+"word": "Sweep"
+},
+"4466": {
+"suffix": false,
+"word": "Straight Shooting"
+},
+"4467": {
+"suffix": false,
+"word": "Heavy"
+},
+"4468": {
+"suffix": false,
+"word": "Pollution"
+},
+"4469": {
+"suffix": false,
+"word": "Marine"
+},
+"4470": {
+"suffix": false,
+"word": "Botany"
+},
+"4471": {
+"suffix": false,
+"word": "Draco"
+},
+"4472": {
+"suffix": false,
+"word": "Carnivore"
+},
+"4473": {
+"suffix": false,
+"word": "Undead"
+},
+"4474": {
+"suffix": false,
+"word": "Mortal"
+},
+"4475": {
+"suffix": false,
+"word": "Intangible"
+},
+"4476": {
+"suffix": false,
+"word": "Entomic"
+},
+"4477": {
+"suffix": false,
+"word": "Demonic"
+},
+"4478": {
+"suffix": false,
+"word": "Tell me"
+},
+"4479": {
+"suffix": false,
+"word": "Why did you"
+},
+"4480": {
+"suffix": true,
+"word": "of Half Reload"
+},
+"4481": {
+"suffix": false,
+"word": "Half Jack Frost"
+},
+"4482": {
+"suffix": true,
+"word": "of Half Regeneration"
+},
+"4483": {
+"suffix": false,
+"word": "Half Spiritual"
+},
+"4484": {
+"suffix": true,
+"word": "of Half Gemstone"
+},
+"4485": {
+"suffix": false,
+"word": "Half Abyss"
+},
+"4486": {
+"suffix": true,
+"word": "of Half Bigmouth"
+},
+"4487": {
+"suffix": false,
+"word": "Half Inferno"
+},
+"4488": {
+"suffix": true,
+"word": "of Half Doom"
+},
+"4489": {
+"suffix": true,
+"word": "of Half Kirin"
+},
+"4490": {
+"suffix": false,
+"word": "Half Hasty"
+},
+"4491": {
+"suffix": true,
+"word": "of Half Squeezing"
+},
+"4492": {
+"suffix": false,
+"word": "Half Neutral"
+},
+"4493": {
+"suffix": false,
+"word": "Half High Risk"
+},
+"4494": {
+"suffix": false,
+"word": "Half Explosive"
+},
+"4495": {
+"suffix": true,
+"word": "of Half Protection"
+},
+"4496": {
+"suffix": true,
+"word": "of Half Infinity"
+},
+"4497": {
+"suffix": false,
+"word": "Half Storm-Bringer"
+},
+"4498": {
+"suffix": false,
+"word": "Half Mana Pool"
+},
+"4499": {
+"suffix": false,
+"word": "Half Bloodlust"
+},
+"4500": {
+"suffix": false,
+"word": "Half Mirror"
+},
+"4501": {
+"suffix": false,
+"word": "Half Protection"
+},
+"4502": {
+"suffix": true,
+"word": "Half Holgren"
+},
+"4503": {
+"suffix": true,
+"word": "of Half Vision"
+},
+"4504": {
+"suffix": false,
+"word": "Half Bearer's"
+},
+"4505": {
+"suffix": true,
+"word": "of Mad Witch"
+},
+"4506": {
+"suffix": true,
+"word": "of Archer"
+},
+"4507": {
+"suffix": false,
+"word": "Scaraba"
+},
+"4508": {
+"suffix": true,
+"word": "of Mad Berserker"
+},
+"4509": {
+"suffix": false,
+"word": "Insectproof"
+},
+"4510": {
+"suffix": false,
+"word": "Black-out"
+},
+"4511": {
+"suffix": false,
+"word": "Silentium"
+},
+"4512": {
+"suffix": true,
+"word": "of Acolyte"
+},
+"4513": {
+"suffix": true,
+"word": "of Thief"
+},
+"4514": {
+"suffix": false,
+"word": "Exorcism"
+},
+"4515": {
+"suffix": false,
+"word": "Flora"
+},
+"4516": {
+"suffix": true,
+"word": "of Stone Wall"
+},
+"4517": {
+"suffix": true,
+"word": "of Magician"
+},
+"4518": {
+"suffix": false,
+"word": "Burning"
+},
+"4519": {
+"suffix": false,
+"word": "Seraphim"
+},
+"4520": {
+"suffix": false,
+"word": "Screaming"
+},
+"4521": {
+"suffix": false,
+"word": "Mortal Blow"
+},
+"4522": {
+"suffix": false,
+"word": "Cold"
+},
+"4523": {
+"suffix": false,
+"word": "Aquarius"
+},
+"4524": {
+"suffix": true,
+"word": "of Swordman"
+},
+"4525": {
+"suffix": false,
+"word": "Sweeping"
+},
+"4526": {
+"suffix": true,
+"word": "of Magic Defense"
+},
+"4527": {
+"suffix": true,
+"word": "of Defense"
+},
+"4528": {
+"suffix": false,
+"word": "Mental Power"
+},
+"4529": {
+"suffix": false,
+"word": "Strength"
+},
+"4530": {
+"suffix": true,
+"word": "of Merchant"
+},
+"4531": {
+"suffix": false,
+"word": "Under Curse"
+},
+"4532": {
+"suffix": false,
+"word": "Sprinting"
+},
+"4533": {
+"suffix": false,
+"word": "Blinding"
+},
+"4534": {
+"suffix": false,
+"word": "Water Bomb"
+},
+"4536": {
+"suffix": false,
+"word": "Half Beast"
+},
+"4537": {
+"suffix": false,
+"word": "Half Perfect"
+},
+"4538": {
+"suffix": false,
+"word": "Half Life Stream"
+},
+"4539": {
+"suffix": false,
+"word": "Half Arrogant"
+},
+"4540": {
+"suffix": false,
+"word": "Half Crisis"
+},
+"4541": {
+"suffix": true,
+"word": "of Half Tempest"
+},
+"4542": {
+"suffix": true,
+"word": "of Half Magic Shelter"
+},
+"4543": {
+"suffix": false,
+"word": "Half Arctic"
+},
+"4544": {
+"suffix": false,
+"word": "Half Curse Lift"
+},
+"4545": {
+"suffix": false,
+"word": "Novice"
+},
+"4546": {
+"suffix": false,
+"word": "Screwed"
+},
+"4547": {
+"suffix": false,
+"word": "Half Exceeding"
+},
+"4548": {
+"suffix": false,
+"word": "Half Nessus"
+},
+"4549": {
+"suffix": true,
+"word": "of Half True Sight"
+},
+"4550": {
+"suffix": false,
+"word": "Half Shaft"
+},
+"4556": {
+"suffix": false,
+"word": "Power Ward"
+},
+"4557": {
+"suffix": true,
+"word": "of Spell Power"
+},
+"4559": {
+"suffix": false,
+"word": "Blitz"
+},
+"4560": {
+"suffix": true,
+"word": "of Bragi"
+},
+"4561": {
+"suffix": true,
+"word": "of Magic Protection"
+},
+"4562": {
+"suffix": true,
+"word": "of Infiltration"
+},
+"4563": {
+"suffix": true,
+"word": "of Hydrochloric Acid"
+},
+"4564": {
+"suffix": true,
+"word": "of Gentleman"
+},
+"4565": {
+"suffix": true,
+"word": "of Grand Cross"
+},
+"4566": {
+"suffix": true,
+"word": "of Fortune"
+},
+"4567": {
+"suffix": true,
+"word": "of Bard"
+},
+"4568": {
+"suffix": true,
+"word": "of Gnosis"
+},
+"4569": {
+"suffix": true,
+"word": "of Origin"
+},
+"4570": {
+"suffix": true,
+"word": "of Fast Recovery"
+},
+"4571": {
+"suffix": true,
+"word": "of Bind"
+},
+"4572": {
+"suffix": true,
+"word": "of Solidity"
+},
+"4573": {
+"suffix": true,
+"word": "of Dancer"
+},
+"4574": {
+"suffix": false,
+"word": "Sword Master"
+},
+"4575": {
+"suffix": false,
+"word": "Shortcut"
+},
+"4576": {
+"suffix": false,
+"word": "Educe"
+},
+"4577": {
+"suffix": false,
+"word": "Psychic"
+},
+"4578": {
+"suffix": false,
+"word": "Fear"
+},
+"4579": {
+"suffix": false,
+"word": "Morning Star"
+},
+"4580": {
+"suffix": true,
+"word": "of Devilish"
+},
+"4581": {
+"suffix": false,
+"word": "Toilet"
+},
+"4582": {
+"suffix": false,
+"word": "Stamina"
+},
+"4583": {
+"suffix": true,
+"word": "of Poison Grass"
+},
+"4584": {
+"suffix": false,
+"word": "Vampiric"
+},
+"4585": {
+"suffix": false,
+"word": "Cursed"
+},
+"4586": {
+"suffix": true,
+"word": "of Wind"
+},
+"4587": {
+"suffix": false,
+"word": "Slasher"
+},
+"4588": {
+"suffix": true,
+"word": "of Power"
+},
+"4589": {
+"suffix": true,
+"word": "of Richness"
+},
+"4590": {
+"suffix": true,
+"word": "of Helpless"
+},
+"4591": {
+"suffix": true,
+"word": "of Bloody"
+},
+"4592": {
+"suffix": true,
+"word": "of Stone Curse"
+},
+"4593": {
+"suffix": true,
+"word": "of Shooter"
+},
+"4594": {
+"suffix": true,
+"word": "of Death Blow"
+},
+"4595": {
+"suffix": true,
+"word": "of Acid"
+},
+"4596": {
+"suffix": true,
+"word": "of Intellectual"
+},
+"4597": {
+"suffix": true,
+"word": "of Water"
+},
+"4598": {
+"suffix": true,
+"word": "of Telekinesis"
+},
+"4599": {
+"suffix": true,
+"word": "of Fire"
+},
+"4600": {
+"suffix": true,
+"word": "of Earth"
+},
+"4601": {
+"suffix": true,
+"word": "of Explosion"
+},
+"4602": {
+"suffix": true,
+"word": "of Fury"
+},
+"4603": {
+"suffix": true,
+"word": "Evil Spirit"
+},
+"4604": {
+"suffix": true,
+"word": "Evil God"
+},
+"4605": {
+"suffix": true,
+"word": "of Hunger"
+},
+"4606": {
+"suffix": true,
+"word": "of Revenge"
+},
+"4607": {
+"suffix": true,
+"word": "Librarian"
+},
+"4608": {
+"suffix": false,
+"word": "Knight's"
+},
+"4609": {
+"suffix": false,
+"word": "Knight's"
+},
+"4610": {
+"suffix": true,
+"word": "of Bless"
+},
+"4623": {
+"suffix": false,
+"word": "11th Anniversary"
+},
+"4625": {
+"suffix": false,
+"word": "Sage"
+},
+"4626": {
+"suffix": true,
+"word": "Echo"
+},
+"4627": {
+"suffix": false,
+"word": "Vibration"
+},
+"4628": {
+"suffix": true,
+"word": "of Invisible Horror"
+},
+"4629": {
+"suffix": false,
+"word": "Sterile"
+},
+"4630": {
+"suffix": true,
+"word": "of Time Keeper"
+},
+"4631": {
+"suffix": false,
+"word": "Volant"
+},
+"4632": {
+"suffix": false,
+"word": "Current"
+},
+"4633": {
+"suffix": false,
+"word": "Queen Bird"
+},
+"4634": {
+"suffix": false,
+"word": "Fatal"
+},
+"4635": {
+"suffix": false,
+"word": "Solid"
+},
+"4636": {
+"suffix": true,
+"word": "of Legion"
+},
+"4637": {
+"suffix": true,
+"word": "of Drain"
+},
+"4638": {
+"suffix": false,
+"word": "Plaid"
+},
+"4639": {
+"suffix": true,
+"word": "of Force"
+},
+"4640": {
+"suffix": true,
+"word": "of Intelligence"
+},
+"4641": {
+"suffix": true,
+"word": "of Soul Gathering"
+},
+"4642": {
+"suffix": false,
+"word": "Side Step"
+},
+"4643": {
+"suffix": false,
+"word": "Strike"
+},
+"4644": {
+"suffix": false,
+"word": "Magic Shield"
+},
+"4645": {
+"suffix": false,
+"word": "Physical"
+},
+"4646": {
+"suffix": false,
+"word": "Chimera"
+},
+"4647": {
+"suffix": false,
+"word": "Immortal"
+},
+"4648": {
+"suffix": false,
+"word": "Provocation"
+},
+"4649": {
+"suffix": false,
+"word": "Fatal Blow"
+},
+"4650": {
+"suffix": false,
+"word": "Magic Stun"
+},
+"4651": {
+"suffix": false,
+"word": "Monarch"
+},
+"4652": {
+"suffix": false,
+"word": "Punishment"
+},
+"4653": {
+"suffix": false,
+"word": "Immortal Beast"
+},
+"4654": {
+"suffix": false,
+"word": "Tomb Raider"
+},
+"4655": {
+"suffix": false,
+"word": "Grave Keeper"
+},
+"4656": {
+"suffix": false,
+"word": "Hypnotist"
+},
+"4657": {
+"suffix": false,
+"word": "Flaming"
+},
+"4658": {
+"suffix": true,
+"word": "of Magic"
+},
+"4659": {
+"suffix": false,
+"word": "Adventurer"
+},
+"4660": {
+"suffix": true,
+"word": "of Will"
+},
+"4661": {
+"suffix": true,
+"word": "of Strength"
+},
+"4662": {
+"suffix": false,
+"word": "Trinity"
+},
+"4663": {
+"suffix": false,
+"word": "Pretty"
+},
+"4664": {
+"suffix": false,
+"word": "Pure"
+},
+"4665": {
+"suffix": false,
+"word": "Honey"
+},
+"4666": {
+"suffix": false,
+"word": "Sugar"
+},
+"4667": {
+"suffix": false,
+"word": "Wake"
+},
+"4668": {
+"suffix": false,
+"word": "Silky"
+},
+"4669": {
+"suffix": false,
+"word": "Gust"
+},
+"4670": {
+"suffix": false,
+"word": "Blaze"
+},
+"4671": {
+"suffix": true,
+"word": "Sorcerer's"
+},
+"4672": {
+"suffix": true,
+"word": "Sura's"
+},
+"4673": {
+"suffix": true,
+"word": "Minstrel's"
+},
+"4674": {
+"suffix": true,
+"word": "Guillotine Cross's"
+},
+"4675": {
+"suffix": true,
+"word": "Archbishop's"
+},
+"4676": {
+"suffix": true,
+"word": "Ranger's"
+},
+"4677": {
+"suffix": true,
+"word": "Mechanic's"
+},
+"4678": {
+"suffix": true,
+"word": "Warlock's"
+},
+"4679": {
+"suffix": true,
+"word": "Rune Knight's"
+},
+"4680": {
+"suffix": true,
+"word": "Royal Guard's"
+},
+"4681": {
+"suffix": true,
+"word": "Geneticist's"
+},
+"4682": {
+"suffix": true,
+"word": "Shadow Chaser's"
+},
+"4683": {
+"suffix": true,
+"word": "Wanderer's"
+},
+"4684": {
+"suffix": false,
+"word": "Cross"
+},
+"4685": {
+"suffix": false,
+"word": "Adoramus"
+},
+"4686": {
+"suffix": false,
+"word": "Crimson"
+},
+"4687": {
+"suffix": false,
+"word": "Cluster"
+},
+"4688": {
+"suffix": false,
+"word": "Power Storm"
+},
+"4689": {
+"suffix": false,
+"word": "Ignition"
+},
+"4690": {
+"suffix": false,
+"word": "Drive"
+},
+"4691": {
+"suffix": false,
+"word": "Neo Storm"
+},
+"4692": {
+"suffix": false,
+"word": "Varetyr"
+},
+"4693": {
+"suffix": false,
+"word": "Rampage Blaster"
+},
+"4694": {
+"suffix": false,
+"word": "Decoy"
+},
+"4695": {
+"suffix": false,
+"word": "Rainstorm"
+},
+"4696": {
+"suffix": false,
+"word": "Sound Shock"
+},
+"4697": {
+"suffix": false,
+"word": "Overload"
+},
+"4698": {
+"suffix": false,
+"word": "Boomerang"
+},
+"4699": {
+"suffix": false,
+"word": "Dual Cannon"
+}
+}

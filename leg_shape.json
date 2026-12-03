@@ -1,0 +1,495 @@
+{
+	"_comment": "Leg thickness per class body and leg bone (skeleton units): the 90th percentile of the leg's own points' distance from its bone. Written by the autotest section legshape; read by ModularCharacter.leg_radii (CapeLegs, LegCloth keep cloth clear of it).",
+	"acolyte_f": {
+		"LeftUpperLeg": 0.119,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.119,
+		"RightLowerLeg": 0.1
+	},
+	"acolyte_m": {
+		"LeftUpperLeg": 0.119,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"alchemist_f": {
+		"LeftUpperLeg": 0.084,
+		"LeftLowerLeg": 0.063,
+		"RightUpperLeg": 0.084,
+		"RightLowerLeg": 0.062
+	},
+	"alchemist_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.08,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.081
+	},
+	"archer_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.057,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.058
+	},
+	"archer_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"assassin_cross_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.067,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.067
+	},
+	"assassin_cross_m": {
+		"LeftUpperLeg": 0.099,
+		"LeftLowerLeg": 0.079,
+		"RightUpperLeg": 0.098,
+		"RightLowerLeg": 0.08
+	},
+	"assassin_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.059,
+		"RightUpperLeg": 0.116,
+		"RightLowerLeg": 0.058
+	},
+	"assassin_m": {
+		"LeftUpperLeg": 0.102,
+		"LeftLowerLeg": 0.065,
+		"RightUpperLeg": 0.105,
+		"RightLowerLeg": 0.065
+	},
+	"bard_m": {
+		"LeftUpperLeg": 0.119,
+		"LeftLowerLeg": 0.096,
+		"RightUpperLeg": 0.119,
+		"RightLowerLeg": 0.096
+	},
+	"blacksmith_f": {
+		"LeftUpperLeg": 0.068,
+		"LeftLowerLeg": 0.077,
+		"RightUpperLeg": 0.067,
+		"RightLowerLeg": 0.077
+	},
+	"blacksmith_m": {
+		"LeftUpperLeg": 0.078,
+		"LeftLowerLeg": 0.087,
+		"RightUpperLeg": 0.078,
+		"RightLowerLeg": 0.086
+	},
+	"champion_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.083,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.091
+	},
+	"champion_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"clown_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"creator_f": {
+		"LeftUpperLeg": 0.088,
+		"LeftLowerLeg": 0.053,
+		"RightUpperLeg": 0.087,
+		"RightLowerLeg": 0.052
+	},
+	"creator_m": {
+		"LeftUpperLeg": 0.101,
+		"LeftLowerLeg": 0.099,
+		"RightUpperLeg": 0.101,
+		"RightLowerLeg": 0.099
+	},
+	"crusader_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.071,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.07
+	},
+	"crusader_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.073,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.073
+	},
+	"dancer_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.116,
+		"RightLowerLeg": 0.095
+	},
+	"druid_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.07,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.071
+	},
+	"druid_m": {
+		"LeftUpperLeg": 0.115,
+		"LeftLowerLeg": 0.075,
+		"RightUpperLeg": 0.115,
+		"RightLowerLeg": 0.075
+	},
+	"gunslinger_f": {
+		"LeftUpperLeg": 0.118,
+		"LeftLowerLeg": 0.063,
+		"RightUpperLeg": 0.116,
+		"RightLowerLeg": 0.065
+	},
+	"gunslinger_m": {
+		"LeftUpperLeg": 0.117,
+		"LeftLowerLeg": 0.088,
+		"RightUpperLeg": 0.116,
+		"RightLowerLeg": 0.088
+	},
+	"gypsy_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"high_priest_f": {
+		"LeftUpperLeg": 0.077,
+		"LeftLowerLeg": 0.048,
+		"RightUpperLeg": 0.079,
+		"RightLowerLeg": 0.048
+	},
+	"high_priest_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"high_wizard_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.073,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.073
+	},
+	"high_wizard_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.073,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.075
+	},
+	"hunter_f": {
+		"LeftUpperLeg": 0.069,
+		"LeftLowerLeg": 0.058,
+		"RightUpperLeg": 0.069,
+		"RightLowerLeg": 0.058
+	},
+	"hunter_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.077,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.077
+	},
+	"knight_f": {
+		"LeftUpperLeg": 0.095,
+		"LeftLowerLeg": 0.064,
+		"RightUpperLeg": 0.096,
+		"RightLowerLeg": 0.065
+	},
+	"knight_m": {
+		"LeftUpperLeg": 0.087,
+		"LeftLowerLeg": 0.068,
+		"RightUpperLeg": 0.086,
+		"RightLowerLeg": 0.068
+	},
+	"lord_knight_f": {
+		"LeftUpperLeg": 0.077,
+		"LeftLowerLeg": 0.059,
+		"RightUpperLeg": 0.077,
+		"RightLowerLeg": 0.059
+	},
+	"lord_knight_m": {
+		"LeftUpperLeg": 0.11,
+		"LeftLowerLeg": 0.065,
+		"RightUpperLeg": 0.107,
+		"RightLowerLeg": 0.065
+	},
+	"mage_f": {
+		"LeftUpperLeg": 0.09,
+		"LeftLowerLeg": 0.07,
+		"RightUpperLeg": 0.09,
+		"RightLowerLeg": 0.071
+	},
+	"mage_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"merchant_f": {
+		"LeftUpperLeg": 0.09,
+		"LeftLowerLeg": 0.12,
+		"RightUpperLeg": 0.09,
+		"RightLowerLeg": 0.12
+	},
+	"merchant_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.087,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.086
+	},
+	"monk_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.05,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.049
+	},
+	"monk_m": {
+		"LeftUpperLeg": 0.088,
+		"LeftLowerLeg": 0.075,
+		"RightUpperLeg": 0.088,
+		"RightLowerLeg": 0.075
+	},
+	"ninja_f": {
+		"LeftUpperLeg": 0.115,
+		"LeftLowerLeg": 0.06,
+		"RightUpperLeg": 0.113,
+		"RightLowerLeg": 0.061
+	},
+	"ninja_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"novice_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.077,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.075
+	},
+	"novice_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"npc_kafra_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.054,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.056
+	},
+	"npc_guard_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.073,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"paladin_f": {
+		"LeftUpperLeg": 0.098,
+		"LeftLowerLeg": 0.06,
+		"RightUpperLeg": 0.098,
+		"RightLowerLeg": 0.06
+	},
+	"paladin_m": {
+		"LeftUpperLeg": 0.116,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.114,
+		"RightLowerLeg": 0.1
+	},
+	"priest_f": {
+		"LeftUpperLeg": 0.072,
+		"LeftLowerLeg": 0.047,
+		"RightUpperLeg": 0.072,
+		"RightLowerLeg": 0.047
+	},
+	"priest_m": {
+		"LeftUpperLeg": 0.109,
+		"LeftLowerLeg": 0.073,
+		"RightUpperLeg": 0.108,
+		"RightLowerLeg": 0.073
+	},
+	"professor_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.06,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.06
+	},
+	"professor_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"rogue_f": {
+		"LeftUpperLeg": 0.111,
+		"LeftLowerLeg": 0.059,
+		"RightUpperLeg": 0.111,
+		"RightLowerLeg": 0.059
+	},
+	"rogue_m": {
+		"LeftUpperLeg": 0.105,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.105,
+		"RightLowerLeg": 0.1
+	},
+	"sage_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"sage_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"sniper_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.071,
+		"RightUpperLeg": 0.119,
+		"RightLowerLeg": 0.071
+	},
+	"sniper_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"soul_linker_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.053,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.052
+	},
+	"soul_linker_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"stalker_f": {
+		"LeftUpperLeg": 0.074,
+		"LeftLowerLeg": 0.056,
+		"RightUpperLeg": 0.07,
+		"RightLowerLeg": 0.056
+	},
+	"stalker_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.059,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.058
+	},
+	"star_gladiator_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.058,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.058
+	},
+	"star_gladiator_m": {
+		"LeftUpperLeg": 0.113,
+		"LeftLowerLeg": 0.086,
+		"RightUpperLeg": 0.116,
+		"RightLowerLeg": 0.086
+	},
+	"summoner_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.078,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.078
+	},
+	"summoner_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.079,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.08
+	},
+	"super_novice_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.076,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.076
+	},
+	"super_novice_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.092,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.093
+	},
+	"swordman_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.06,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.06
+	},
+	"swordman_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.073,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.074
+	},
+	"taekwon_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.063,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.063
+	},
+	"taekwon_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"thief_f": {
+		"LeftUpperLeg": 0.104,
+		"LeftLowerLeg": 0.065,
+		"RightUpperLeg": 0.105,
+		"RightLowerLeg": 0.065
+	},
+	"thief_m": {
+		"LeftUpperLeg": 0.119,
+		"LeftLowerLeg": 0.083,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.084
+	},
+	"wereraptor_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"werewolf_m": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"whitesmith_f": {
+		"LeftUpperLeg": 0.073,
+		"LeftLowerLeg": 0.075,
+		"RightUpperLeg": 0.073,
+		"RightLowerLeg": 0.075
+	},
+	"whitesmith_m": {
+		"LeftUpperLeg": 0.097,
+		"LeftLowerLeg": 0.089,
+		"RightUpperLeg": 0.097,
+		"RightLowerLeg": 0.089
+	},
+	"wizard_f": {
+		"LeftUpperLeg": 0.12,
+		"LeftLowerLeg": 0.1,
+		"RightUpperLeg": 0.12,
+		"RightLowerLeg": 0.1
+	},
+	"wizard_m": {
+		"LeftUpperLeg": 0.103,
+		"LeftLowerLeg": 0.079,
+		"RightUpperLeg": 0.103,
+		"RightLowerLeg": 0.079
+	}
+}

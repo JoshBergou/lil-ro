@@ -1,0 +1,23 @@
+{
+ "_about": "Turning parts of imported RO props placed differently from their model data (scripts/maps/ro_props.gd): per model (the end of its res:// path), per part index: turn (degrees x, y, z) about the point `about`, then move that point to `to` (model space, metres).",
+ "프론테라/교역소.glb": {
+  "0": {
+   "turn": [
+    -90,
+    0,
+    0
+   ],
+   "about": [
+    0.0,
+    12.18,
+    0.02
+   ],
+   "to": [
+    0.0,
+    11.55,
+    2.67
+   ],
+   "why": "owner 2026-10-21: the blacksmith house's windmill lay flat across the roof (its data turns it about the pole); its sails now stand up on the gable end, turning about a horizontal axle; owner 2026-10-21: lowered 0.63 m so the hub sits on the gable below the ridge (it floated above the roof); the lowest tip still clears the porch roof"
+  }
+ }
+}

@@ -1,0 +1,973 @@
+{
+"_doc": "NPC cut-in portraits: 'map|name@x,y' (that NPC) or 'map|name' (any of that name) -> [illustration, RO position 0 left / 1 middle / 2 right]. tools/import_cutins.py; images in ro_import/illust (client) or assets/ui/illust (the owner's).",
+"npcs": {
+"1@cata|Ancient Hero's Soul": [
+"ins_cata_champ_n",
+2
+],
+"1@cata|Ancient Hero's Soul@176,119": [
+"ins_cata_champ_n",
+2
+],
+"2@cata|Ancient Hero's Soul": [
+"ins_cata_champ_s",
+2
+],
+"2@cata|Ancient Hero's Soul@80,63": [
+"ins_cata_champ_s",
+2
+],
+"airplane|Airship Captain": [
+"fly_trock",
+2
+],
+"airplane|Airship Captain@236,163": [
+"fly_trock",
+2
+],
+"airport|Freight Manager": [
+"ein_soldier",
+1
+],
+"airport|Freight Manager@148,41": [
+"ein_soldier",
+1
+],
+"alb2trea|Kafra Employee": [
+"kafra_01",
+2
+],
+"alb2trea|Kafra Employee@59,69": [
+"kafra_01",
+2
+],
+"alberta|Guide": [
+"prt_soldier",
+2
+],
+"alberta|Guide@23,238": [
+"prt_soldier",
+2
+],
+"alberta|Kafra Employee": [
+"kafra_02",
+2
+],
+"alberta|Kafra Employee@113,60": [
+"kafra_06",
+2
+],
+"alberta|Kafra Employee@26,229": [
+"orleans_6",
+0
+],
+"alberta|Kafra Employee@28,229": [
+"kafra_02",
+2
+],
+"alberta|Kafra Voting Staff": [
+"kafra_01",
+2
+],
+"alberta|Kafra Voting Staff@119,70": [
+"kafra_01",
+2
+],
+"alde_alche|Master Alchemist": [
+"job_alche_vincent",
+2
+],
+"alde_alche|Master Alchemist@101,184": [
+"job_alche_vincent",
+2
+],
+"aldeba_in|Kafra Jasmine": [
+"kafra_03",
+2
+],
+"aldeba_in|Kafra Jasmine@24,245": [
+"kafra_03",
+2
+],
+"aldeba_in|Kafra Service": [
+"kafra_01",
+2
+],
+"aldeba_in|Kafra Service@142,238": [
+"kafra_04",
+2
+],
+"aldeba_in|Kafra Service@83,245": [
+"kafra_02",
+2
+],
+"aldeba_in|Kafra Service@84,166": [
+"kafra_01",
+2
+],
+"aldeba_in|Kafra Service@91,244": [
+"kafra_06",
+2
+],
+"aldeba_in|Kafra Service@96,181": [
+"kafra_05",
+2
+],
+"aldebaran|Kafra Employee": [
+"kafra_05",
+2
+],
+"aldebaran|Kafra Employee@143,119": [
+"kafra_05",
+2
+],
+"aldebaran|Kafra Voting Staff": [
+"kafra_01",
+2
+],
+"aldebaran|Kafra Voting Staff@145,102": [
+"kafra_01",
+2
+],
+"aldebaran|Soldier": [
+"prt_soldier",
+2
+],
+"aldebaran|Soldier@133,108": [
+"prt_soldier",
+2
+],
+"aldebaran|Soldier@139,63": [
+"prt_soldier",
+2
+],
+"amatsu|Kafra Employee": [
+"kafra_02",
+2
+],
+"amatsu|Kafra Employee@102,149": [
+"kafra_02",
+2
+],
+"ayothaya|Kafra Employee": [
+"kafra_02",
+2
+],
+"ayothaya|Kafra Employee@212,169": [
+"kafra_02",
+2
+],
+"brasilis|Kafra Employee": [
+"kafra_01",
+2
+],
+"brasilis|Kafra Employee@197,221": [
+"kafra_01",
+2
+],
+"cmd_fild07|Kafra Employee": [
+"kafra_07",
+2
+],
+"cmd_fild07|Kafra Employee@136,134": [
+"kafra_07",
+2
+],
+"cmd_in02|Kafra Employee": [
+"kafra_07",
+2
+],
+"cmd_in02|Kafra Employee@146,180": [
+"kafra_07",
+2
+],
+"comodo|Kachua": [
+"katsua03",
+2
+],
+"comodo|Kachua@219,158": [
+"katsua03",
+2
+],
+"comodo|Kafra Employee": [
+"kafra_07",
+2
+],
+"comodo|Kafra Employee@195,150": [
+"kafra_07",
+2
+],
+"comodo|Wandering Bard": [
+"job_bard_aiolo01",
+2
+],
+"comodo|Wandering Bard@226,123": [
+"job_bard_aiolo01",
+2
+],
+"einbech|Buender Hikeman": [
+"ein_hicman",
+2
+],
+"einbech|Buender Hikeman@165,105": [
+"ein_hicman",
+2
+],
+"einbech|Guide": [
+"ein_soldier",
+2
+],
+"einbech|Guide@67,37": [
+"ein_soldier",
+2
+],
+"einbech|Kafra Employee": [
+"kafra_08",
+2
+],
+"einbech|Kafra Employee@181,132": [
+"kafra_08",
+2
+],
+"einbroch|Guide": [
+"ein_soldier",
+2
+],
+"einbroch|Guide@72,202": [
+"ein_soldier",
+2
+],
+"einbroch|Kafra Employee": [
+"kafra_08",
+2
+],
+"einbroch|Kafra Employee@242,205": [
+"kafra_08",
+2
+],
+"einbroch|Kafra Employee@59,203": [
+"kafra_09",
+2
+],
+"gef_fild10|Kafra Employee": [
+"kafra_02",
+2
+],
+"gef_fild10|Kafra Employee@73,340": [
+"kafra_02",
+2
+],
+"gef_tower|White Dog": [
+"job_wizard_maria01",
+2
+],
+"gef_tower|White Dog@107,36": [
+"job_wizard_maria01",
+2
+],
+"geffen|Bard": [
+"bard_eland01",
+2
+],
+"geffen|Bard@132,38": [
+"bard_eland01",
+2
+],
+"geffen|Guide": [
+"gef_soldier",
+2
+],
+"geffen|Guide@203,116": [
+"gef_soldier",
+2
+],
+"geffen|Kafra Employee": [
+"kafra_03",
+2
+],
+"geffen|Kafra Employee@120,62": [
+"kafra_03",
+2
+],
+"geffen|Kafra Employee@203,123": [
+"kafra_04",
+2
+],
+"geffen|Kafra Voting Staff": [
+"kafra_01",
+2
+],
+"geffen|Kafra Voting Staff@122,37": [
+"kafra_01",
+2
+],
+"gonryun|Kafra Employee": [
+"kafra_02",
+2
+],
+"gonryun|Kafra Employee@159,122": [
+"kafra_02",
+2
+],
+"hu_in01|Alex": [
+"hu_alex02",
+2
+],
+"hu_in01|Alex@158,84": [
+"hu_laura03",
+2
+],
+"hu_in01|Alex@19,161": [
+"hu_alex02",
+2
+],
+"hu_in01|Herico": [
+"heri1",
+2
+],
+"hu_in01|Herico@256,40": [
+"heri1",
+2
+],
+"hu_in01|Laura": [
+"hu_laura01",
+2
+],
+"hu_in01|Laura@14,11": [
+"hu_laura01",
+2
+],
+"hu_in01|Laura@159,84": [
+"hu_laura03",
+2
+],
+"hugel|Cool Event Corp. Staff": [
+"zonda_01",
+2
+],
+"hugel|Cool Event Corp. Staff@88,168": [
+"zonda_01",
+2
+],
+"hugel|Shede": [
+"siide2",
+2
+],
+"hugel|Shede@70,137": [
+"siide2",
+2
+],
+"ice_dun02|Man Stuck in Ice": [
+"ra_magic3",
+2
+],
+"ice_dun02|Man Stuck in Ice@120,105": [
+"ra_magic3",
+2
+],
+"ice_dun04|Frozen Boy": [
+"ra_sboy",
+2
+],
+"ice_dun04|Frozen Boy@33,166": [
+"ra_sboy",
+2
+],
+"izlu2dun|Kafra Employee": [
+"kafra_03",
+2
+],
+"izlu2dun|Kafra Employee@106,58": [
+"kafra_03",
+2
+],
+"izlude|Academy Student": [
+"nov_lumin01",
+2
+],
+"izlude|Academy Student@140,249": [
+"nov_lumin01",
+2
+],
+"izlude|Airship": [
+"nov_lumin01",
+2
+],
+"izlude|Airship@179,75": [
+"nov_lumin01",
+2
+],
+"izlude|Arena": [
+"nov_lumin01",
+2
+],
+"izlude|Arena@207,167": [
+"nov_lumin01",
+2
+],
+"izlude|Bulletin Board": [
+"nov_lumin01",
+2
+],
+"izlude|Bulletin Board@45,94": [
+"nov_lumin01",
+2
+],
+"izlude|Captain Carocc": [
+"fly_trock",
+2
+],
+"izlude|Captain Carocc@198,213": [
+"fly_trock",
+2
+],
+"izlude|Guide": [
+"prt_soldier",
+2
+],
+"izlude|Information Staff": [
+"nov_lumin03",
+2
+],
+"izlude|Information Staff@120,207": [
+"nov_lumin03",
+2
+],
+"job_duncer|Aile": [
+"job_dancer_eir01",
+2
+],
+"job_duncer|Aile@43,93": [
+"job_dancer_eir01",
+2
+],
+"kh_kiehl02|Kiehl": [
+"kh_kiel01",
+2
+],
+"kh_kiehl02|Kiehl@50,52": [
+"kh_kiel01",
+2
+],
+"kh_mansion|Allysia": [
+"kh_ellisia",
+2
+],
+"kh_mansion|Allysia@18,30": [
+"kh_ellisia",
+2
+],
+"kh_mansion|Kiel Hyre": [
+"kh_kyel02",
+2
+],
+"kh_mansion|Kiel Hyre@22,28": [
+"kh_kyel02",
+2
+],
+"kh_school|Beautiful Lady": [
+"kh_ellisia",
+2
+],
+"kh_school|Beautiful Lady@119,149": [
+"kh_ellisia",
+2
+],
+"kh_school|Beautiful Lady@122,186": [
+"kh_ellisia",
+2
+],
+"kh_school|Cute Student": [
+"kh_elly03",
+2
+],
+"kh_school|Cute Student@179,39": [
+"kh_elly03",
+2
+],
+"lhz_in01|Young Man": [
+"lhz_kaz10",
+2
+],
+"lhz_in01|Young Man@174,258": [
+"lhz_kaz10",
+2
+],
+"lhz_in02|Digotz": [
+"lhz_diguts01",
+2
+],
+"lhz_in02|Digotz@201,210": [
+"lhz_diguts01",
+2
+],
+"lhz_in02|Kafra Employee": [
+"kafra_09",
+2
+],
+"lhz_in02|Kafra Employee@237,284": [
+"kafra_09",
+2
+],
+"lighthalzen|Cool Event Corp Staff": [
+"zonda_01",
+2
+],
+"lighthalzen|Cool Event Corp Staff@94,248": [
+"zonda_01",
+2
+],
+"lighthalzen|Guide": [
+"ein_soldier",
+2
+],
+"lighthalzen|Guide@207,310": [
+"ein_soldier",
+2
+],
+"lighthalzen|Kafra Employee": [
+"kafra_08",
+2
+],
+"lighthalzen|Kafra Employee@164,100": [
+"kafra_08",
+2
+],
+"lighthalzen|Kafra Employee@191,320": [
+"kafra_09",
+2
+],
+"lighthalzen|Kafra Voting Staff": [
+"zonda_01",
+2
+],
+"lighthalzen|Kafra Voting Staff@163,60": [
+"zonda_01",
+2
+],
+"lighthalzen|Maku": [
+"lhz_macu06",
+2
+],
+"lighthalzen|Maku@337,232": [
+"lhz_macu06",
+2
+],
+"louyang|Kafra Employee": [
+"kafra_01",
+2
+],
+"louyang|Kafra Employee@210,104": [
+"kafra_01",
+2
+],
+"mid_campin|Hibba Agip": [
+"ep13_captin_edq",
+2
+],
+"mid_campin|Hibba Agip@90,121": [
+"ep13_captin_edq",
+2
+],
+"mid_camp|Expedition Messenger": [
+"ep13_shadow_edq",
+2
+],
+"mid_camp|Expedition Messenger@206,286": [
+"ep13_shadow_edq",
+2
+],
+"mid_camp|Mr. Kidd": [
+"mocseal_kid01",
+2
+],
+"mid_camp|Mr. Kidd@199,311": [
+"mocseal_kid01",
+2
+],
+"mjolnir_02|Kafra Employee": [
+"kafra_02",
+2
+],
+"mjolnir_02|Kafra Employee@83,362": [
+"kafra_02",
+2
+],
+"moc_ruins|Kafra Employee": [
+"kafra_04",
+2
+],
+"moc_ruins|Kafra Employee@59,157": [
+"kafra_04",
+2
+],
+"moc_ruins|Kafra Voting Staff": [
+"kafra_01",
+2
+],
+"moc_ruins|Kafra Voting Staff@104,133": [
+"kafra_01",
+2
+],
+"monk_test|Friar Patrick": [
+"ins_cata_pri_n",
+2
+],
+"monk_test|Friar Patrick@309,146": [
+"ins_cata_pri_n",
+2
+],
+"morocc|Guide": [
+"moc_soldier",
+2
+],
+"morocc|Guide@153,286": [
+"moc_soldier",
+2
+],
+"morocc|Kafra": [
+"kafra_04",
+2
+],
+"morocc|Kafra Employee": [
+"kafra_05",
+2
+],
+"morocc|Kafra Employee@156,97": [
+"kafra_05",
+2
+],
+"morocc|Kafra@160,258": [
+"kafra_04",
+2
+],
+"morocc|Wickebine": [
+"job_black_hucke03",
+2
+],
+"morocc|Wickebine@27,112": [
+"job_black_hucke03",
+2
+],
+"moscovia|Kafra Employee": [
+"kafra_04",
+2
+],
+"moscovia|Kafra Employee@223,191": [
+"kafra_04",
+2
+],
+"pay_arche|Guide": [
+"pay_soldier",
+2
+],
+"pay_arche|Guide@85,30": [
+"pay_soldier",
+2
+],
+"pay_arche|Kafra Employee": [
+"kafra_03",
+2
+],
+"pay_arche|Kafra Employee@55,123": [
+"kafra_03",
+2
+],
+"payon_in02|Hunter": [
+"job_huntermaster",
+2
+],
+"payon_in02|Hunter@21,31": [
+"job_huntermaster",
+2
+],
+"payon|Guide": [
+"pay_soldier",
+2
+],
+"payon|Guide@162,67": [
+"pay_soldier",
+2
+],
+"payon|Kafra Employee": [
+"kafra_05",
+2
+],
+"payon|Kafra Employee@175,226": [
+"kafra_02",
+2
+],
+"payon|Kafra Employee@181,104": [
+"kafra_05",
+2
+],
+"payon|Kafra Voting Staff": [
+"kafra_01",
+2
+],
+"payon|Kafra Voting Staff@158,182": [
+"kafra_01",
+2
+],
+"prontera|Guide": [
+"prt_soldier",
+2
+],
+"prontera|Guide@154,187": [
+"prt_soldier",
+2
+],
+"prontera|Kafra Employee": [
+"kafra_06",
+2
+],
+"prontera|Kafra Employee@146,89": [
+"kafra_01",
+2
+],
+"prontera|Kafra Employee@151,29": [
+"kafra_03",
+2
+],
+"prontera|Kafra Employee@152,326": [
+"kafra_06",
+2
+],
+"prontera|Kafra Employee@248,42": [
+"kafra_02",
+2
+],
+"prontera|Kafra Employee@282,200": [
+"kafra_04",
+2
+],
+"prontera|Kafra Employee@29,207": [
+"kafra_05",
+2
+],
+"prontera|Kafra Voting Staff": [
+"kafra_01",
+2
+],
+"prontera|Kafra Voting Staff@164,125": [
+"kafra_01",
+2
+],
+"prontera|Tialfi": [
+"god_tialpi01",
+2
+],
+"prontera|Tialfi@124,297": [
+"god_tialpi01",
+2
+],
+"prt_church|Bishop": [
+"wedding_bomars03",
+2
+],
+"prt_church|Bishop@100,128": [
+"wedding_bomars03",
+2
+],
+"prt_church|Wedding Staff": [
+"wedding_marry02",
+2
+],
+"prt_church|Wedding Staff@97,100": [
+"wedding_marry02",
+2
+],
+"prt_fild05|Kafra Employee": [
+"kafra_04",
+2
+],
+"prt_fild05|Kafra Employee@290,224": [
+"kafra_04",
+2
+],
+"prt_fild08|Bard": [
+"god_nelluad02",
+2
+],
+"prt_fild08|Bard@175,374": [
+"god_nelluad02",
+2
+],
+"prt_in|Archeologist": [
+"mets_alpha",
+2
+],
+"prt_in|Archeologist@227,45": [
+"mets_alpha",
+2
+],
+"prtg_cas05|Guardian": [
+"kafra_01",
+2
+],
+"prtg_cas05|Guardian@36,37": [
+"kafra_01",
+2
+],
+"ra_temin|High Priest Zhed": [
+"ra_gman",
+2
+],
+"ra_temin|High Priest Zhed@277,159": [
+"ra_gman",
+2
+],
+"ra_temin|Panno": [
+"ra_fano02",
+2
+],
+"ra_temin|Panno@170,46": [
+"ra_fano02",
+2
+],
+"ra_temin|hidden1": [
+"ra_gwoman",
+2
+],
+"ra_temin|hidden1@288,151": [
+"ra_gwoman",
+2
+],
+"ra_temple|Nemma": [
+"ra_nemma01",
+2
+],
+"ra_temple|Nemma@116,174": [
+"ra_nemma01",
+2
+],
+"ra_temple|Niren": [
+"ra_gwoman",
+2
+],
+"ra_temple|Niren@165,57": [
+"ra_gwoman",
+2
+],
+"ra_temsky|Pope": [
+"ra_bishop",
+2
+],
+"ra_temsky|Pope@99,99": [
+"ra_bishop",
+2
+],
+"rachel|Cool Event Corp. Staff": [
+"zonda_01",
+2
+],
+"rachel|Cool Event Corp. Staff@109,138": [
+"zonda_01",
+2
+],
+"rachel|Sincere Follower Urstia": [
+"ra_usti1",
+2
+],
+"rachel|Sincere Follower Urstia@157,183": [
+"ra_usti1",
+2
+],
+"spl_in01|Wandering Poet": [
+"god_nelluad02",
+2
+],
+"spl_in01|Wandering Poet@172,225": [
+"god_nelluad02",
+2
+],
+"umbala|Kafra Employee": [
+"kafra_07",
+2
+],
+"umbala|Kafra Employee@87,160": [
+"kafra_07",
+2
+],
+"veins|Cool Event Corp. Staff": [
+"zonda_01",
+2
+],
+"veins|Cool Event Corp. Staff@208,128": [
+"zonda_01",
+2
+],
+"xmas|Snowman": [
+"rutie_snownow01",
+2
+],
+"xmas|Snowman@134,112": [
+"rutie_snownow01",
+2
+],
+"yuno_in02|Dean of the Academy": [
+"job_sage_kayron",
+2
+],
+"yuno_in02|Dean of the Academy@38,61": [
+"job_sage_kayron",
+2
+],
+"yuno_in04|Passionate Student": [
+"lhz_benkaistin02",
+2
+],
+"yuno_in04|Passionate Student@96,106": [
+"lhz_benkaistin02",
+2
+],
+"yuno_in04|Suspicious Man": [
+"oliver_pre",
+2
+],
+"yuno_in04|Suspicious Man@169,123": [
+"oliver_pre",
+2
+],
+"yuno_pre|Mr. President": [
+"lhz_karl",
+2
+],
+"yuno_pre|Mr. President@69,79": [
+"lhz_karl",
+2
+],
+"yuno|Kafra Employee": [
+"kafra_08",
+2
+],
+"yuno|Kafra Employee@152,187": [
+"kafra_08",
+2
+],
+"yuno|Kafra Employee@277,221": [
+"kafra_09",
+2
+],
+"yuno|Kafra Employee@327,108": [
+"kafra_08",
+2
+],
+"yuno|Kafra Voting Staff": [
+"kafra_01",
+2
+],
+"yuno|Kafra Voting Staff@162,191": [
+"kafra_01",
+2
+],
+"yuno|Odd Grandma": [
+"kh_ellisia_port",
+1
+],
+"yuno|Odd Grandma@257,140": [
+"kh_ellisia_port",
+1
+]
+}
+}

@@ -1,0 +1,5121 @@
+{
+"AC_CHARGEARROW": {
+"auto": true,
+"kind": "melee",
+"mult": "(100)+(50)"
+},
+"AC_CONCENTRATION": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_CONCENTRATE",
+"time": [
+60.0,
+80.0,
+100.0,
+120.0,
+140.0,
+160.0,
+180.0,
+200.0,
+220.0,
+240.0
+],
+"value": "lv"
+},
+"AC_DOUBLE": {
+"auto": true,
+"hits": [
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2
+],
+"kind": "melee",
+"mult": "(100)+(10 * (lv - 1))"
+},
+"AC_OWL": {
+"auto": true,
+"kind": "passive"
+},
+"AC_SHOWER": {
+"auto": true,
+"ground": true,
+"kind": "aoe_target",
+"magic": false,
+"mult": "(100)+(-25 + 5 * lv)",
+"radius": 1.75
+},
+"AC_VULTURE": {
+"auto": true,
+"kind": "passive"
+},
+"AL_ANGELUS": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_ANGELUS",
+"time": [
+30.0,
+60.0,
+90.0,
+120.0,
+150.0,
+180.0,
+210.0,
+240.0,
+270.0,
+300.0
+],
+"value": "lv"
+},
+"AL_BLESSING": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_BLESSING",
+"time": [
+60.0,
+80.0,
+100.0,
+120.0,
+140.0,
+160.0,
+180.0,
+200.0,
+220.0,
+240.0
+],
+"value": "lv"
+},
+"AL_CRUCIS": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_SIGNUMCRUCIS",
+"time": [
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0
+],
+"value": "lv"
+},
+"AL_DECAGI": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_DECREASEAGI",
+"time": [
+40.0,
+50.0,
+60.0,
+70.0,
+80.0,
+90.0,
+100.0,
+110.0,
+120.0,
+130.0
+],
+"value": "lv"
+},
+"AL_DEMONBANE": {
+"auto": true,
+"kind": "passive"
+},
+"AL_DP": {
+"auto": true,
+"kind": "passive"
+},
+"AL_HOLYLIGHT": {
+"auto": true,
+"element": "Holy",
+"kind": "magic",
+"mult": "(100)+(25)"
+},
+"AL_INCAGI": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_INCREASEAGI",
+"time": [
+60.0,
+80.0,
+100.0,
+120.0,
+140.0,
+160.0,
+180.0,
+200.0,
+220.0,
+240.0
+],
+"value": "lv"
+},
+"AL_RUWACH": {
+"auto": true,
+"element": "Holy",
+"kind": "party_buff",
+"sc": "SC_RUWACH",
+"time": [
+10.0
+],
+"value": "lv"
+},
+"AM_ACIDTERROR": {
+"auto": true,
+"effects": [
+{
+"chance": "(lv*3)",
+"sc": "SC_BLEEDING",
+"time": [
+120.0,
+120.0,
+120.0,
+120.0,
+120.0
+]
+}
+],
+"element": "Neutral",
+"kind": "ranged",
+"mult": "(100)+(-50 + 50 * lv)"
+},
+"AM_AXEMASTERY": {
+"auto": true,
+"kind": "passive"
+},
+"AM_BIOETHICS": {
+"auto": true,
+"kind": "passive"
+},
+"AM_CP_ARMOR": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_CP_ARMOR",
+"time": [
+120.0,
+240.0,
+360.0,
+480.0,
+600.0
+],
+"value": "lv"
+},
+"AM_CP_HELM": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_CP_HELM",
+"time": [
+120.0,
+240.0,
+360.0,
+480.0,
+600.0
+],
+"value": "lv"
+},
+"AM_CP_SHIELD": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_CP_SHIELD",
+"time": [
+120.0,
+240.0,
+360.0,
+480.0,
+600.0
+],
+"value": "lv"
+},
+"AM_CP_WEAPON": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_CP_WEAPON",
+"time": [
+120.0,
+240.0,
+360.0,
+480.0,
+600.0
+],
+"value": "lv"
+},
+"AM_LEARNINGPOTION": {
+"auto": true,
+"kind": "passive"
+},
+"ASC_BREAKER": {
+"auto": true,
+"kind": "ranged",
+"mult": "(100)+(-100 + 100 * lv)"
+},
+"ASC_EDP": {
+"auto": true,
+"element": "Poison",
+"kind": "buff",
+"sc": "SC_EDP",
+"time": [
+40.0,
+45.0,
+50.0,
+55.0,
+60.0
+],
+"value": "lv"
+},
+"ASC_KATAR": {
+"auto": true,
+"kind": "passive"
+},
+"ASC_METEORASSAULT": {
+"auto": true,
+"effects": [
+{
+"chance": "(5+lv*5)",
+"sc": "SC_BLIND",
+"time": [
+30.0,
+5.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0
+]
+},
+{
+"chance": "(5+lv*5)",
+"sc": "SC_STUN",
+"time": [
+30.0,
+5.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0
+]
+},
+{
+"chance": "(5+lv*5)",
+"sc": "SC_BLEEDING",
+"time": [
+30.0,
+5.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0
+]
+}
+],
+"kind": "aoe_self",
+"magic": false,
+"mult": "(100)+(-60 + 40 * lv)",
+"radius": 1.75
+},
+"AS_CLOAKING": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_CLOAKING",
+"time": [
+0.5,
+1.0,
+2.0,
+3.0,
+4.0,
+5.0,
+6.0,
+7.0,
+8.0,
+9.0
+],
+"value": "lv"
+},
+"AS_ENCHANTPOISON": {
+"ally": true,
+"auto": true,
+"element": "Poison",
+"kind": "buff",
+"sc": "SC_ENCPOISON",
+"time": [
+30.0,
+45.0,
+60.0,
+75.0,
+90.0,
+105.0,
+120.0,
+135.0,
+150.0,
+165.0
+],
+"value": "lv"
+},
+"AS_GRIMTOOTH": {
+"auto": true,
+"effects": [
+{
+"chance": "100",
+"sc": "SC_QUAGMIRE",
+"time": [
+1.0,
+1.0,
+1.0,
+1.0,
+1.0
+]
+}
+],
+"kind": "aoe_target",
+"magic": false,
+"mult": "(100)+(20 * lv)",
+"radius": 1.05
+},
+"AS_KATAR": {
+"auto": true,
+"kind": "passive"
+},
+"AS_LEFT": {
+"auto": true,
+"kind": "passive"
+},
+"AS_POISONREACT": {
+"auto": true,
+"element": "Neutral",
+"kind": "melee",
+"mult": "100"
+},
+"AS_RIGHT": {
+"auto": true,
+"kind": "passive"
+},
+"AS_SONICACCEL": {
+"auto": true,
+"kind": "passive"
+},
+"AS_SONICBLOW": {
+"auto": true,
+"effects": [
+{
+"chance": "(4 * lv + 20)",
+"sc": "SC_STUN",
+"time": [
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0
+]
+}
+],
+"hits": [
+8,
+8,
+8,
+8,
+8,
+8,
+8,
+8,
+8,
+8
+],
+"kind": "melee",
+"mult": "(100)+(200 + 50 * lv)",
+"split": true
+},
+"AS_SPLASHER": {
+"auto": true,
+"chance": "100",
+"kind": "debuff",
+"sc": "SC_POISON",
+"time": [
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0
+],
+"value": "lv"
+},
+"AS_VENOMKNIFE": {
+"auto": true,
+"effects": [
+{
+"chance": "100",
+"sc": "SC_POISON",
+"time": [
+60.0
+]
+}
+],
+"element": "Neutral",
+"kind": "ranged",
+"mult": "100"
+},
+"BA_APPLEIDUN": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_APPLEIDUN",
+"time": [
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0
+],
+"value": "lv"
+},
+"BA_ASSASSINCROSS": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_ASSNCROS",
+"time": [
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0
+],
+"value": "lv"
+},
+"BA_FROSTJOKER": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_FREEZE",
+"time": [
+15.0,
+15.0,
+15.0,
+15.0,
+15.0
+],
+"value": "lv"
+},
+"BA_MUSICALLESSON": {
+"auto": true,
+"kind": "passive"
+},
+"BA_MUSICALSTRIKE": {
+"auto": true,
+"kind": "ranged",
+"mult": "(100)+(-40 + 40 * lv)"
+},
+"BA_POEMBRAGI": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_POEMBRAGI",
+"time": [
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0
+],
+"value": "lv"
+},
+"BA_WHISTLE": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_WHISTLE",
+"time": [
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0
+],
+"value": "lv"
+},
+"BD_DRUMBATTLEFIELD": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_DRUMBATTLE",
+"time": [
+60.0,
+60.0,
+60.0,
+60.0,
+60.0
+],
+"value": "lv"
+},
+"BD_ENCORE": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_DANCING",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"BD_ETERNALCHAOS": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_ETERNALCHAOS",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"BD_INTOABYSS": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_INTOABYSS",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"BD_LULLABY": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_SLEEP",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"BD_RICHMANKIM": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_RICHMANKIM",
+"time": [
+60.0,
+60.0,
+60.0,
+60.0,
+60.0
+],
+"value": "lv"
+},
+"BD_RINGNIBELUNGEN": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_NIBELUNGEN",
+"time": [
+60.0,
+60.0,
+60.0,
+60.0,
+60.0
+],
+"value": "lv"
+},
+"BD_ROKISWEIL": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_ROKISWEIL",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"BD_SIEGFRIED": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_SIEGFRIED",
+"time": [
+60.0,
+60.0,
+60.0,
+60.0,
+60.0
+],
+"value": "lv"
+},
+"BS_ADRENALINE": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_ADRENALINE",
+"time": [
+30.0,
+60.0,
+90.0,
+120.0,
+150.0
+],
+"value": "lv"
+},
+"BS_ADRENALINE2": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_ADRENALINE2",
+"time": [
+150.0
+],
+"value": "lv"
+},
+"BS_AXE": {
+"auto": true,
+"kind": "passive"
+},
+"BS_DAGGER": {
+"auto": true,
+"kind": "passive"
+},
+"BS_ENCHANTEDSTONE": {
+"auto": true,
+"kind": "passive"
+},
+"BS_FINDINGORE": {
+"auto": true,
+"kind": "passive"
+},
+"BS_HILTBINDING": {
+"auto": true,
+"kind": "passive"
+},
+"BS_IRON": {
+"auto": true,
+"kind": "passive"
+},
+"BS_KNUCKLE": {
+"auto": true,
+"kind": "passive"
+},
+"BS_MACE": {
+"auto": true,
+"kind": "passive"
+},
+"BS_MAXIMIZE": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_MAXIMIZEPOWER",
+"time": [
+1.0,
+2.0,
+3.0,
+4.0,
+5.0
+],
+"value": "lv"
+},
+"BS_ORIDEOCON": {
+"auto": true,
+"kind": "passive"
+},
+"BS_OVERTHRUST": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_OVERTHRUST",
+"time": [
+20.0,
+40.0,
+60.0,
+80.0,
+100.0
+],
+"value": "lv"
+},
+"BS_SKINTEMPER": {
+"auto": true,
+"kind": "passive"
+},
+"BS_SPEAR": {
+"auto": true,
+"kind": "passive"
+},
+"BS_STEEL": {
+"auto": true,
+"kind": "passive"
+},
+"BS_SWORD": {
+"auto": true,
+"kind": "passive"
+},
+"BS_TWOHANDSWORD": {
+"auto": true,
+"kind": "passive"
+},
+"BS_UNFAIRLYTRICK": {
+"auto": true,
+"kind": "passive"
+},
+"BS_WEAPONPERFECT": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_WEAPONPERFECTION",
+"time": [
+10.0,
+20.0,
+30.0,
+40.0,
+50.0
+],
+"value": "lv"
+},
+"BS_WEAPONRESEARCH": {
+"auto": true,
+"kind": "passive"
+},
+"CG_ARROWVULCAN": {
+"auto": true,
+"hits": [
+9,
+9,
+9,
+9,
+9,
+9,
+9,
+9,
+9,
+9
+],
+"kind": "ranged",
+"mult": "(100)+(100 + 100 * lv)",
+"split": true
+},
+"CG_HERMODE": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_HERMODE",
+"time": [
+10.0,
+15.0,
+20.0,
+25.0,
+30.0
+],
+"value": "lv"
+},
+"CG_LONGINGFREEDOM": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_LONGING",
+"time": [
+180.0,
+180.0,
+180.0,
+180.0,
+180.0
+],
+"value": "lv"
+},
+"CG_MARIONETTE": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_MARIONETTE",
+"time": [
+1.0
+],
+"value": "lv"
+},
+"CG_TAROTCARD": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_TAROTCARD",
+"time": [
+5.0,
+5.0,
+5.0,
+5.0,
+5.0
+],
+"value": "lv"
+},
+"CH_PALMSTRIKE": {
+"auto": true,
+"kind": "melee",
+"mult": "(100)+(100 + 100 * lv)"
+},
+"CR_AUTOGUARD": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_AUTOGUARD",
+"time": [
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0
+],
+"value": "lv"
+},
+"CR_DEFENDER": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_DEFENDER",
+"time": [
+180.0,
+180.0,
+180.0,
+180.0,
+180.0
+],
+"value": "lv"
+},
+"CR_DEVOTION": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_DEVOTION",
+"time": [
+60.0,
+60.0,
+60.0,
+60.0,
+60.0
+],
+"value": "lv"
+},
+"CR_GRANDCROSS": {
+"auto": true,
+"effects": [
+{
+"chance": "100",
+"sc": "SC_BLIND",
+"time": [
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0
+]
+}
+],
+"element": "Holy",
+"kind": "magic",
+"mult": "100"
+},
+"CR_HOLYCROSS": {
+"auto": true,
+"effects": [
+{
+"chance": "3*lv",
+"sc": "SC_BLIND",
+"time": [
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0
+]
+}
+],
+"element": "Holy",
+"hits": [
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2
+],
+"kind": "melee",
+"mult": "(100)+(35 * lv)",
+"split": true
+},
+"CR_PROVIDENCE": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_PROVIDENCE",
+"time": [
+180.0,
+180.0,
+180.0,
+180.0,
+180.0
+],
+"value": "lv"
+},
+"CR_REFLECTSHIELD": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_REFLECTSHIELD",
+"time": [
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0
+],
+"value": "lv"
+},
+"CR_SHIELDBOOMERANG": {
+"auto": true,
+"element": "Neutral",
+"kind": "ranged",
+"mult": "(100)+(30 * lv)"
+},
+"CR_SHIELDCHARGE": {
+"auto": true,
+"effects": [
+{
+"chance": "(15+lv*5)",
+"sc": "SC_STUN",
+"time": [
+5.0,
+5.0,
+5.0,
+5.0,
+5.0
+]
+}
+],
+"element": "Neutral",
+"kind": "melee",
+"mult": "(100)+(20 * lv)"
+},
+"CR_SHRINK": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SHRINK",
+"time": [
+300.0
+],
+"value": "lv"
+},
+"CR_SPEARQUICKEN": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPEARQUICKEN",
+"time": [
+30.0,
+60.0,
+90.0,
+120.0,
+150.0,
+180.0,
+210.0,
+240.0,
+270.0,
+300.0
+],
+"value": "lv"
+},
+"CR_TRUST": {
+"auto": true,
+"kind": "passive"
+},
+"DC_DANCINGLESSON": {
+"auto": true,
+"kind": "passive"
+},
+"DC_DONTFORGETME": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_DONTFORGETME",
+"time": [
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0
+],
+"value": "lv"
+},
+"DC_FORTUNEKISS": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_FORTUNE",
+"time": [
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0
+],
+"value": "lv"
+},
+"DC_HUMMING": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_HUMMING",
+"time": [
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0
+],
+"value": "lv"
+},
+"DC_SCREAM": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_STUN",
+"time": [
+5.0,
+5.0,
+5.0,
+5.0,
+5.0
+],
+"value": "lv"
+},
+"DC_SERVICEFORYOU": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_SERVICE4U",
+"time": [
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0,
+180.0
+],
+"value": "lv"
+},
+"DC_THROWARROW": {
+"auto": true,
+"kind": "ranged",
+"mult": "(100)+(-40 + 40 * lv)"
+},
+"DC_WINKCHARM": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_WINKCHARM",
+"time": [
+30.0
+],
+"value": "lv"
+},
+"DR_AROUND_FLOWER": {
+"auto": true,
+"element": "Earth",
+"kind": "aoe_self",
+"magic": true,
+"mult": "((100)+(-100 + 100 * lv))*0.2",
+"radius": 1.75
+},
+"DR_BEASTY_NOSE": {
+"auto": true,
+"kind": "passive"
+},
+"DR_BLOOD_HOWLING": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_BLOOD_HOWLING",
+"time": [
+60.0,
+120.0,
+180.0,
+240.0,
+300.0
+],
+"value": "lv"
+},
+"DR_CRUEL_BITE": {
+"auto": true,
+"hits": [
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2
+],
+"kind": "ranged",
+"mult": "(((100)+(-100 + 60 * lv))+(4 * str))*0.2"
+},
+"DR_CUTTING_WIND": {
+"auto": true,
+"element": "Wind",
+"hits": [
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2
+],
+"kind": "magic",
+"mult": "((100)+(-100 + 50 * lv))*0.2"
+},
+"DR_EARTH_FLOWER": {
+"auto": true,
+"element": "Earth",
+"kind": "magic",
+"mult": "((100)+(-100 + 100 * lv))*0.2"
+},
+"DR_ENRAGE_RAPTOR": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_ENRAGE_RAPTOR",
+"time": [
+300.0,
+300.0,
+300.0,
+300.0,
+300.0
+],
+"value": "lv"
+},
+"DR_ENRAGE_WOLF": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_ENRAGE_WOLF",
+"time": [
+300.0,
+300.0,
+300.0,
+300.0,
+300.0
+],
+"value": "lv"
+},
+"DR_FLICKING_TONADO": {
+"auto": true,
+"hits": [
+7,
+7,
+7,
+7,
+7,
+7,
+7,
+7,
+7,
+7
+],
+"kind": "aoe_target",
+"magic": false,
+"mult": "(((100)+(-100 + 100 * lv))+(5 * dex))*0.2",
+"radius": 2.45
+},
+"DR_HUNGER": {
+"auto": true,
+"kind": "melee",
+"mult": "(((100)+(-100 + 80 * lv))+(3 * str))*0.2"
+},
+"DR_ICE_CLOUD": {
+"auto": true,
+"element": "Water",
+"hits": [
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "((100)+(-100 + 50 * lv))*0.2",
+"radius": 2.45
+},
+"DR_ICE_TOTEM": {
+"auto": true,
+"element": "Water",
+"hits": [
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2
+],
+"kind": "magic",
+"mult": "((100)+(-100 + 100 * lv))*0.2"
+},
+"DR_LOW_FLIGHT": {
+"auto": true,
+"hits": [
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"kind": "aoe_target",
+"magic": false,
+"mult": "(((100)+(-100 + 20 * lv))+(4 * dex))*0.2",
+"radius": 2.45
+},
+"DR_NATURE_LOGIC": {
+"auto": true,
+"kind": "passive"
+},
+"DR_NATURE_SHIELD": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_NATURE_SHIELD",
+"time": [
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0
+],
+"value": "lv"
+},
+"DR_NOMERCY_CLAW": {
+"auto": true,
+"hits": [
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2
+],
+"kind": "aoe_self",
+"magic": false,
+"mult": "(((100)+(-100 + 80 * lv))+(5 * str))*0.2",
+"radius": 1.75
+},
+"DR_PREENING": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_PREENING",
+"time": [
+60.0,
+120.0,
+180.0,
+240.0,
+300.0
+],
+"value": "lv"
+},
+"DR_SHARPE_EYES": {
+"auto": true,
+"kind": "passive"
+},
+"DR_SHOOTING_FEATHER": {
+"auto": true,
+"hits": [
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2
+],
+"kind": "ranged",
+"mult": "(((100)+(-100 + 20 * lv))+(3 * dex))*0.2"
+},
+"DR_TRUTH_OF_EARTH": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_TRUTH_OF_EARTH",
+"time": [
+600.0
+],
+"value": "lv"
+},
+"DR_TRUTH_OF_ICE": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_TRUTH_OF_ICE",
+"time": [
+600.0
+],
+"value": "lv"
+},
+"DR_TRUTH_OF_WIND": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_TRUTH_OF_WIND",
+"time": [
+600.0
+],
+"value": "lv"
+},
+"DR_WERERAPTOR": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_WERERAPTOR",
+"time": [
+600.0
+],
+"value": "lv"
+},
+"DR_WEREWOLF": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_WEREWOLF",
+"time": [
+600.0
+],
+"value": "lv"
+},
+"DR_WIND_BOMB": {
+"auto": true,
+"element": "Wind",
+"hits": [
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4,
+4
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "((100)+(-100 + 50 * lv))*0.2",
+"radius": 2.45
+},
+"GS_ADJUSTMENT": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_ADJUSTMENT",
+"time": [
+30.0
+],
+"value": "lv"
+},
+"GS_BULLSEYE": {
+"auto": true,
+"kind": "melee",
+"mult": "100"
+},
+"GS_CHAINACTION": {
+"auto": true,
+"kind": "passive"
+},
+"GS_CRACKER": {
+"auto": true,
+"chance": "100",
+"kind": "debuff",
+"sc": "SC_STUN",
+"time": [
+5.0
+],
+"value": "lv"
+},
+"GS_DESPERADO": {
+"auto": true,
+"kind": "aoe_self",
+"magic": false,
+"mult": "(100)+(50 * (lv - 1))",
+"radius": 2.45
+},
+"GS_DISARM": {
+"auto": true,
+"kind": "melee",
+"mult": "100"
+},
+"GS_DUST": {
+"auto": true,
+"kind": "melee",
+"mult": "(100)+(50 * lv)"
+},
+"GS_FULLBUSTER": {
+"auto": true,
+"kind": "melee",
+"mult": "(100)+(100 * (lv + 2))"
+},
+"GS_GATLINGFEVER": {
+"auto": true,
+"kind": "buff",
+"sc": "SC_GATLINGFEVER",
+"time": [
+30.0,
+45.0,
+60.0,
+75.0,
+90.0,
+105.0,
+120.0,
+135.0,
+150.0,
+165.0
+],
+"value": "lv"
+},
+"GS_GROUNDDRIFT": {
+"auto": true,
+"ground": true,
+"kind": "aoe_target",
+"magic": false,
+"mult": "100",
+"radius": 1.05
+},
+"GS_INCREASING": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_INCREASING",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"GS_MADNESSCANCEL": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_MADNESSCANCEL",
+"time": [
+15.0
+],
+"value": "lv"
+},
+"GS_MAGICALBULLET": {
+"auto": true,
+"element": "Ghost",
+"kind": "melee",
+"mult": "100"
+},
+"GS_PIERCINGSHOT": {
+"auto": true,
+"effects": [
+{
+"chance": "(lv * 3)",
+"sc": "SC_BLEEDING",
+"time": [
+120.0,
+120.0,
+120.0,
+120.0,
+120.0
+]
+}
+],
+"kind": "melee",
+"mult": "(100)+(20 * lv)"
+},
+"GS_RAPIDSHOWER": {
+"auto": true,
+"hits": [
+5,
+5,
+5,
+5,
+5,
+5,
+5,
+5,
+5,
+5
+],
+"kind": "melee",
+"mult": "(100)+(400 + 50 * lv)",
+"split": true
+},
+"GS_SINGLEACTION": {
+"auto": true,
+"kind": "passive"
+},
+"GS_SNAKEEYE": {
+"auto": true,
+"kind": "passive"
+},
+"GS_SPREADATTACK": {
+"auto": true,
+"kind": "aoe_target",
+"magic": false,
+"mult": "(100)+(20 * (lv - 1))",
+"radius": [
+1.05,
+1.05,
+1.05,
+1.75,
+1.75,
+1.75,
+2.45,
+2.45,
+2.45,
+3.15
+]
+},
+"GS_TRACKING": {
+"auto": true,
+"kind": "melee",
+"mult": "(100)+(100 * (lv + 1))"
+},
+"GS_TRIPLEACTION": {
+"auto": true,
+"hits": [
+3
+],
+"kind": "melee",
+"mult": "(100)+(50 * lv)"
+},
+"HP_ASSUMPTIO": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_ASSUMPTIO",
+"time": [
+20.0,
+40.0,
+60.0,
+80.0,
+100.0
+],
+"value": "lv"
+},
+"HP_BASILICA": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_BASILICA",
+"time": [
+20.0,
+25.0,
+30.0,
+35.0,
+40.0
+],
+"value": "lv"
+},
+"HP_MANARECHARGE": {
+"auto": true,
+"kind": "passive"
+},
+"HP_MEDITATIO": {
+"auto": true,
+"kind": "passive"
+},
+"HT_BEASTBANE": {
+"auto": true,
+"kind": "passive"
+},
+"HT_FALCON": {
+"auto": true,
+"kind": "passive"
+},
+"HT_FREEZINGTRAP": {
+"auto": true,
+"effects": [
+{
+"chance": "100",
+"sc": "SC_FREEZE",
+"time": [
+3.0,
+6.0,
+9.0,
+12.0,
+15.0
+]
+}
+],
+"element": "Water",
+"ground": true,
+"kind": "aoe_target",
+"magic": false,
+"mult": "100",
+"radius": 1.05
+},
+"HT_PHANTASMIC": {
+"auto": true,
+"kind": "melee",
+"mult": "(100)+(50)"
+},
+"HT_POWER": {
+"auto": true,
+"hits": [
+2
+],
+"kind": "melee",
+"mult": "(100)+(-50 + 8 * str)"
+},
+"HT_STEELCROW": {
+"auto": true,
+"kind": "passive"
+},
+"HW_MAGICCRASHER": {
+"auto": true,
+"kind": "ranged",
+"mult": "100"
+},
+"HW_MAGICPOWER": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_MAGICPOWER",
+"time": [
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0
+],
+"value": "lv"
+},
+"HW_NAPALMVULCAN": {
+"auto": true,
+"effects": [
+{
+"chance": "5*lv",
+"sc": "SC_CURSE",
+"time": [
+30.0,
+30.0,
+30.0,
+30.0,
+30.0
+]
+}
+],
+"element": "Ghost",
+"hits": [
+1,
+2,
+3,
+4,
+5
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "(100)+(25)",
+"radius": 1.05
+},
+"HW_SOULDRAIN": {
+"auto": true,
+"kind": "passive"
+},
+"KN_AUTOCOUNTER": {
+"auto": true,
+"kind": "melee",
+"mult": "100"
+},
+"KN_BOWLINGBASH": {
+"auto": true,
+"kind": "aoe_target",
+"magic": false,
+"mult": "(100)+(40 * lv)",
+"radius": 1.05
+},
+"KN_CAVALIERMASTERY": {
+"auto": true,
+"kind": "passive"
+},
+"KN_ONEHAND": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_ONEHAND",
+"time": [
+300.0
+],
+"value": "lv"
+},
+"KN_PIERCE": {
+"auto": true,
+"hits": [
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"kind": "melee",
+"mult": "(100)+(10 * lv)"
+},
+"KN_RIDING": {
+"auto": true,
+"kind": "passive"
+},
+"KN_SPEARBOOMERANG": {
+"auto": true,
+"kind": "ranged",
+"mult": "(100)+(50 * lv)"
+},
+"KN_SPEARMASTERY": {
+"auto": true,
+"kind": "passive"
+},
+"KN_SPEARSTAB": {
+"auto": true,
+"kind": "melee",
+"mult": "(100)+(20 * lv)"
+},
+"KN_TWOHANDQUICKEN": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_TWOHANDQUICKEN",
+"time": [
+30.0,
+60.0,
+90.0,
+120.0,
+150.0,
+180.0,
+210.0,
+240.0,
+270.0,
+300.0
+],
+"value": "lv"
+},
+"KR_CHOP_CHOP": {
+"auto": true,
+"hits": [
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2
+],
+"kind": "aoe_self",
+"magic": false,
+"mult": "(((100)+(-100 + 740 + 80 * (lv - 1)))+(5 * str))*0.2",
+"radius": 3.15
+},
+"KR_CLAW_WAVE": {
+"auto": true,
+"ground": true,
+"hits": [
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"kind": "aoe_target",
+"magic": false,
+"mult": "(((100)+(-100 + 880 + 70 * (lv - 1)))+(5 * str))*0.2",
+"radius": 2.45
+},
+"KR_DOUBLE_SLASH": {
+"auto": true,
+"hits": [
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2
+],
+"kind": "aoe_target",
+"magic": false,
+"mult": "(((100)+(-100 + 1200 + 80 * (lv - 1)))+(6 * str))*0.2",
+"radius": 2.45
+},
+"KR_EARTH_BUD": {
+"auto": true,
+"kind": "passive"
+},
+"KR_EARTH_DRILL": {
+"auto": true,
+"element": "Earth",
+"kind": "magic",
+"mult": "((100)+(-100 + 1510 + 60 * (lv - 1)))*0.2"
+},
+"KR_EARTH_STAMP": {
+"auto": true,
+"element": "Earth",
+"ground": true,
+"hits": [
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "((100)+(-100 + 1000 + 70 * (lv - 1)))*0.2",
+"radius": 2.45
+},
+"KR_FEATHER_SPRINKLE": {
+"auto": true,
+"hits": [
+3,
+3,
+3,
+3,
+3
+],
+"kind": "aoe_self",
+"magic": false,
+"mult": "(((100)+(-100 + 1100 + 90 * (lv - 1)))+(4 * dex))*0.2",
+"radius": 2.45
+},
+"KR_ICE_PILLAR": {
+"auto": true,
+"element": "Water",
+"ground": true,
+"hits": [
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "((100)+(4 * int))*0.2",
+"radius": 1.75
+},
+"KR_ICE_SPLASH": {
+"auto": true,
+"element": "Water",
+"hits": [
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "((100)+(-100 + 1140 + 70 * (lv - 1)))*0.2",
+"radius": 2.45
+},
+"KR_IRON_HOWLING": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_IRON_HOWLING",
+"time": [
+2.0,
+2.5,
+3.0,
+3.5,
+4.5
+],
+"value": "lv"
+},
+"KR_NASTY_SLASH": {
+"auto": true,
+"hits": [
+2,
+2,
+2,
+2,
+2
+],
+"kind": "aoe_target",
+"magic": false,
+"mult": "(((100)+(-100 + 1150 + 50 * (lv - 1)))+(4 * str))*0.2",
+"radius": 1.75
+},
+"KR_NATURE_PROTECTION": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_NATURE_PROTECTION",
+"time": [
+2.0,
+2.0,
+2.0,
+2.0,
+2.0
+],
+"value": "lv"
+},
+"KR_NATURE_VIGOUR": {
+"auto": true,
+"kind": "passive"
+},
+"KR_RAPTORIAL_INSTINCT": {
+"auto": true,
+"kind": "passive"
+},
+"KR_SHARPEN_GUST": {
+"auto": true,
+"hits": [
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2
+],
+"kind": "aoe_target",
+"magic": false,
+"mult": "(((100)+(-100 + 1000 + 80 * (lv - 1)))+(5 * dex))*0.2",
+"radius": 1.05
+},
+"KR_SHARPEN_HAIL": {
+"auto": true,
+"hits": [
+5,
+5,
+5,
+5,
+5,
+5,
+5,
+5,
+5,
+5
+],
+"kind": "aoe_target",
+"magic": false,
+"mult": "(((100)+(-100 + 640 + 40 * (lv - 1)))+(4 * dex))*0.2",
+"radius": 3.15
+},
+"KR_THUNDERING_CALL": {
+"auto": true,
+"element": "Wind",
+"hits": [
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "((100)+(-100 + 5200 + 200 * (lv - 1)))*0.2",
+"radius": 1.75
+},
+"KR_THUNDERING_FOCUS": {
+"auto": true,
+"element": "Wind",
+"hits": [
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2,
+2
+],
+"kind": "aoe_self",
+"magic": true,
+"mult": "((100)+(-100 + 840 + 70 * (lv - 1)))*0.2",
+"radius": 2.45
+},
+"KR_THUNDERING_ORB": {
+"auto": true,
+"element": "Wind",
+"ground": true,
+"hits": [
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "((100)+(-100 + 1400 + 70 * (lv - 1)))*0.2",
+"radius": 2.45
+},
+"KR_TYPHOON_WING": {
+"auto": true,
+"ground": true,
+"hits": [
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"kind": "aoe_target",
+"magic": false,
+"mult": "(((100)+(-100 + 600 + 80 * (lv - 1)))+(4 * dex))*0.2",
+"radius": 2.45
+},
+"KR_WIND_VEIL": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_WIND_VEIL",
+"time": [
+1.5,
+2.0,
+2.5,
+3.0,
+4.0
+],
+"value": "lv"
+},
+"KR_WOLF_INSTINCT": {
+"auto": true,
+"kind": "passive"
+},
+"LK_AURABLADE": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_AURABLADE",
+"time": [
+40.0,
+60.0,
+80.0,
+100.0,
+120.0
+],
+"value": "lv"
+},
+"LK_BERSERK": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_BERSERK",
+"time": [
+300.0
+],
+"value": "lv"
+},
+"LK_CONCENTRATION": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_CONCENTRATION",
+"time": [
+25.0,
+30.0,
+35.0,
+40.0,
+45.0
+],
+"value": "lv"
+},
+"LK_HEADCRUSH": {
+"auto": true,
+"effects": [
+{
+"chance": "50",
+"sc": "SC_BLEEDING",
+"time": [
+120.0,
+120.0,
+120.0,
+120.0,
+120.0
+]
+}
+],
+"kind": "ranged",
+"mult": "(100)+(40 * lv)"
+},
+"LK_JOINTBEAT": {
+"auto": true,
+"kind": "ranged",
+"mult": "(100)+(10 * lv - 50)"
+},
+"LK_PARRYING": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_PARRYING",
+"time": [
+15.0,
+20.0,
+25.0,
+30.0,
+35.0,
+40.0,
+45.0,
+50.0,
+55.0,
+60.0
+],
+"value": "lv"
+},
+"LK_SPIRALPIERCE": {
+"auto": true,
+"effects": [
+{
+"chance": "100",
+"sc": "SC_ANKLE",
+"time": [
+1.0,
+1.0,
+1.0,
+1.0,
+1.0
+]
+}
+],
+"hits": [
+5,
+5,
+5,
+5,
+5
+],
+"kind": "ranged",
+"mult": "100"
+},
+"LK_TENSIONRELAX": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_TENSIONRELAX",
+"time": [
+180.0
+],
+"value": "lv"
+},
+"MC_CARTREVOLUTION": {
+"auto": true,
+"kind": "aoe_target",
+"magic": false,
+"mult": "(100)+(50)",
+"radius": 1.05
+},
+"MC_DISCOUNT": {
+"auto": true,
+"kind": "passive"
+},
+"MC_INCCARRY": {
+"auto": true,
+"kind": "passive"
+},
+"MC_LOUD": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_LOUD",
+"time": [
+300.0
+],
+"value": "lv"
+},
+"MC_MAMMONITE": {
+"auto": true,
+"kind": "melee",
+"mult": "(100)+(50 * lv)"
+},
+"MC_OVERCHARGE": {
+"auto": true,
+"kind": "passive"
+},
+"MC_PUSHCART": {
+"auto": true,
+"kind": "passive"
+},
+"MG_COLDBOLT": {
+"auto": true,
+"element": "Water",
+"hits": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"kind": "magic",
+"mult": "100"
+},
+"MG_ENERGYCOAT": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_ENERGYCOAT",
+"time": [
+300.0
+],
+"value": "lv"
+},
+"MG_FIREBALL": {
+"auto": true,
+"element": "Fire",
+"kind": "aoe_target",
+"magic": true,
+"mult": "(100)+(-30 + 10 * lv)",
+"radius": 2.45
+},
+"MG_FIREBOLT": {
+"auto": true,
+"element": "Fire",
+"hits": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"kind": "magic",
+"mult": "100"
+},
+"MG_FIREWALL": {
+"auto": true,
+"element": "Fire",
+"ground": true,
+"kind": "aoe_target",
+"magic": true,
+"mult": "(100)-(50)",
+"radius": 1.05
+},
+"MG_FROSTDIVER": {
+"auto": true,
+"effects": [
+{
+"chance": "min(lv * 3 + 35",
+"sc": "SC_FREEZE",
+"time": [
+3.0,
+6.0,
+9.0,
+12.0,
+15.0,
+18.0,
+21.0,
+24.0,
+27.0,
+30.0
+]
+}
+],
+"element": "Water",
+"kind": "magic",
+"mult": "(100)+(10 * lv)"
+},
+"MG_LIGHTNINGBOLT": {
+"auto": true,
+"element": "Wind",
+"hits": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"kind": "magic",
+"mult": "100"
+},
+"MG_NAPALMBEAT": {
+"auto": true,
+"element": "Ghost",
+"kind": "aoe_target",
+"magic": true,
+"mult": "(100)+(-30 + 10 * lv)",
+"radius": 1.05
+},
+"MG_SIGHT": {
+"auto": true,
+"element": "Fire",
+"kind": "party_buff",
+"sc": "SC_SIGHT",
+"time": [
+10.0
+],
+"value": "lv"
+},
+"MG_SOULSTRIKE": {
+"auto": true,
+"element": "Ghost",
+"hits": [
+1,
+1,
+2,
+2,
+3,
+3,
+4,
+4,
+5,
+5
+],
+"kind": "magic",
+"mult": "100"
+},
+"MG_SRECOVERY": {
+"auto": true,
+"kind": "passive"
+},
+"MG_STONECURSE": {
+"auto": true,
+"chance": "100",
+"element": "Earth",
+"kind": "debuff",
+"sc": "SC_STONEWAIT",
+"time": [
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0
+],
+"value": "lv"
+},
+"MG_THUNDERSTORM": {
+"auto": true,
+"element": "Wind",
+"ground": true,
+"hits": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "(100)-(20)",
+"radius": 2.45
+},
+"MO_BALKYOUNG": {
+"auto": true,
+"effects": [
+{
+"chance": "70",
+"sc": "SC_STUN",
+"time": [
+5.0
+]
+}
+],
+"kind": "aoe_target",
+"magic": false,
+"mult": "(100)+(200)",
+"radius": 1.05
+},
+"MO_BLADESTOP": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_BLADESTOP_WAIT",
+"time": [
+0.5,
+0.7,
+0.9,
+1.1,
+1.3
+],
+"value": "lv"
+},
+"MO_CHAINCOMBO": {
+"auto": true,
+"hits": [
+4,
+4,
+4,
+4,
+4
+],
+"kind": "melee",
+"mult": "(100)+(50 + 50 * lv)",
+"split": true
+},
+"MO_DODGE": {
+"auto": true,
+"kind": "passive"
+},
+"MO_EXPLOSIONSPIRITS": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_EXPLOSIONSPIRITS",
+"time": [
+180.0,
+180.0,
+180.0,
+180.0,
+180.0
+],
+"value": "lv"
+},
+"MO_FINGEROFFENSIVE": {
+"auto": true,
+"hits": [
+1,
+2,
+3,
+4,
+5
+],
+"kind": "ranged",
+"mult": "(100)+(50 * lv)"
+},
+"MO_INVESTIGATE": {
+"auto": true,
+"element": "Neutral",
+"kind": "melee",
+"mult": "(100)+(75 * lv)"
+},
+"MO_IRONHAND": {
+"auto": true,
+"kind": "passive"
+},
+"MO_SPIRITSRECOVERY": {
+"auto": true,
+"kind": "passive"
+},
+"MO_STEELBODY": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_STEELBODY",
+"time": [
+30.0,
+60.0,
+90.0,
+120.0,
+150.0
+],
+"value": "lv"
+},
+"MO_TRIPLEATTACK": {
+"auto": true,
+"kind": "passive"
+},
+"NJ_BAKUENRYU": {
+"auto": true,
+"element": "Fire",
+"hits": [
+3,
+3,
+3,
+3,
+3
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "(100)+(50 + 150 * lv)",
+"radius": 1.75,
+"split": true
+},
+"NJ_BUNSINJYUTSU": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_BUNSINJYUTSU",
+"time": [
+60.0,
+80.0,
+100.0,
+120.0,
+140.0,
+160.0,
+180.0,
+200.0,
+220.0,
+240.0
+],
+"value": "lv"
+},
+"NJ_HUUJIN": {
+"auto": true,
+"element": "Wind",
+"hits": [
+1,
+2,
+2,
+3,
+3,
+4,
+4,
+5,
+5,
+6
+],
+"kind": "magic",
+"mult": "100"
+},
+"NJ_HUUMA": {
+"auto": true,
+"hits": [
+3,
+3,
+4,
+4,
+5
+],
+"kind": "aoe_target",
+"magic": false,
+"mult": "(100)+(50 + 150 * lv)",
+"radius": 1.05,
+"split": true
+},
+"NJ_HYOUSENSOU": {
+"auto": true,
+"element": "Water",
+"hits": [
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12
+],
+"kind": "magic",
+"mult": "100"
+},
+"NJ_HYOUSYOURAKU": {
+"auto": true,
+"effects": [
+{
+"chance": "(10+10*lv)",
+"sc": "SC_FREEZE",
+"time": [
+5.0,
+10.0,
+15.0,
+20.0,
+25.0
+]
+}
+],
+"element": "Water",
+"kind": "aoe_self",
+"magic": true,
+"mult": "(100)+(50 * lv)",
+"radius": 2.45
+},
+"NJ_ISSEN": {
+"auto": true,
+"element": "Neutral",
+"kind": "melee",
+"mult": "100"
+},
+"NJ_KAENSIN": {
+"auto": true,
+"element": "Fire",
+"kind": "magic",
+"mult": "(100)-(50)"
+},
+"NJ_KAMAITACHI": {
+"auto": true,
+"element": "Wind",
+"kind": "aoe_target",
+"magic": true,
+"mult": "(100)+(100 * lv)",
+"radius": 1.05
+},
+"NJ_KASUMIKIRI": {
+"auto": true,
+"kind": "melee",
+"mult": "(100)+(10 * lv)"
+},
+"NJ_KIRIKAGE": {
+"auto": true,
+"kind": "ranged",
+"mult": "(100)+(100 * (lv - 1))"
+},
+"NJ_KOUENKA": {
+"auto": true,
+"element": "Fire",
+"hits": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"kind": "magic",
+"mult": "(100)-(10)"
+},
+"NJ_KUNAI": {
+"auto": true,
+"hits": [
+3,
+3,
+3,
+3,
+3
+],
+"kind": "ranged",
+"mult": "100"
+},
+"NJ_NEN": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_NEN",
+"time": [
+30.0,
+45.0,
+60.0,
+75.0,
+90.0
+],
+"value": "lv"
+},
+"NJ_NINPOU": {
+"auto": true,
+"kind": "passive"
+},
+"NJ_RAIGEKISAI": {
+"auto": true,
+"element": "Wind",
+"kind": "aoe_self",
+"magic": true,
+"mult": "(100)+(60 + 40 * lv)",
+"radius": [
+1.75,
+1.75,
+2.45,
+2.45,
+3.15
+]
+},
+"NJ_SYURIKEN": {
+"auto": true,
+"kind": "ranged",
+"mult": "100"
+},
+"NJ_TATAMIGAESHI": {
+"auto": true,
+"kind": "melee",
+"mult": "(100)+(10 * lv)"
+},
+"NJ_TOBIDOUGU": {
+"auto": true,
+"kind": "passive"
+},
+"NJ_UTSUSEMI": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_UTSUSEMI",
+"time": [
+20.0,
+30.0,
+40.0,
+50.0,
+60.0
+],
+"value": "lv"
+},
+"NV_BASIC": {
+"auto": true,
+"kind": "passive"
+},
+"NV_TRICKDEAD": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_TRICKDEAD",
+"time": [
+600.0
+],
+"value": "lv"
+},
+"PA_GOSPEL": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_GOSPEL",
+"time": [
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0
+],
+"value": "lv"
+},
+"PA_SACRIFICE": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SACRIFICE",
+"time": [
+60.0,
+60.0,
+60.0,
+60.0,
+60.0
+],
+"value": "lv"
+},
+"PA_SHIELDCHAIN": {
+"auto": true,
+"element": "Neutral",
+"hits": [
+5,
+5,
+5,
+5,
+5
+],
+"kind": "ranged",
+"mult": "(100)+(30 * lv)"
+},
+"PF_DOUBLECASTING": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_DOUBLECAST",
+"time": [
+90.0,
+90.0,
+90.0,
+90.0,
+90.0
+],
+"value": "lv"
+},
+"PF_MEMORIZE": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_MEMORIZE",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"PF_MINDBREAKER": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_MINDBREAKER",
+"time": [
+30.0,
+30.0,
+30.0,
+30.0,
+30.0
+],
+"value": "lv"
+},
+"PF_SOULBURN": {
+"auto": true,
+"element": "Neutral",
+"kind": "magic",
+"mult": "100"
+},
+"PF_SPIDERWEB": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_SPIDERWEB",
+"time": [
+16.0
+],
+"value": "lv"
+},
+"PR_ASPERSIO": {
+"ally": true,
+"auto": true,
+"element": "Holy",
+"kind": "buff",
+"sc": "SC_ASPERSIO",
+"time": [
+60.0,
+90.0,
+120.0,
+150.0,
+180.0
+],
+"value": "lv"
+},
+"PR_GLORIA": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_GLORIA",
+"time": [
+10.0,
+15.0,
+20.0,
+25.0,
+30.0
+],
+"value": "lv"
+},
+"PR_IMPOSITIO": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_IMPOSITIO",
+"time": [
+60.0,
+60.0,
+60.0,
+60.0,
+60.0
+],
+"value": "lv"
+},
+"PR_KYRIE": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_KYRIE",
+"time": [
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0,
+120.0
+],
+"value": "lv"
+},
+"PR_LEXAETERNA": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_AETERNA",
+"time": [
+600.0
+],
+"value": "lv"
+},
+"PR_LEXDIVINA": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_SILENCE",
+"time": [
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0
+],
+"value": "lv"
+},
+"PR_MACEMASTERY": {
+"auto": true,
+"kind": "passive"
+},
+"PR_MAGNIFICAT": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_MAGNIFICAT",
+"time": [
+30.0,
+45.0,
+60.0,
+75.0,
+90.0
+],
+"value": "lv"
+},
+"PR_MAGNUS": {
+"auto": true,
+"element": "Holy",
+"ground": true,
+"hits": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "100",
+"radius": 1.05
+},
+"PR_SLOWPOISON": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SLOWPOISON",
+"time": [
+10.0,
+20.0,
+30.0,
+40.0
+],
+"value": "lv"
+},
+"PR_STRECOVERY": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_BLIND",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"PR_SUFFRAGIUM": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SUFFRAGIUM",
+"time": [
+30.0,
+20.0,
+10.0
+],
+"value": "lv"
+},
+"PR_TURNUNDEAD": {
+"auto": true,
+"element": "Holy",
+"kind": "magic",
+"mult": "100"
+},
+"RG_BACKSTAP": {
+"auto": true,
+"kind": "melee",
+"mult": "100"
+},
+"RG_CLOSECONFINE": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_CLOSECONFINE2",
+"time": [
+10.0
+],
+"value": "lv"
+},
+"RG_COMPULSION": {
+"auto": true,
+"kind": "passive"
+},
+"RG_GANGSTER": {
+"auto": true,
+"kind": "passive"
+},
+"RG_INTIMIDATE": {
+"auto": true,
+"kind": "melee",
+"mult": "(100)+(30 * lv)"
+},
+"RG_PLAGIARISM": {
+"auto": true,
+"kind": "passive"
+},
+"RG_RAID": {
+"auto": true,
+"effects": [
+{
+"chance": "(10+3*lv)",
+"sc": "SC_STUN",
+"time": [
+30.0,
+30.0,
+30.0,
+30.0,
+30.0
+]
+},
+{
+"chance": "(10+3*lv)",
+"sc": "SC_BLIND",
+"time": [
+30.0,
+30.0,
+30.0,
+30.0,
+30.0
+]
+}
+],
+"kind": "aoe_self",
+"magic": false,
+"mult": "(100)+(40 * lv)",
+"radius": 1.05
+},
+"RG_SNATCHER": {
+"auto": true,
+"kind": "passive"
+},
+"RG_STRIPARMOR": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_STRIPARMOR",
+"time": [
+75.0,
+90.0,
+105.0,
+120.0,
+135.0
+],
+"value": "lv"
+},
+"RG_STRIPHELM": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_STRIPHELM",
+"time": [
+75.0,
+90.0,
+105.0,
+120.0,
+135.0
+],
+"value": "lv"
+},
+"RG_STRIPSHIELD": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_STRIPSHIELD",
+"time": [
+75.0,
+90.0,
+105.0,
+120.0,
+135.0
+],
+"value": "lv"
+},
+"RG_STRIPWEAPON": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_STRIPWEAPON",
+"time": [
+75.0,
+90.0,
+105.0,
+120.0,
+135.0
+],
+"value": "lv"
+},
+"RG_TUNNELDRIVE": {
+"auto": true,
+"kind": "passive"
+},
+"SA_ADVANCEDBOOK": {
+"auto": true,
+"kind": "passive"
+},
+"SA_AUTOSPELL": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_AUTOSPELL",
+"time": [
+120.0,
+150.0,
+180.0,
+210.0,
+240.0,
+270.0,
+300.0,
+330.0,
+360.0,
+390.0
+],
+"value": "lv"
+},
+"SA_DRAGONOLOGY": {
+"auto": true,
+"kind": "passive"
+},
+"SA_ELEMENTFIRE": {
+"auto": true,
+"chance": "100",
+"element": "Fire",
+"kind": "debuff",
+"sc": "SC_ELEMENTALCHANGE",
+"time": [
+1800.0
+],
+"value": "lv"
+},
+"SA_ELEMENTGROUND": {
+"auto": true,
+"chance": "100",
+"element": "Earth",
+"kind": "debuff",
+"sc": "SC_ELEMENTALCHANGE",
+"time": [
+1800.0
+],
+"value": "lv"
+},
+"SA_ELEMENTWATER": {
+"auto": true,
+"chance": "100",
+"element": "Water",
+"kind": "debuff",
+"sc": "SC_ELEMENTALCHANGE",
+"time": [
+1800.0
+],
+"value": "lv"
+},
+"SA_ELEMENTWIND": {
+"auto": true,
+"chance": "100",
+"element": "Wind",
+"kind": "debuff",
+"sc": "SC_ELEMENTALCHANGE",
+"time": [
+1800.0
+],
+"value": "lv"
+},
+"SA_FLAMELAUNCHER": {
+"ally": true,
+"auto": true,
+"element": "Fire",
+"kind": "buff",
+"sc": "SC_FIREWEAPON",
+"time": [
+1200.0,
+1200.0,
+1200.0,
+1200.0,
+1800.0
+],
+"value": "lv"
+},
+"SA_FREECAST": {
+"auto": true,
+"kind": "passive"
+},
+"SA_FROSTWEAPON": {
+"ally": true,
+"auto": true,
+"element": "Water",
+"kind": "buff",
+"sc": "SC_WATERWEAPON",
+"time": [
+1200.0,
+1200.0,
+1200.0,
+1200.0,
+1800.0
+],
+"value": "lv"
+},
+"SA_LIGHTNINGLOADER": {
+"ally": true,
+"auto": true,
+"element": "Wind",
+"kind": "buff",
+"sc": "SC_WINDWEAPON",
+"time": [
+1200.0,
+1200.0,
+1200.0,
+1200.0,
+1800.0
+],
+"value": "lv"
+},
+"SA_MAGICROD": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_MAGICROD",
+"time": [
+0.4,
+0.6,
+0.8,
+1.0,
+1.2
+],
+"value": "lv"
+},
+"SA_SEISMICWEAPON": {
+"ally": true,
+"auto": true,
+"element": "Earth",
+"kind": "buff",
+"sc": "SC_EARTHWEAPON",
+"time": [
+1200.0,
+1200.0,
+1200.0,
+1200.0,
+1800.0
+],
+"value": "lv"
+},
+"SG_DEVIL": {
+"auto": true,
+"kind": "passive"
+},
+"SG_FRIEND": {
+"auto": true,
+"kind": "passive"
+},
+"SG_FUSION": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_FUSION",
+"time": [
+600.0
+],
+"value": "lv"
+},
+"SG_KNOWLEDGE": {
+"auto": true,
+"kind": "passive"
+},
+"SG_MOON_ANGER": {
+"auto": true,
+"kind": "passive"
+},
+"SG_MOON_BLESS": {
+"auto": true,
+"kind": "passive"
+},
+"SG_MOON_COMFORT": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_MOON_COMFORT",
+"time": [
+80.0,
+160.0,
+240.0,
+320.0
+],
+"value": "lv"
+},
+"SG_MOON_WARM": {
+"auto": true,
+"kind": "party_buff",
+"sc": "SC_WARM",
+"time": [
+10.0,
+20.0,
+60.0
+],
+"value": "lv"
+},
+"SG_STAR_ANGER": {
+"auto": true,
+"kind": "passive"
+},
+"SG_STAR_BLESS": {
+"auto": true,
+"kind": "passive"
+},
+"SG_STAR_COMFORT": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_STAR_COMFORT",
+"time": [
+80.0,
+160.0,
+240.0,
+320.0
+],
+"value": "lv"
+},
+"SG_STAR_WARM": {
+"auto": true,
+"kind": "party_buff",
+"sc": "SC_WARM",
+"time": [
+10.0,
+20.0,
+60.0
+],
+"value": "lv"
+},
+"SG_SUN_ANGER": {
+"auto": true,
+"kind": "passive"
+},
+"SG_SUN_BLESS": {
+"auto": true,
+"kind": "passive"
+},
+"SG_SUN_COMFORT": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SUN_COMFORT",
+"time": [
+80.0,
+160.0,
+240.0,
+320.0
+],
+"value": "lv"
+},
+"SG_SUN_WARM": {
+"auto": true,
+"kind": "party_buff",
+"sc": "SC_WARM",
+"time": [
+10.0,
+20.0,
+60.0
+],
+"value": "lv"
+},
+"SL_ALCHEMIST": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_ASSASIN": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_BARDDANCER": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_BLACKSMITH": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_CRUSADER": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_HIGH": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_HUNTER": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_KAAHI": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_KAAHI",
+"time": [
+350.0,
+350.0,
+350.0,
+350.0,
+350.0,
+350.0,
+350.0
+],
+"value": "lv"
+},
+"SL_KAINA": {
+"auto": true,
+"kind": "passive"
+},
+"SL_KAITE": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_KAITE",
+"time": [
+60.0,
+120.0,
+180.0,
+240.0,
+300.0,
+360.0,
+600.0
+],
+"value": "lv"
+},
+"SL_KAIZEL": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_KAIZEL",
+"time": [
+1800.0,
+1800.0,
+1800.0,
+1800.0,
+1800.0,
+1800.0,
+1800.0
+],
+"value": "lv"
+},
+"SL_KAUPE": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_KAUPE",
+"time": [
+600.0,
+600.0,
+600.0
+],
+"value": "lv"
+},
+"SL_KNIGHT": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_MONK": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_PRIEST": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_ROGUE": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_SAGE": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_SKA": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_SKA",
+"time": [
+10.0,
+20.0,
+30.0
+],
+"value": "lv"
+},
+"SL_SKE": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_SKE",
+"time": [
+10.0,
+20.0,
+30.0
+],
+"value": "lv"
+},
+"SL_SOULLINKER": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_STAR": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_STUN": {
+"auto": true,
+"effects": [
+{
+"chance": "(30+10*lv)",
+"sc": "SC_STUN",
+"time": [
+2.0,
+2.0,
+2.0,
+2.0,
+2.0,
+2.0,
+2.0
+]
+}
+],
+"kind": "magic",
+"mult": "(100)+(5 * lv)"
+},
+"SL_SUPERNOVICE": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SL_SWOO": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_SWOO",
+"time": [
+1.0,
+2.0,
+3.0,
+4.0,
+5.0,
+6.0,
+7.0
+],
+"value": "lv"
+},
+"SL_WIZARD": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SPIRIT",
+"time": [
+150.0,
+200.0,
+250.0,
+300.0,
+350.0
+],
+"value": "lv"
+},
+"SM_AUTOBERSERK": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_AUTOBERSERK",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"SM_BASH": {
+"auto": true,
+"kind": "melee",
+"mult": "(100)+(30 * lv)"
+},
+"SM_ENDURE": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_ENDURE",
+"time": [
+10.0,
+13.0,
+16.0,
+19.0,
+22.0,
+25.0,
+28.0,
+31.0,
+34.0,
+37.0
+],
+"value": "lv"
+},
+"SM_FATALBLOW": {
+"auto": true,
+"kind": "passive"
+},
+"SM_MAGNUM": {
+"auto": true,
+"element": "Fire",
+"kind": "aoe_self",
+"magic": false,
+"mult": "(100)+(20 * lv)",
+"radius": 3.15
+},
+"SM_MOVINGRECOVERY": {
+"auto": true,
+"kind": "passive"
+},
+"SM_PROVOKE": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_PROVOKE",
+"time": [
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0
+],
+"value": "lv"
+},
+"SM_RECOVERY": {
+"auto": true,
+"kind": "passive"
+},
+"SM_SWORD": {
+"auto": true,
+"kind": "passive"
+},
+"SM_TWOHAND": {
+"auto": true,
+"kind": "passive"
+},
+"SN_SHARPSHOOTING": {
+"auto": true,
+"kind": "aoe_target",
+"magic": false,
+"mult": "(100)+(100 + 50 * lv)",
+"radius": 1.05
+},
+"SN_SIGHT": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_TRUESIGHT",
+"time": [
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0
+],
+"value": "lv"
+},
+"SN_WINDWALK": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_WINDWALK",
+"time": [
+130.0,
+160.0,
+190.0,
+220.0,
+250.0,
+280.0,
+310.0,
+340.0,
+370.0,
+400.0
+],
+"value": "lv"
+},
+"ST_CHASEWALK": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_CHASEWALK",
+"time": [
+10.0,
+10.0,
+10.0,
+10.0,
+10.0
+],
+"value": "lv"
+},
+"ST_PRESERVE": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_PRESERVE",
+"time": [
+600.0
+],
+"value": "lv"
+},
+"ST_REJECTSWORD": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_REJECTSWORD",
+"time": [
+300.0,
+300.0,
+300.0,
+300.0,
+300.0
+],
+"value": "lv"
+},
+"SU_ARCLOUSEDASH": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_ARCLOUSEDASH",
+"time": [
+60.0,
+70.0,
+80.0,
+90.0,
+100.0
+],
+"value": "lv"
+},
+"SU_BASIC_SKILL": {
+"auto": true,
+"kind": "passive"
+},
+"SU_BITE": {
+"auto": true,
+"kind": "melee",
+"mult": "((100)+(100))*0.2"
+},
+"SU_BUNCHOFSHRIMP": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_SHRIMP",
+"time": [
+60.0,
+90.0,
+120.0,
+150.0,
+180.0
+],
+"value": "lv"
+},
+"SU_CHATTERING": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_CHATTERING",
+"time": [
+5.0,
+5.0,
+5.0,
+5.0,
+5.0
+],
+"value": "lv"
+},
+"SU_CN_METEOR": {
+"auto": true,
+"effects": [
+{
+"chance": "20",
+"sc": "SC_CURSE",
+"time": [
+18.0,
+18.0,
+18.0,
+18.0,
+18.0
+]
+}
+],
+"element": "Neutral",
+"ground": true,
+"hits": [
+5,
+5,
+5,
+5,
+5
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "((100)+(-100 + 200 + 100 * lv))*0.2",
+"radius": 2.45
+},
+"SU_CN_POWDERING": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_CATNIPPOWDER",
+"time": [
+3.0,
+4.0,
+5.0,
+6.0,
+7.0
+],
+"value": "lv"
+},
+"SU_FRESHSHRIMP": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_FRESHSHRIMP",
+"time": [
+120.0,
+120.0,
+120.0,
+120.0,
+120.0
+],
+"value": "lv"
+},
+"SU_GROOMING": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_GROOMING",
+"time": [
+3.0,
+4.0,
+5.0,
+6.0,
+7.0
+],
+"value": "lv"
+},
+"SU_HIDE": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SUHIDE",
+"time": [
+600.0
+],
+"value": "lv"
+},
+"SU_HISS": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_HISS",
+"time": [
+3.0,
+3.0,
+3.0,
+3.0,
+3.0
+],
+"value": "lv"
+},
+"SU_LUNATICCARROTBEAT": {
+"auto": true,
+"effects": [
+{
+"chance": "20",
+"sc": "SC_STUN",
+"time": [
+4.5,
+4.5,
+4.5,
+4.5,
+4.5
+]
+}
+],
+"hits": [
+3,
+3,
+3,
+3,
+3
+],
+"kind": "aoe_target",
+"magic": false,
+"mult": "((100)+(100 + 100 * lv))*0.2",
+"radius": 2.45
+},
+"SU_MEOWMEOW": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_CHATTERING",
+"time": [
+8.0,
+8.0,
+10.0,
+10.0,
+12.0
+],
+"value": "lv"
+},
+"SU_PICKYPECK": {
+"auto": true,
+"hits": [
+5,
+5,
+5,
+5,
+5
+],
+"kind": "ranged",
+"mult": "((100)+(100 + 100 * lv))*0.2"
+},
+"SU_POWEROFLAND": {
+"auto": true,
+"kind": "passive"
+},
+"SU_POWEROFLIFE": {
+"auto": true,
+"kind": "passive"
+},
+"SU_POWEROFSEA": {
+"auto": true,
+"kind": "passive"
+},
+"SU_PURRING": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_GROOMING",
+"time": [
+7.0,
+9.0,
+11.0,
+13.0,
+15.0
+],
+"value": "lv"
+},
+"SU_SCAROFTAROU": {
+"auto": true,
+"effects": [
+{
+"chance": "10",
+"sc": "SC_STUN",
+"time": [
+1.0,
+1.0,
+1.0,
+1.0,
+1.0
+]
+},
+{
+"chance": "10",
+"sc": "SC_BITESCAR",
+"time": [
+9.0,
+9.0,
+9.0,
+9.0,
+9.0
+]
+}
+],
+"kind": "ranged",
+"mult": "((100)+(-100 + 100 * lv))*0.2"
+},
+"SU_SCRATCH": {
+"auto": true,
+"effects": [
+{
+"chance": "lv * 10 + 70",
+"sc": "SC_BLEEDING",
+"time": [
+5.0,
+5.0,
+5.0
+]
+}
+],
+"kind": "aoe_target",
+"magic": false,
+"mult": "((100)+(-50 + 50 * lv))*0.2",
+"radius": 1.05
+},
+"SU_SHRIMPARTY": {
+"auto": true,
+"element": "Neutral",
+"kind": "party_buff",
+"sc": "SC_SHRIMPBLESSING",
+"time": [
+12.0,
+14.0,
+16.0,
+18.0,
+20.0
+],
+"value": "lv"
+},
+"SU_SOULATTACK": {
+"auto": true,
+"kind": "passive"
+},
+"SU_SPIRITOFLAND": {
+"auto": true,
+"kind": "passive"
+},
+"SU_SPIRITOFLIFE": {
+"auto": true,
+"kind": "passive"
+},
+"SU_SPIRITOFSEA": {
+"auto": true,
+"kind": "passive"
+},
+"SU_SPRITEMABLE": {
+"auto": true,
+"kind": "passive"
+},
+"SU_STOOP": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_SU_STOOP",
+"time": [
+6.0
+],
+"value": "lv"
+},
+"SU_SVG_SPIRIT": {
+"auto": true,
+"kind": "aoe_target",
+"magic": false,
+"mult": "((100)+(150 + 150 * lv))*0.2",
+"radius": 1.05
+},
+"SU_SV_ROOTTWIST": {
+"auto": true,
+"chance": "100",
+"element": "Neutral",
+"kind": "debuff",
+"sc": "SC_SV_ROOTTWIST",
+"time": [
+7.0,
+9.0,
+11.0,
+13.0,
+15.0
+],
+"value": "lv"
+},
+"SU_SV_STEMSPEAR": {
+"auto": true,
+"effects": [
+{
+"chance": "10",
+"sc": "SC_BLEEDING",
+"time": [
+108.0,
+108.0,
+108.0,
+108.0,
+108.0
+]
+}
+],
+"kind": "magic",
+"mult": "((100)+(600))*0.2"
+},
+"SU_TUNAPARTY": {
+"ally": true,
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_TUNAPARTY",
+"time": [
+30.0,
+30.0,
+30.0,
+30.0,
+30.0
+],
+"value": "lv"
+},
+"TF_DOUBLE": {
+"auto": true,
+"kind": "passive"
+},
+"TF_HIDING": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_HIDING",
+"time": [
+30.0,
+60.0,
+90.0,
+120.0,
+150.0,
+180.0,
+210.0,
+240.0,
+270.0,
+300.0
+],
+"value": "lv"
+},
+"TF_MISS": {
+"auto": true,
+"kind": "passive"
+},
+"TF_PICKSTONE": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_STUN",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"TF_POISON": {
+"auto": true,
+"effects": [
+{
+"chance": "(4 * lv + 10)",
+"sc": "SC_POISON",
+"time": [
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0,
+60.0
+]
+}
+],
+"element": "Poison",
+"kind": "melee",
+"mult": "100"
+},
+"TF_SPRINKLESAND": {
+"auto": true,
+"element": "Earth",
+"kind": "melee",
+"mult": "(100)+(30)"
+},
+"TK_COUNTER": {
+"auto": true,
+"hits": [
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"kind": "melee",
+"mult": "(100)+(90 + 30 * lv)",
+"split": true
+},
+"TK_DODGE": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_DODGE",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"TK_DOWNKICK": {
+"auto": true,
+"effects": [
+{
+"chance": "3333",
+"sc": "SC_STUN",
+"time": [
+3.0,
+3.0,
+3.0,
+3.0,
+3.0,
+3.0,
+3.0
+]
+}
+],
+"hits": [
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"kind": "melee",
+"mult": "(100)+(60 + 20 * lv)",
+"split": true
+},
+"TK_HPTIME": {
+"auto": true,
+"kind": "passive"
+},
+"TK_POWER": {
+"auto": true,
+"kind": "passive"
+},
+"TK_READYCOUNTER": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_READYCOUNTER",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"TK_READYDOWN": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_READYDOWN",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"TK_READYSTORM": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_READYSTORM",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"TK_READYTURN": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_READYTURN",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"TK_RUN": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_RUN",
+"time": [
+1.0,
+1.0,
+1.0,
+1.0,
+1.0,
+1.0,
+1.0,
+1.0,
+1.0,
+1.0
+],
+"value": "lv"
+},
+"TK_SEVENWIND": {
+"auto": true,
+"kind": "buff",
+"sc": "SC_SEVENWIND",
+"time": [
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0,
+300.0
+],
+"value": "lv"
+},
+"TK_SPTIME": {
+"auto": true,
+"kind": "passive"
+},
+"TK_STORMKICK": {
+"auto": true,
+"hits": [
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"kind": "aoe_self",
+"magic": false,
+"mult": "(100)+(60 + 20 * lv)",
+"radius": 1.75,
+"split": true
+},
+"TK_TURNKICK": {
+"auto": true,
+"effects": [
+{
+"chance": "200",
+"sc": "SC_STUN",
+"time": [
+2.0,
+2.0,
+2.0,
+2.0,
+2.0,
+2.0,
+2.0
+]
+},
+{
+"chance": "100",
+"sc": "SC_NOACTION",
+"time": [
+2.0,
+2.0,
+2.0,
+2.0,
+2.0,
+2.0,
+2.0
+]
+}
+],
+"hits": [
+3,
+3,
+3,
+3,
+3,
+3,
+3
+],
+"kind": "aoe_self",
+"magic": false,
+"mult": "(100)+(90 + 30 * lv)",
+"radius": 1.05,
+"split": true
+},
+"WE_BABY": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_PROTECTEXP",
+"time": [
+300.0
+],
+"value": "lv"
+},
+"WS_CARTBOOST": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_CARTBOOST",
+"time": [
+60.0
+],
+"value": "lv"
+},
+"WS_CARTTERMINATION": {
+"auto": true,
+"effects": [
+{
+"chance": "5*lv",
+"sc": "SC_STUN",
+"time": [
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0
+]
+}
+],
+"kind": "melee",
+"mult": "100"
+},
+"WS_MELTDOWN": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_MELTDOWN",
+"time": [
+15.0,
+20.0,
+25.0,
+30.0,
+35.0,
+40.0,
+45.0,
+50.0,
+55.0,
+60.0
+],
+"value": "lv"
+},
+"WS_OVERTHRUSTMAX": {
+"auto": true,
+"element": "Neutral",
+"kind": "buff",
+"sc": "SC_MAXOVERTHRUST",
+"time": [
+180.0,
+180.0,
+180.0,
+180.0,
+180.0
+],
+"value": "lv"
+},
+"WZ_EARTHSPIKE": {
+"auto": true,
+"element": "Earth",
+"hits": [
+1,
+2,
+3,
+4,
+5
+],
+"kind": "magic",
+"mult": "100"
+},
+"WZ_FIREPILLAR": {
+"auto": true,
+"element": "Fire",
+"ground": true,
+"hits": [
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "(100)+(-60 + 20 * lv)",
+"radius": [
+1.05,
+1.05,
+1.05,
+1.05,
+1.05,
+1.75,
+1.75,
+1.75,
+1.75,
+1.75
+]
+},
+"WZ_FROSTNOVA": {
+"auto": true,
+"element": "Water",
+"kind": "aoe_self",
+"magic": true,
+"mult": "(100)+(-100 + (100 + lv * 10) * 2 / 3)",
+"radius": 1.75
+},
+"WZ_HEAVENDRIVE": {
+"auto": true,
+"element": "Earth",
+"ground": true,
+"hits": [
+1,
+2,
+3,
+4,
+5
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "100",
+"radius": 1.75
+},
+"WZ_JUPITEL": {
+"auto": true,
+"element": "Wind",
+"hits": [
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12
+],
+"kind": "magic",
+"mult": "100"
+},
+"WZ_METEOR": {
+"auto": true,
+"effects": [
+{
+"chance": "3*lv",
+"sc": "SC_STUN",
+"time": [
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0,
+5.0
+]
+}
+],
+"element": "Fire",
+"ground": true,
+"hits": [
+1,
+1,
+2,
+2,
+3,
+3,
+4,
+4,
+5,
+5
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "100",
+"radius": 5.25
+},
+"WZ_SIGHTBLASTER": {
+"auto": true,
+"element": "Fire",
+"kind": "aoe_self",
+"magic": true,
+"mult": "100",
+"radius": 1.05
+},
+"WZ_SIGHTRASHER": {
+"auto": true,
+"element": "Fire",
+"kind": "aoe_self",
+"magic": true,
+"mult": "(100)+(20 * lv)",
+"radius": 5.25
+},
+"WZ_STORMGUST": {
+"auto": true,
+"effects": [
+{
+"chance": "150",
+"sc": "SC_FREEZE",
+"time": [
+12.0,
+12.0,
+12.0,
+12.0,
+12.0,
+12.0,
+12.0,
+12.0,
+12.0,
+12.0
+]
+}
+],
+"element": "Water",
+"ground": true,
+"kind": "aoe_target",
+"magic": true,
+"mult": "(100)+(40 * lv)",
+"radius": 3.15
+},
+"WZ_VERMILION": {
+"auto": true,
+"effects": [
+{
+"chance": "min(4*lv",
+"sc": "SC_BLIND",
+"time": [
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0,
+30.0
+]
+}
+],
+"element": "Wind",
+"ground": true,
+"hits": [
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10,
+10
+],
+"kind": "aoe_target",
+"magic": true,
+"mult": "(100)+(20 * lv - 20)",
+"radius": 5.25,
+"split": true
+},
+"WZ_WATERBALL": {
+"auto": true,
+"element": "Water",
+"kind": "aoe_target",
+"magic": true,
+"mult": "(100)+(30 * lv)",
+"radius": [
+1.05,
+1.05,
+1.05,
+1.75,
+1.75
+]
+}
+}

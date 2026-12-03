@@ -1,0 +1,187 @@
+{
+ "_doc": "tools/pipeline/hair_maps.py: VRoid hairstyles' strand normal maps and painted highlights",
+ "styles": {
+  "hair_01_f": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_01_f_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_01_f_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_01_f__14.png"
+   }
+  },
+  "hair_01_m": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_01_m_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_01_m_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_01_m__14.png"
+   }
+  },
+  "hair_02_f": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_02_f_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_02_f_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_02_f__14.png"
+   }
+  },
+  "hair_02_m": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_02_m_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_02_m_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_02_m__14.png"
+   }
+  },
+  "hair_03_f": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_03_f_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_03_f_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_03_f__14.png"
+   }
+  },
+  "hair_03_m": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_03_m_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_03_m_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_03_m__14.png"
+   }
+  },
+  "hair_04_f": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_04_f_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_04_f_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_04_f__14.png"
+   }
+  },
+  "hair_04_m": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_04_m_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_04_m_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_04_m__14.png"
+   }
+  },
+  "hair_05_f": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_05_f_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_05_f_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_05_f__14.png"
+   }
+  },
+  "hair_05_m": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_05_m_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_05_m_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_05_m__14.png"
+   }
+  },
+  "hair_06_f": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_06_f_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_06_f_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_06_f__14.png"
+   }
+  },
+  "hair_06_m": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_06_m_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_06_m_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_06_m__14.png"
+   }
+  },
+  "hair_07_f": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_07_f_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_07_f_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_07_f__14.png"
+   }
+  },
+  "hair_07_m": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_07_m_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_07_m_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_07_m__14.png"
+   }
+  },
+  "hair_08_f": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_08_f_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_08_f_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_08_f__14.png"
+   }
+  },
+  "hair_08_m": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_08_m_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_08_m_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_08_m__14.png"
+   }
+  },
+  "hair_09_f": {
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_09_f_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_09_f__13.png"
+   }
+  },
+  "hair_09_m": {
+   "N00_000_00_HairBack_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_09_m_N00_000_00_HairBack_00_nml.png",
+    "highlight": ""
+   },
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_09_m_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_09_m__14.png"
+   }
+  },
+  "hair_10_f": {
+   "N00_000_Hair_00_HAIR": {
+    "normal": "res://assets/characters/hair/hair_10_f_N00_000_Hair_00_nml.png",
+    "highlight": "res://assets/characters/hair/hair_10_f__13.png"
+   }
+  }
+ }
+}

@@ -1,0 +1,98 @@
+{
+"SC_ARCLOUSEDASH": {
+"mods": {},
+"name": "Arclousedash"
+},
+"SC_BLOOD_HOWLING": {
+"mods": {
+"hit": "(v * 10)*0.5",
+"luk": "v * 2",
+"str": "v * 2"
+},
+"name": "Blood Howling"
+},
+"SC_CATNIPPOWDER": {
+"mods": {},
+"name": "Catnippowder"
+},
+"SC_CHATTERING": {
+"mods": {},
+"name": "Chattering"
+},
+"SC_ENRAGE_RAPTOR": {
+"mods": {
+"long_atk_rate": "(v * 2)*0.5"
+},
+"name": "Enrage Raptor"
+},
+"SC_ENRAGE_WOLF": {
+"mods": {
+"short_atk_rate": "(v * 2)*0.5"
+},
+"name": "Enrage Wolf"
+},
+"SC_FRESHSHRIMP": {
+"mods": {},
+"name": "Freshshrimp"
+},
+"SC_GROOMING": {
+"mods": {},
+"name": "Grooming"
+},
+"SC_HISS": {
+"mods": {},
+"name": "Hiss"
+},
+"SC_NATURE_SHIELD": {
+"mods": {
+"int": "v",
+"mdef": "v",
+"vit": "v"
+},
+"name": "Nature Shield"
+},
+"SC_PREENING": {
+"mods": {
+"agi": "v * 2",
+"dex": "v * 2",
+"flee": "(v * 10)*0.5"
+},
+"name": "Preening"
+},
+"SC_SHRIMP": {
+"mods": {},
+"name": "Shrimp"
+},
+"SC_SHRIMPBLESSING": {
+"mods": {},
+"name": "Shrimpblessing"
+},
+"SC_SUHIDE": {
+"mods": {},
+"name": "Suhide"
+},
+"SC_SU_STOOP": {
+"mods": {},
+"name": "Su Stoop"
+},
+"SC_SV_ROOTTWIST": {
+"mods": {},
+"name": "Sv Roottwist"
+},
+"SC_TUNAPARTY": {
+"mods": {},
+"name": "Tunaparty"
+},
+"SC_WERERAPTOR": {
+"mods": {
+"speed_rate": "25"
+},
+"name": "Wereraptor"
+},
+"SC_WEREWOLF": {
+"mods": {
+"max_hp_rate": "10"
+},
+"name": "Werewolf"
+}
+}

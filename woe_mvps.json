@@ -1,0 +1,935 @@
+{
+ "_doc": "WoE castle MVPs (tools/import_woe_mvps.py): castle -> 5 MVP ids and their places (cells)",
+ "castles": {
+  "aldeg_cas01": {
+   "mvps": [
+    "KUBLIN",
+    "PHREEONI",
+    "BACSOJIN_",
+    "DRAKE",
+    "DRACULA"
+   ],
+   "spots": [
+    [
+     61,
+     70
+    ],
+    [
+     103,
+     74
+    ],
+    [
+     114,
+     61
+    ],
+    [
+     178,
+     160
+    ],
+    [
+     214,
+     25
+    ]
+   ]
+  },
+  "aldeg_cas02": {
+   "mvps": [
+    "RSX_0806",
+    "MOONLIGHT",
+    "ORK_HERO",
+    "OSIRIS",
+    "KTULLANUX"
+   ],
+   "spots": [
+    [
+     27,
+     171
+    ],
+    [
+     58,
+     38
+    ],
+    [
+     96,
+     70
+    ],
+    [
+     184,
+     168
+    ],
+    [
+     229,
+     27
+    ]
+   ]
+  },
+  "aldeg_cas03": {
+   "mvps": [
+    "MAYA",
+    "KNIGHT_OF_WINDSTORM",
+    "EDDGA",
+    "BAPHOMET",
+    "DOPPELGANGER"
+   ],
+   "spots": [
+    [
+     72,
+     228
+    ],
+    [
+     90,
+     86
+    ],
+    [
+     103,
+     112
+    ],
+    [
+     200,
+     151
+    ],
+    [
+     208,
+     32
+    ]
+   ]
+  },
+  "aldeg_cas04": {
+   "mvps": [
+    "RANDGRIS",
+    "LADY_TANEE",
+    "ORC_LORD",
+    "KIEL_",
+    "LORD_OF_DEATH"
+   ],
+   "spots": [
+    [
+     156,
+     49
+    ],
+    [
+     49,
+     66
+    ],
+    [
+     28,
+     89
+    ],
+    [
+     39,
+     122
+    ],
+    [
+     130,
+     224
+    ]
+   ]
+  },
+  "aldeg_cas05": {
+   "mvps": [
+    "TAO_GUNKA",
+    "MISTRESS",
+    "INCANTATION_SAMURAI",
+    "GOLDEN_BUG",
+    "TURTLE_GENERAL"
+   ],
+   "spots": [
+    [
+     173,
+     65
+    ],
+    [
+     22,
+     216
+    ],
+    [
+     60,
+     197
+    ],
+    [
+     139,
+     219
+    ],
+    [
+     30,
+     104
+    ]
+   ]
+  },
+  "arug_cas01": {
+   "mvps": [
+    "PHARAOH",
+    "ATROCE",
+    "AMON_RA",
+    "THANATOS",
+    "FALLINGBISHOP"
+   ],
+   "spots": [
+    [
+     209,
+     129
+    ],
+    [
+     183,
+     32
+    ],
+    [
+     170,
+     88
+    ],
+    [
+     89,
+     151
+    ],
+    [
+     67,
+     209
+    ]
+   ]
+  },
+  "arug_cas02": {
+   "mvps": [
+    "IFRIT",
+    "B_YGNIZEM",
+    "DARK_LORD",
+    "DETALE",
+    "GARM"
+   ],
+   "spots": [
+    [
+     107,
+     87
+    ],
+    [
+     83,
+     164
+    ],
+    [
+     33,
+     183
+    ],
+    [
+     112,
+     344
+    ],
+    [
+     65,
+     228
+    ]
+   ]
+  },
+  "arug_cas03": {
+   "mvps": [
+    "GLOOMUNDERNIGHT",
+    "GOPINICH",
+    "APOCALIPS_H",
+    "DARK_SNAKE_LORD",
+    "KUBLIN"
+   ],
+   "spots": [
+    [
+     151,
+     101
+    ],
+    [
+     128,
+     152
+    ],
+    [
+     64,
+     122
+    ],
+    [
+     161,
+     234
+    ],
+    [
+     134,
+     308
+    ]
+   ]
+  },
+  "arug_cas04": {
+   "mvps": [
+    "PHREEONI",
+    "BACSOJIN_",
+    "DRAKE",
+    "DRACULA",
+    "RSX_0806"
+   ],
+   "spots": [
+    [
+     151,
+     101
+    ],
+    [
+     128,
+     152
+    ],
+    [
+     64,
+     122
+    ],
+    [
+     161,
+     234
+    ],
+    [
+     134,
+     308
+    ]
+   ]
+  },
+  "arug_cas05": {
+   "mvps": [
+    "MOONLIGHT",
+    "ORK_HERO",
+    "OSIRIS",
+    "KTULLANUX",
+    "MAYA"
+   ],
+   "spots": [
+    [
+     151,
+     101
+    ],
+    [
+     128,
+     152
+    ],
+    [
+     64,
+     122
+    ],
+    [
+     161,
+     234
+    ],
+    [
+     134,
+     308
+    ]
+   ]
+  },
+  "gefg_cas01": {
+   "mvps": [
+    "KNIGHT_OF_WINDSTORM",
+    "EDDGA",
+    "BAPHOMET",
+    "DOPPELGANGER",
+    "RANDGRIS"
+   ],
+   "spots": [
+    [
+     47,
+     164
+    ],
+    [
+     46,
+     178
+    ],
+    [
+     80,
+     43
+    ],
+    [
+     77,
+     78
+    ],
+    [
+     190,
+     174
+    ]
+   ]
+  },
+  "gefg_cas02": {
+   "mvps": [
+    "LADY_TANEE",
+    "ORC_LORD",
+    "KIEL_",
+    "LORD_OF_DEATH",
+    "TAO_GUNKA"
+   ],
+   "spots": [
+    [
+     21,
+     132
+    ],
+    [
+     56,
+     42
+    ],
+    [
+     21,
+     44
+    ],
+    [
+     173,
+     19
+    ],
+    [
+     167,
+     180
+    ]
+   ]
+  },
+  "gefg_cas03": {
+   "mvps": [
+    "MISTRESS",
+    "INCANTATION_SAMURAI",
+    "GOLDEN_BUG",
+    "TURTLE_GENERAL",
+    "PHARAOH"
+   ],
+   "spots": [
+    [
+     59,
+     242
+    ],
+    [
+     35,
+     181
+    ],
+    [
+     102,
+     83
+    ],
+    [
+     242,
+     21
+    ],
+    [
+     249,
+     151
+    ]
+   ]
+  },
+  "gefg_cas04": {
+   "mvps": [
+    "ATROCE",
+    "AMON_RA",
+    "THANATOS",
+    "FALLINGBISHOP",
+    "IFRIT"
+   ],
+   "spots": [
+    [
+     45,
+     169
+    ],
+    [
+     18,
+     57
+    ],
+    [
+     41,
+     18
+    ],
+    [
+     33,
+     178
+    ],
+    [
+     167,
+     183
+    ]
+   ]
+  },
+  "gefg_cas05": {
+   "mvps": [
+    "B_YGNIZEM",
+    "DARK_LORD",
+    "DETALE",
+    "GARM",
+    "GLOOMUNDERNIGHT"
+   ],
+   "spots": [
+    [
+     71,
+     171
+    ],
+    [
+     9,
+     151
+    ],
+    [
+     82,
+     25
+    ],
+    [
+     189,
+     44
+    ],
+    [
+     199,
+     176
+    ]
+   ]
+  },
+  "payg_cas01": {
+   "mvps": [
+    "GOPINICH",
+    "APOCALIPS_H",
+    "DARK_SNAKE_LORD",
+    "KUBLIN",
+    "PHREEONI"
+   ],
+   "spots": [
+    [
+     224,
+     84
+    ],
+    [
+     112,
+     40
+    ],
+    [
+     97,
+     25
+    ],
+    [
+     24,
+     142
+    ],
+    [
+     130,
+     139
+    ]
+   ]
+  },
+  "payg_cas02": {
+   "mvps": [
+    "BACSOJIN_",
+    "DRAKE",
+    "DRACULA",
+    "RSX_0806",
+    "MOONLIGHT"
+   ],
+   "spots": [
+    [
+     245,
+     58
+    ],
+    [
+     70,
+     272
+    ],
+    [
+     44,
+     249
+    ],
+    [
+     60,
+     230
+    ],
+    [
+     21,
+     15
+    ]
+   ]
+  },
+  "payg_cas03": {
+   "mvps": [
+    "ORK_HERO",
+    "OSIRIS",
+    "KTULLANUX",
+    "MAYA",
+    "KNIGHT_OF_WINDSTORM"
+   ],
+   "spots": [
+    [
+     249,
+     49
+    ],
+    [
+     39,
+     11
+    ],
+    [
+     62,
+     52
+    ],
+    [
+     16,
+     274
+    ],
+    [
+     266,
+     243
+    ]
+   ]
+  },
+  "payg_cas04": {
+   "mvps": [
+    "EDDGA",
+    "BAPHOMET",
+    "DOPPELGANGER",
+    "RANDGRIS",
+    "LADY_TANEE"
+   ],
+   "spots": [
+    [
+     257,
+     189
+    ],
+    [
+     55,
+     265
+    ],
+    [
+     32,
+     271
+    ],
+    [
+     37,
+     18
+    ],
+    [
+     279,
+     20
+    ]
+   ]
+  },
+  "payg_cas05": {
+   "mvps": [
+    "ORC_LORD",
+    "KIEL_",
+    "LORD_OF_DEATH",
+    "TAO_GUNKA",
+    "MISTRESS"
+   ],
+   "spots": [
+    [
+     23,
+     247
+    ],
+    [
+     242,
+     264
+    ],
+    [
+     277,
+     278
+    ],
+    [
+     252,
+     9
+    ],
+    [
+     36,
+     49
+    ]
+   ]
+  },
+  "prtg_cas01": {
+   "mvps": [
+    "INCANTATION_SAMURAI",
+    "GOLDEN_BUG",
+    "TURTLE_GENERAL",
+    "PHARAOH",
+    "ATROCE"
+   ],
+   "spots": [
+    [
+     42,
+     26
+    ],
+    [
+     66,
+     71
+    ],
+    [
+     173,
+     104
+    ],
+    [
+     148,
+     102
+    ],
+    [
+     195,
+     183
+    ]
+   ]
+  },
+  "prtg_cas02": {
+   "mvps": [
+    "AMON_RA",
+    "THANATOS",
+    "FALLINGBISHOP",
+    "IFRIT",
+    "B_YGNIZEM"
+   ],
+   "spots": [
+    [
+     9,
+     216
+    ],
+    [
+     32,
+     189
+    ],
+    [
+     73,
+     52
+    ],
+    [
+     202,
+     58
+    ],
+    [
+     147,
+     169
+    ]
+   ]
+  },
+  "prtg_cas03": {
+   "mvps": [
+    "DARK_LORD",
+    "DETALE",
+    "GARM",
+    "GLOOMUNDERNIGHT",
+    "GOPINICH"
+   ],
+   "spots": [
+    [
+     185,
+     72
+    ],
+    [
+     70,
+     50
+    ],
+    [
+     62,
+     107
+    ],
+    [
+     159,
+     194
+    ],
+    [
+     33,
+     226
+    ]
+   ]
+  },
+  "prtg_cas04": {
+   "mvps": [
+    "APOCALIPS_H",
+    "DARK_SNAKE_LORD",
+    "KUBLIN",
+    "PHREEONI",
+    "BACSOJIN_"
+   ],
+   "spots": [
+    [
+     76,
+     55
+    ],
+    [
+     34,
+     231
+    ],
+    [
+     47,
+     257
+    ],
+    [
+     268,
+     267
+    ],
+    [
+     275,
+     25
+    ]
+   ]
+  },
+  "prtg_cas05": {
+   "mvps": [
+    "DRAKE",
+    "DRACULA",
+    "RSX_0806",
+    "MOONLIGHT",
+    "ORK_HERO"
+   ],
+   "spots": [
+    [
+     62,
+     246
+    ],
+    [
+     263,
+     37
+    ],
+    [
+     202,
+     13
+    ],
+    [
+     22,
+     67
+    ],
+    [
+     252,
+     288
+    ]
+   ]
+  },
+  "schg_cas01": {
+   "mvps": [
+    "OSIRIS",
+    "KTULLANUX",
+    "MAYA",
+    "KNIGHT_OF_WINDSTORM",
+    "EDDGA"
+   ],
+   "spots": [
+    [
+     136,
+     80
+    ],
+    [
+     84,
+     129
+    ],
+    [
+     130,
+     145
+    ],
+    [
+     130,
+     189
+    ],
+    [
+     145,
+     282
+    ]
+   ]
+  },
+  "schg_cas02": {
+   "mvps": [
+    "BAPHOMET",
+    "DOPPELGANGER",
+    "RANDGRIS",
+    "LADY_TANEE",
+    "ORC_LORD"
+   ],
+   "spots": [
+    [
+     330,
+     129
+    ],
+    [
+     275,
+     85
+    ],
+    [
+     272,
+     153
+    ],
+    [
+     213,
+     117
+    ],
+    [
+     138,
+     211
+    ]
+   ]
+  },
+  "schg_cas03": {
+   "mvps": [
+    "KIEL_",
+    "LORD_OF_DEATH",
+    "TAO_GUNKA",
+    "MISTRESS",
+    "INCANTATION_SAMURAI"
+   ],
+   "spots": [
+    [
+     365,
+     292
+    ],
+    [
+     287,
+     294
+    ],
+    [
+     233,
+     301
+    ],
+    [
+     267,
+     200
+    ],
+    [
+     337,
+     192
+    ]
+   ]
+  },
+  "schg_cas04": {
+   "mvps": [
+    "GOLDEN_BUG",
+    "TURTLE_GENERAL",
+    "PHARAOH",
+    "ATROCE",
+    "AMON_RA"
+   ],
+   "spots": [
+    [
+     136,
+     80
+    ],
+    [
+     84,
+     129
+    ],
+    [
+     130,
+     145
+    ],
+    [
+     130,
+     189
+    ],
+    [
+     145,
+     282
+    ]
+   ]
+  },
+  "schg_cas05": {
+   "mvps": [
+    "THANATOS",
+    "FALLINGBISHOP",
+    "IFRIT",
+    "B_YGNIZEM",
+    "DARK_LORD"
+   ],
+   "spots": [
+    [
+     136,
+     80
+    ],
+    [
+     84,
+     129
+    ],
+    [
+     130,
+     145
+    ],
+    [
+     130,
+     189
+    ],
+    [
+     145,
+     282
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,1462 @@
+{
+ "_doc": "tools/pipeline/warper_list.py: the Prontera Warper's destinations",
+ "cities": [
+  "prontera",
+  "morocc",
+  "geffen",
+  "payon",
+  "alberta",
+  "izlude",
+  "aldebaran",
+  "xmas",
+  "comodo",
+  "yuno",
+  "amatsu",
+  "gonryun",
+  "umbala",
+  "niflheim",
+  "louyang",
+  "jawaii",
+  "ayothaya",
+  "einbroch",
+  "lighthalzen",
+  "einbech",
+  "hugel",
+  "rachel",
+  "veins",
+  "moscovia",
+  "mid_camp",
+  "manuk",
+  "splendide",
+  "brasilis",
+  "lasagna"
+ ],
+ "dungeons": [
+  {
+   "name": "Abyss Lakes",
+   "floors": [
+    [
+     "abyss_01",
+     "Abyss Lakes Underground Cave F1",
+     [
+      25,
+      30
+     ]
+    ],
+    [
+     "abyss_02",
+     "Abyss Lakes Underground Cave F2",
+     [
+      271,
+      270
+     ]
+    ],
+    [
+     "abyss_03",
+     "Abyss Lakes Underground Cave F3",
+     [
+      115,
+      30
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Amatsu Dungeon",
+   "floors": [
+    [
+     "ama_dun01",
+     "Tatami Maze",
+     [
+      232,
+      144
+     ]
+    ],
+    [
+     "ama_dun02",
+     "Battle Field in the Underground Forest",
+     [
+      33,
+      40
+     ]
+    ],
+    [
+     "ama_dun03",
+     "Amatsu Underground Shrine",
+     [
+      120,
+      12
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Ant Hell",
+   "floors": [
+    [
+     "anthell01",
+     "Ant Hell F1",
+     [
+      35,
+      262
+     ]
+    ],
+    [
+     "anthell02",
+     "Ant Hell F2",
+     [
+      34,
+      263
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Ayothaya Dungeon",
+   "floors": [
+    [
+     "ayo_dun01",
+     "Ancient Shrine Maze",
+     [
+      275,
+      18
+     ]
+    ],
+    [
+     "ayo_dun02",
+     "Inside Ancient Shrine",
+     [
+      21,
+      22
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Brasilis Dungeon",
+   "floors": [
+    [
+     "bra_dun01",
+     "Beyond the Waterfall",
+     [
+      199,
+      37
+     ]
+    ],
+    [
+     "bra_dun02",
+     "Beyond the Waterfall",
+     [
+      261,
+      263
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Byalan Undersea Tunnel",
+   "floors": [
+    [
+     "iz_dun00",
+     "Undersea Tunnel B1",
+     [
+      168,
+      168
+     ]
+    ],
+    [
+     "iz_dun01",
+     "Undersea Tunnel B2",
+     [
+      253,
+      252
+     ]
+    ],
+    [
+     "iz_dun02",
+     "Undersea Tunnel B3",
+     [
+      236,
+      204
+     ]
+    ],
+    [
+     "iz_dun03",
+     "Undersea Tunnel B4",
+     [
+      32,
+      63
+     ]
+    ],
+    [
+     "iz_dun04",
+     "Undersea Tunnel B5",
+     [
+      26,
+      27
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Clock Tower",
+   "floors": [
+    [
+     "c_tower1",
+     "Clock Tower F1",
+     [
+      199,
+      159
+     ]
+    ],
+    [
+     "c_tower2",
+     "Clock Tower F2",
+     [
+      268,
+      26
+     ]
+    ],
+    [
+     "c_tower3",
+     "Clock Tower F3",
+     [
+      65,
+      147
+     ]
+    ],
+    [
+     "c_tower4",
+     "Clock Tower F4",
+     [
+      73,
+      154
+     ]
+    ],
+    [
+     "alde_dun01",
+     "Clock Tower B1",
+     [
+      171,
+      158
+     ]
+    ],
+    [
+     "alde_dun02",
+     "Clock Tower B2",
+     [
+      43,
+      24
+     ]
+    ],
+    [
+     "alde_dun03",
+     "Clock Tower B3",
+     [
+      18,
+      267
+     ]
+    ],
+    [
+     "alde_dun04",
+     "Clock Tower B4",
+     [
+      268,
+      74
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Comodo Caves",
+   "floors": [
+    [
+     "beach_dun",
+     "Karu, the West Cave",
+     [
+      266,
+      67
+     ]
+    ],
+    [
+     "beach_dun2",
+     "Luanda, the North Cave",
+     [
+      154,
+      25
+     ]
+    ],
+    [
+     "beach_dun3",
+     "Mao, the East Cave",
+     [
+      281,
+      56
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Cursed Abbey",
+   "floors": [
+    [
+     "abbey01",
+     "Cursed Abbey Dungeon F1",
+     [
+      51,
+      12
+     ]
+    ],
+    [
+     "abbey02",
+     "Cursed Abbey Dungeon F2",
+     [
+      149,
+      11
+     ]
+    ],
+    [
+     "abbey03",
+     "Cursed Abbey Dungeon F3",
+     [
+      119,
+      8
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Dragon's Nest (Lasagna)",
+   "floors": [
+    [
+     "lasa_dun01",
+     "Dragon's Nest F1",
+     [
+      152,
+      98
+     ]
+    ],
+    [
+     "lasa_dun02",
+     "Dragon's Nest F2",
+     [
+      22,
+      171
+     ]
+    ],
+    [
+     "lasa_dun03",
+     "Dragon's Nest F3",
+     [
+      190,
+      18
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Einbech Mine",
+   "floors": [
+    [
+     "ein_dun01",
+     "Einbech Mine F1",
+     [
+      22,
+      14
+     ]
+    ],
+    [
+     "ein_dun02",
+     "Einbech Mine F2",
+     [
+      291,
+      292
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Geffen Dungeon",
+   "floors": [
+    [
+     "gef_dun00",
+     "Geffen Dungeon B1",
+     [
+      104,
+      99
+     ]
+    ],
+    [
+     "gef_dun01",
+     "Geffen Dungeon B2",
+     [
+      115,
+      236
+     ]
+    ],
+    [
+     "gef_dun02",
+     "Geffen Dungeon B3",
+     [
+      106,
+      132
+     ]
+    ],
+    [
+     "gef_dun03",
+     "Geffenia Dungeon",
+     [
+      199,
+      204
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Geffenia",
+   "floors": [
+    [
+     "gefenia01",
+     "Geffenia F1",
+     [
+      199,
+      266
+     ]
+    ],
+    [
+     "gefenia02",
+     "Geffenia F2",
+     [
+      203,
+      34
+     ]
+    ],
+    [
+     "gefenia03",
+     "Geffenia F3",
+     [
+      266,
+      168
+     ]
+    ],
+    [
+     "gefenia04",
+     "Geffenia F4",
+     [
+      33,
+      270
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Glast Heim",
+   "floors": [
+    [
+     "glast_01",
+     "Glastheim",
+     [
+      370,
+      304
+     ]
+    ],
+    [
+     "gl_in01",
+     "Inside Glastheim",
+     [
+      77,
+      68
+     ]
+    ],
+    [
+     "gl_church",
+     "Glastheim Monastery",
+     [
+      295,
+      46
+     ]
+    ],
+    [
+     "gl_chyard",
+     "Glastheim Underground Churchyard",
+     [
+      147,
+      284
+     ]
+    ],
+    [
+     "gl_knt01",
+     "Inside Glastheim Chivalry F1",
+     [
+      123,
+      292
+     ]
+    ],
+    [
+     "gl_knt02",
+     "Inside Glastheim Chivalry F2",
+     [
+      15,
+      140
+     ]
+    ],
+    [
+     "gl_prison",
+     "Glastheim Underground Prison B1",
+     [
+      14,
+      70
+     ]
+    ],
+    [
+     "gl_prison1",
+     "Glastheim Underground Prison B2",
+     [
+      150,
+      14
+     ]
+    ],
+    [
+     "gl_sew01",
+     "Glastheim Underground Waterway B1",
+     [
+      258,
+      255
+     ]
+    ],
+    [
+     "gl_sew02",
+     "Glastheim Underground Waterway B2",
+     [
+      108,
+      291
+     ]
+    ],
+    [
+     "gl_sew03",
+     "Glastheim Underground Waterway B3",
+     [
+      171,
+      283
+     ]
+    ],
+    [
+     "gl_sew04",
+     "Glastheim Underground Waterway B4",
+     [
+      68,
+      277
+     ]
+    ],
+    [
+     "gl_dun01",
+     "The Lowest Cave in Glastheim B1",
+     [
+      133,
+      271
+     ]
+    ],
+    [
+     "gl_dun02",
+     "The Lowest Cave in Glastheim B2",
+     [
+      224,
+      274
+     ]
+    ],
+    [
+     "gl_step",
+     "Glastheim Staircase Dungeon",
+     [
+      117,
+      124
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Gonryun Dungeon",
+   "floors": [
+    [
+     "gon_dun01",
+     "Temple of the Western Queen",
+     [
+      153,
+      48
+     ]
+    ],
+    [
+     "gon_dun02",
+     "Hermit's Checkerboard",
+     [
+      17,
+      113
+     ]
+    ],
+    [
+     "gon_dun03",
+     "The Peach Blossom Land",
+     [
+      68,
+      9
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Ice Cave",
+   "floors": [
+    [
+     "ice_dun01",
+     "Rachel Ice Cave F1",
+     [
+      157,
+      15
+     ]
+    ],
+    [
+     "ice_dun02",
+     "Rachel Ice Cave F2",
+     [
+      151,
+      139
+     ]
+    ],
+    [
+     "ice_dun03",
+     "Rachel Ice Cave F3",
+     [
+      149,
+      24
+     ]
+    ],
+    [
+     "ice_dun04",
+     "Rachel Ice Cave - Sealed Space",
+     [
+      33,
+      137
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Juperos",
+   "floors": [
+    [
+     "jupe_cave",
+     "Juperos Dungeon Entrance",
+     [
+      143,
+      52
+     ]
+    ],
+    [
+     "juperos_01",
+     "The Ruins of Juperos F1",
+     [
+      53,
+      247
+     ]
+    ],
+    [
+     "juperos_02",
+     "The Ruins of Juperos F2",
+     [
+      150,
+      150
+     ]
+    ],
+    [
+     "jupe_core",
+     "Center of Juperos",
+     [
+      150,
+      150
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Kiel Hyre's Robot Factory",
+   "floors": [
+    [
+     "kh_dun01",
+     "Robot Factory F1",
+     [
+      13,
+      12
+     ]
+    ],
+    [
+     "kh_dun02",
+     "Robot Factory F2",
+     [
+      120,
+      120
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Labyrinth Forest",
+   "floors": [
+    [
+     "prt_maze01",
+     "Labyrinth Forest F1",
+     [
+      17,
+      111
+     ]
+    ],
+    [
+     "prt_maze02",
+     "Labyrinth Forest F2",
+     [
+      93,
+      20
+     ]
+    ],
+    [
+     "prt_maze03",
+     "Labyrinth Forest F3",
+     [
+      182,
+      88
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Louyang Royal Tomb",
+   "floors": [
+    [
+     "lou_dun01",
+     "The Royal Tomb",
+     [
+      218,
+      195
+     ]
+    ],
+    [
+     "lou_dun02",
+     "Inside the Royal Tomb",
+     [
+      285,
+      18
+     ]
+    ],
+    [
+     "lou_dun03",
+     "Suei Long Gon",
+     [
+      165,
+      38
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Magma Dungeon",
+   "floors": [
+    [
+     "mag_dun01",
+     "Nogg Road F1",
+     [
+      126,
+      68
+     ]
+    ],
+    [
+     "mag_dun02",
+     "Nogg Road F2",
+     [
+      47,
+      30
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Mjolnir Dead Pit",
+   "floors": [
+    [
+     "mjo_dun01",
+     "Mjolnir Dead Pit F1",
+     [
+      52,
+      17
+     ]
+    ],
+    [
+     "mjo_dun02",
+     "Mjolnir Dead Pit F2",
+     [
+      381,
+      343
+     ]
+    ],
+    [
+     "mjo_dun03",
+     "Mjolnir Dead Pit F3",
+     [
+      302,
+      262
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Moscovia Forests",
+   "floors": [
+    [
+     "mosk_dun01",
+     "Les Forest",
+     [
+      189,
+      45
+     ]
+    ],
+    [
+     "mosk_dun02",
+     "Temny Forest",
+     [
+      53,
+      217
+     ]
+    ],
+    [
+     "mosk_dun03",
+     "Dremuci Forest",
+     [
+      150,
+      150
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Odin Shrine",
+   "floors": [
+    [
+     "odin_tem01",
+     "Odin Shrine F1",
+     [
+      373,
+      182
+     ]
+    ],
+    [
+     "odin_tem02",
+     "Odin Shrine F2",
+     [
+      28,
+      180
+     ]
+    ],
+    [
+     "odin_tem03",
+     "Odin Shrine F3",
+     [
+      120,
+      54
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Orc Dungeon",
+   "floors": [
+    [
+     "orcsdun01",
+     "Orc Dungeon F1",
+     [
+      32,
+      170
+     ]
+    ],
+    [
+     "orcsdun02",
+     "Orc Dungeon F2",
+     [
+      21,
+      185
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Payon Cave",
+   "floors": [
+    [
+     "pay_dun00",
+     "Payon Cave F1",
+     [
+      21,
+      183
+     ]
+    ],
+    [
+     "pay_dun01",
+     "Payon Cave F2",
+     [
+      19,
+      33
+     ]
+    ],
+    [
+     "pay_dun02",
+     "Payon Cave F3",
+     [
+      19,
+      63
+     ]
+    ],
+    [
+     "pay_dun03",
+     "Payon Cave F4",
+     [
+      155,
+      159
+     ]
+    ],
+    [
+     "pay_dun04",
+     "Payon Cave F5",
+     [
+      188,
+      41
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Prontera Culvert",
+   "floors": [
+    [
+     "prt_sewb1",
+     "Prontera Culvert F1",
+     [
+      192,
+      247
+     ]
+    ],
+    [
+     "prt_sewb2",
+     "Prontera Culvert F2",
+     [
+      19,
+      19
+     ]
+    ],
+    [
+     "prt_sewb3",
+     "Prontera Culvert F3",
+     [
+      180,
+      169
+     ]
+    ],
+    [
+     "prt_sewb4",
+     "Prontera Culvert F4",
+     [
+      100,
+      92
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Pyramid",
+   "floors": [
+    [
+     "moc_pryd01",
+     "Inside Pyramid F1",
+     [
+      90,
+      105
+     ]
+    ],
+    [
+     "moc_pryd02",
+     "Inside Pyramid F2",
+     [
+      10,
+      192
+     ]
+    ],
+    [
+     "moc_pryd03",
+     "Inside Pyramid F3",
+     [
+      100,
+      92
+     ]
+    ],
+    [
+     "moc_pryd04",
+     "Inside Pyramid F4",
+     [
+      12,
+      18
+     ]
+    ],
+    [
+     "moc_pryd05",
+     "Inside Pyramid B1",
+     [
+      94,
+      96
+     ]
+    ],
+    [
+     "moc_pryd06",
+     "Inside Pyramid B2",
+     [
+      192,
+      10
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Rachel Sanctuary",
+   "floors": [
+    [
+     "ra_san01",
+     "Freya's Sacred Precinct F1",
+     [
+      140,
+      19
+     ]
+    ],
+    [
+     "ra_san02",
+     "Freya's Sacred Precinct F2",
+     [
+      284,
+      149
+     ]
+    ],
+    [
+     "ra_san03",
+     "Freya's Sacred Precinct F3",
+     [
+      10,
+      149
+     ]
+    ],
+    [
+     "ra_san04",
+     "Freya's Sacred Precinct F4",
+     [
+      203,
+      216
+     ]
+    ],
+    [
+     "ra_san05",
+     "Freya's Sacred Precinct F5",
+     [
+      150,
+      282
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Somatology Laboratory",
+   "floors": [
+    [
+     "lhz_dun01",
+     "Somatology Laboratory F1",
+     [
+      281,
+      154
+     ]
+    ],
+    [
+     "lhz_dun02",
+     "Somatology Laboratory F2",
+     [
+      282,
+      153
+     ]
+    ],
+    [
+     "lhz_dun03",
+     "Somatology Laboratory F3",
+     [
+      139,
+      134
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Sphinx",
+   "floors": [
+    [
+     "in_sphinx1",
+     "Morocc Sphinx B1",
+     [
+      288,
+      9
+     ]
+    ],
+    [
+     "in_sphinx2",
+     "Morocc Sphinx B2",
+     [
+      149,
+      81
+     ]
+    ],
+    [
+     "in_sphinx3",
+     "Morocc Sphinx B3",
+     [
+      210,
+      54
+     ]
+    ],
+    [
+     "in_sphinx4",
+     "Morocc Sphinx B4",
+     [
+      10,
+      222
+     ]
+    ],
+    [
+     "in_sphinx5",
+     "Morocc Sphinx B5",
+     [
+      100,
+      99
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Sunken Ship",
+   "floors": [
+    [
+     "treasure01",
+     "Sunken Ship B1",
+     [
+      69,
+      24
+     ]
+    ],
+    [
+     "treasure02",
+     "Sunken Ship B2",
+     [
+      102,
+      27
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Thanatos Tower",
+   "floors": [
+    [
+     "tha_t01",
+     "Thanatos Tower Lower Level - Museum entrance",
+     [
+      149,
+      38
+     ]
+    ],
+    [
+     "tha_t02",
+     "Thanatos Tower Lower Level - Museum",
+     [
+      149,
+      130
+     ]
+    ],
+    [
+     "tha_t03",
+     "Thanatos Tower Lower Level - Abandoned Place",
+     [
+      59,
+      135
+     ]
+    ],
+    [
+     "tha_t04",
+     "Thanatos Tower Lower Level - Abandoned Place",
+     [
+      60,
+      142
+     ]
+    ],
+    [
+     "tha_t05",
+     "Thanatos Tower Upper Level",
+     [
+      62,
+      8
+     ]
+    ],
+    [
+     "tha_t06",
+     "Thanatos Tower Upper Level",
+     [
+      206,
+      11
+     ]
+    ],
+    [
+     "tha_t07",
+     "Thanatos Tower Upper Level - Room of Angel",
+     [
+      30,
+      166
+     ]
+    ],
+    [
+     "tha_t08",
+     "Thanatos Tower Upper Level - Room of Angel",
+     [
+      28,
+      43
+     ]
+    ],
+    [
+     "tha_t09",
+     "Thanatos Tower Upper Level - Room of Agony",
+     [
+      20,
+      96
+     ]
+    ],
+    [
+     "tha_t10",
+     "Thanatos Tower Upper Level - Room of Sorrow",
+     [
+      155,
+      100
+     ]
+    ],
+    [
+     "tha_t11",
+     "Thanatos Tower Upper Level - Room of Despair",
+     [
+      50,
+      17
+     ]
+    ],
+    [
+     "tha_t12",
+     "Thanatos Tower Upper Level - Room of Hatred",
+     [
+      115,
+      16
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Thor Volcano",
+   "floors": [
+    [
+     "thor_v01",
+     "Thor Volcano Dungeon",
+     [
+      21,
+      229
+     ]
+    ],
+    [
+     "thor_v02",
+     "Thor Volcano Dungeon",
+     [
+      78,
+      203
+     ]
+    ],
+    [
+     "thor_v03",
+     "Thor Volcano Dungeon",
+     [
+      35,
+      262
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Toy Factory",
+   "floors": [
+    [
+     "xmas_dun01",
+     "Toy Factory Warehouse",
+     [
+      205,
+      16
+     ]
+    ],
+    [
+     "xmas_dun02",
+     "Toy Monitoring Room",
+     [
+      131,
+      130
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Turtle Island",
+   "floors": [
+    [
+     "tur_dun01",
+     "Turtle Island",
+     [
+      154,
+      237
+     ]
+    ],
+    [
+     "tur_dun02",
+     "Turtle Island Dungeon",
+     [
+      148,
+      264
+     ]
+    ],
+    [
+     "tur_dun03",
+     "Turtle Village",
+     [
+      132,
+      189
+     ]
+    ],
+    [
+     "tur_dun04",
+     "Turtle Palace",
+     [
+      100,
+      192
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Umbala Dungeon",
+   "floors": [
+    [
+     "um_dun01",
+     "Carpenter's Shop in the Tree",
+     [
+      129,
+      90
+     ]
+    ],
+    [
+     "um_dun02",
+     "Passage to a Foreign World",
+     [
+      52,
+      22
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Yggdrasil Root",
+   "floors": [
+    [
+     "nyd_dun01",
+     "Yggdrasil Root F1",
+     [
+      249,
+      143
+     ]
+    ],
+    [
+     "nyd_dun02",
+     "Yggdrasil Root F2",
+     [
+      61,
+      265
+     ]
+    ]
+   ]
+  }
+ ],
+ "instances": [
+  [
+   "Endless Tower",
+   "alberta",
+   "Captain Janssen",
+   null
+  ],
+  [
+   "Orc's Memory",
+   "gef_fild10",
+   "Mad Scientist",
+   null
+  ],
+  [
+   "Sealed Shrine",
+   "monk_test",
+   "Friar Patrick",
+   null
+  ],
+  [
+   "Nidhoggur's Nest",
+   "nyd_dun02",
+   "Yggdrasil Gatekeeper",
+   null
+  ],
+  [
+   "Cosmic Endless Tower",
+   "cosmopolis",
+   "Starsea Gatekeeper",
+   null
+  ],
+  [
+   "Overlook Water Dungeon",
+   "gef_fild07",
+   "The Sign",
+   [
+    264,
+    286
+   ]
+  ],
+  [
+   "Cheffenia MVP Dungeon",
+   "prontera",
+   "Cheffenia Gatekeeper",
+   [
+    140,
+    180
+   ]
+  ],
+  [
+   "Halloween Town",
+   "niflheim",
+   "Casper",
+   [
+    185,
+    190
+   ]
+  ],
+  [
+   "Cosmic Dimension",
+   "prontera",
+   "Dimensional Rift",
+   [
+    171,
+    179
+   ]
+  ]
+ ]
+}

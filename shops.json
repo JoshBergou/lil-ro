@@ -1,0 +1,214 @@
+{
+ "prt_tool": {
+  "title": "Tool Dealer",
+  "items": [
+   "Red_Potion",
+   "Orange_Potion",
+   "Yellow_Potion",
+   "White_Potion",
+   "Green_Potion",
+   "Red_Herb",
+   "Blue_Herb",
+   "Apple",
+   "Meat",
+   "Wing_Of_Fly",
+   "Wing_Of_Butterfly",
+   "Arrow"
+  ]
+ },
+ "prt_weapon": {
+  "title": "Weapon Dealer",
+  "items": [
+   "Knife",
+   "Cutter",
+   "Main_Gauche",
+   "Sword",
+   "Falchion",
+   "Blade",
+   "Slayer",
+   "Javelin",
+   "Spear",
+   "Pike",
+   "Axe",
+   "Club",
+   "Mace",
+   "Rod",
+   "Bow",
+   "Book",
+   "Katar",
+   "Violin",
+   "Rope"
+  ]
+ },
+ "prt_armor": {
+  "title": "Armor Dealer",
+  "items": [
+   "Cotton_Shirt",
+   "Adventure_Suit",
+   "Mantle",
+   "Guard",
+   "Buckler",
+   "Hood",
+   "Muffler",
+   "Sandals",
+   "Shoes",
+   "Boots",
+   "Hat",
+   "Cap",
+   "Ribbon",
+   "Hair_Band",
+   "Helm",
+   "Glasses",
+   "Ring",
+   "Clip",
+   "Rosary"
+  ]
+ },
+ "endower_converters": {
+  "title": "Nokzin Converters",
+  "items": [
+   "Elemental_Fire",
+   "Elemental_Water",
+   "Elemental_Earth",
+   "Elemental_Wind"
+  ],
+  "prices": {
+   "Elemental_Fire": 5000,
+   "Elemental_Water": 5000,
+   "Elemental_Earth": 5000,
+   "Elemental_Wind": 5000
+  }
+ },
+ "lasagna_tool": {
+  "title": "Lasagna Tool Merchant",
+  "items": [
+   "Red_Potion",
+   "Orange_Potion",
+   "Yellow_Potion",
+   "White_Potion",
+   "Green_Potion",
+   "Center_Potion",
+   "Awakening_Potion",
+   "Wing_Of_Fly",
+   "Wing_Of_Butterfly",
+   "Spectacles",
+   "Empty_Bottle",
+   "Arrow",
+   "Booby_Trap",
+   "Blue_Gemstone",
+   "Leaf_Of_Yggdrasil"
+  ]
+ },
+ "lasagna_shrimp": {
+  "title": "Cat Paw Shrimp Merchant",
+  "items": [
+   "Prawn",
+   "Carrot"
+  ],
+  "prices": {
+   "Prawn": 550,
+   "Carrot": 15
+  }
+ },
+ "lasagna_weapons": {
+  "title": "Foxtail Workshop",
+  "items": [
+   "Newbie_Foxtail",
+   "Beginner_FoxTail",
+   "Abundantly_Foxtail",
+   "Long_Foxtail",
+   "DragonFry_Foxtail",
+   "BigSize_Foxtail",
+   "Amazing_Foxtail",
+   "Model_Foxtail"
+  ],
+  "prices": {
+   "Newbie_Foxtail": 400,
+   "Beginner_FoxTail": 900,
+   "Abundantly_Foxtail": 4200,
+   "Long_Foxtail": 4200,
+   "DragonFry_Foxtail": 14000,
+   "BigSize_Foxtail": 14000,
+   "Amazing_Foxtail": 78000,
+   "Model_Foxtail": 96000
+  }
+ },
+ "lasagna_armor": {
+  "title": "Doram Outfitter",
+  "items": [
+   "White_Shirt",
+   "White_Eco_Shirt",
+   "Doram_Only_Suit_J",
+   "Doram_High_Suit_J",
+   "Doram_Only_Cape_J",
+   "Doram_High_Cape_J",
+   "Hardwood_Slipper",
+   "Red_Eco_Boots",
+   "Doram_Only_Shoes_J",
+   "Doram_High_Shoes_J",
+   "Doram_Shield",
+   "LowLeafCharm_J",
+   "LowRabbitCharm_J",
+   "LowSaurelCharm_J"
+  ],
+  "prices": {
+   "White_Shirt": 1500,
+   "White_Eco_Shirt": 6000,
+   "Doram_Only_Suit_J": 3000,
+   "Doram_High_Suit_J": 22000,
+   "Doram_Only_Cape_J": 2500,
+   "Doram_High_Cape_J": 18000,
+   "Hardwood_Slipper": 1800,
+   "Red_Eco_Boots": 7000,
+   "Doram_Only_Shoes_J": 2500,
+   "Doram_High_Shoes_J": 18000,
+   "Doram_Shield": 9000,
+   "LowLeafCharm_J": 12000,
+   "LowRabbitCharm_J": 12000,
+   "LowSaurelCharm_J": 12000
+  }
+ },
+ "tool_bell": {
+  "title": "Tool Bell Dealer",
+  "items": [
+   "Red_Potion",
+   "Orange_Potion",
+   "Yellow_Potion",
+   "White_Potion",
+   "Blue_Potion",
+   "Green_Potion",
+   "Red_Herb",
+   "Yellow_Herb",
+   "White_Herb",
+   "Blue_Herb",
+   "Green_Herb",
+   "Panacea",
+   "Center_Potion",
+   "Awakening_Potion",
+   "Berserk_Potion",
+   "Wing_Of_Fly",
+   "Wing_Of_Butterfly",
+   "Spectacles",
+   "Blue_Gemstone",
+   "Yellow_Gemstone",
+   "Red_Gemstone",
+   "Holy_Water",
+   "Booby_Trap",
+   "Empty_Bottle",
+   "Medicine_Bowl",
+   "Arrow",
+   "Iron_Arrow",
+   "Silver_Arrow",
+   "Fire_Arrow",
+   "Bullet",
+   "Silver_Bullet",
+   "Cannon_Ball",
+   "Shuriken",
+   "Kunai_Of_Fierce_Flame",
+   "Kunai_Of_Icicle",
+   "Kunai_Of_Furious_Wind",
+   "Kunai_Of_Black_Soil",
+   "Kunai_Of_Deadly_Poison"
+  ]
+ }
+}
